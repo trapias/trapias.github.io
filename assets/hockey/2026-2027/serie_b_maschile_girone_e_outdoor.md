@@ -55,6 +55,8 @@ Geo: Geo(latitude=39.6941171, longitude=8.7021294)
 
 <strong>MENHIR H.C. - ASS ASD AMATORI HOCKEY</strong>
 
+**Risultato: 2-0**
+
 Gara: 1041
 
 Campo: Comunale Uras 

@@ -211,6 +211,8 @@ Geo: Geo(latitude=37.5737465, longitude=15.121129)
 
 <strong>ASD I CICLOPI - SSD UNIME ARL</strong>
 
+**Risultato: 1-28**
+
 Gara: 1028
 
 Campo: centro sportivo le siepi 

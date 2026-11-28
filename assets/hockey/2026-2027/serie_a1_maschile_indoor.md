@@ -6,6 +6,8 @@
 
 <strong>HCU RASSEMBLEMENT TORINO - ASD SUPERBA HC</strong>
 
+**Risultato: 5-2**
+
 Gara: 71
 
 Campo: CENTRO S. COMUNALE 
@@ -19,6 +21,8 @@ Geo: Geo(latitude=45.2404163, longitude=8.6981976)
 ## Sab 28/11/2026 14.00
 
 <strong>ASD ADIGE UHC - GENOVA HOCKEY 1980</strong>
+
+**Risultato: 6-10**
 
 Gara: 72
 
@@ -34,6 +38,8 @@ Geo: Geo(latitude=45.2404163, longitude=8.6981976)
 
 <strong>HC SAVONA - UTOR HOCKEY CLUB ROMA</strong>
 
+**Risultato: 3-5**
+
 Gara: 73
 
 Campo: CENTRO S. COMUNALE 
@@ -47,6 +53,8 @@ Geo: Geo(latitude=45.2404163, longitude=8.6981976)
 ## Sab 28/11/2026 16.00
 
 <strong>GENOVA HOCKEY 1980 - HCU RASSEMBLEMENT TORINO</strong>
+
+**Risultato: 5-5**
 
 Gara: 74
 
@@ -62,6 +70,8 @@ Geo: Geo(latitude=45.2404163, longitude=8.6981976)
 
 <strong>UTOR HOCKEY CLUB ROMA - ASD ADIGE UHC</strong>
 
+**Risultato: 4-1**
+
 Gara: 75
 
 Campo: CENTRO S. COMUNALE 
@@ -75,6 +85,8 @@ Geo: Geo(latitude=45.2404163, longitude=8.6981976)
 ## Sab 28/11/2026 18.00
 
 <strong>ASD SUPERBA HC - HC SAVONA</strong>
+
+**Risultato: 4-6**
 
 Gara: 76
 
