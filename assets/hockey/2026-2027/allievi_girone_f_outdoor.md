@@ -44,6 +44,8 @@ Geo: Geo(latitude=39.204954, longitude=9.1401682)
 
 <strong>A.S.D. POLISPORTIVA  JUVENILIA - CUS CAGLIARI</strong>
 
+**Risultato: 15-0**
+
 Gara: 1061
 
 Campo: Comunale Uras 
