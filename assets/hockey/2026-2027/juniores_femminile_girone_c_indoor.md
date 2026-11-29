@@ -6,6 +6,8 @@
 
 <strong>HOCKEY POTENZA PICENA - AZ HOCKEY TEAM</strong>
 
+**Risultato: 6-0**
+
 Gara: 322
 
 Campo: PALAPRINCIPI 
@@ -20,6 +22,8 @@ Geo: Geo(latitude=43.3544767, longitude=13.6977743)
 
 <strong>AZ HOCKEY TEAM - BUTTERFLY ROMA H.C.C.</strong>
 
+**Risultato: 0-9**
+
 Gara: 323
 
 Campo: PALAPRINCIPI 
@@ -33,6 +37,8 @@ Geo: Geo(latitude=43.3544767, longitude=13.6977743)
 ## Dom 29/11/2026 16.00
 
 <strong>BUTTERFLY ROMA H.C.C. - HOCKEY POTENZA PICENA</strong>
+
+**Risultato: 1-0**
 
 Gara: 324
 

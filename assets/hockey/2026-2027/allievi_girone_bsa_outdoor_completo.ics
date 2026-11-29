@@ -2,28 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Allievi - OUTDOOR  - Girone B1 / Giornata 1\nGara 400\nImpianti L. Merigliano - via J. Corrado\, 4 Padova\nPOLISPORTIVA CAMELOT - HOCKEY CUSCUBE BRESCIA
-GEO:45.391408;11.805849
-LOCATION:Padova\, Veneto\, Italia
-DTSTART:20261018T110000Z
-SUMMARY:Allievi - OUTDOOR  - Girone B1 / Giornata 1 - POLISPORTIVA CAMELOT - HOCKEY CUSCUBE BRESCIA
-UID:8917b49a-ad4f-4d39-8519-e4c7f1c8c436@8917.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Allievi - OUTDOOR  - Girone B1 / Giornata 6\nGara 868\nComunale San Polo - Via Giotto\, 1 Brescia\nHOCKEY CUSCUBE BRESCIA - HOCKEY CLUB RIVA
-GEO:45.449027;10.227648
-LOCATION:1\, Via Giotto\, Montirone\, Brescia\, Lombardia\, 25010\, Italia
-DTSTART:20270425T090000Z
-SUMMARY:Allievi - OUTDOOR  - Girone B1 / Giornata 6 - HOCKEY CUSCUBE BRESCIA - HOCKEY CLUB RIVA
-UID:ec916ddd-3ff3-40ef-8871-06bf56204d31@ec91.org
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Allievi - OUTDOOR  - Girone B1 / Giornata 4\nGara 864\nComunale San Polo - Via Giotto\, 1 Brescia\nHOCKEY CUSCUBE BRESCIA - POLISPORTIVA CAMELOT
 GEO:45.449027;10.227648
 LOCATION:1\, Via Giotto\, Montirone\, Brescia\, Lombardia\, 25010\, Italia
 DTSTART:20270321T120000Z
 SUMMARY:Allievi - OUTDOOR  - Girone B1 / Giornata 4 - HOCKEY CUSCUBE BRESCIA - POLISPORTIVA CAMELOT
-UID:23b483dc-2414-411d-b2a7-120545fff151@23b4.org
+UID:234d37b3-1ea9-479f-a0df-6ffd0a8601a3@234d.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allievi - OUTDOOR  - Girone B1 / Giornata 3\nGara 404\nCampo Hockey Club Riva - Via Mazzoldi\, snc Riva del Garda\nHOCKEY CLUB RIVA - HOCKEY CUSCUBE BRESCIA\n\nRisultato: 17-0
@@ -31,7 +15,15 @@ GEO:45.888250;10.862919
 LOCATION:Via Sisto Mazzoldi\, Sant'Alessandro\, Riva del Garda\, Comunità Alto Garda e Ledro\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38066\, Italia
 DTSTART:20261023T160000Z
 SUMMARY:Allievi - OUTDOOR  - Girone B1 / Giornata 3 - HOCKEY CLUB RIVA - HOCKEY CUSCUBE BRESCIA
-UID:83e7e57a-6a48-4a8f-8dd4-65310a2fed08@83e7.org
+UID:635efd9d-853c-48f0-9ec8-3c562580bce8@635e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Allievi - OUTDOOR  - Girone B1 / Giornata 6\nGara 868\nComunale San Polo - Via Giotto\, 1 Brescia\nHOCKEY CUSCUBE BRESCIA - HOCKEY CLUB RIVA
+GEO:45.449027;10.227648
+LOCATION:1\, Via Giotto\, Montirone\, Brescia\, Lombardia\, 25010\, Italia
+DTSTART:20270425T090000Z
+SUMMARY:Allievi - OUTDOOR  - Girone B1 / Giornata 6 - HOCKEY CUSCUBE BRESCIA - HOCKEY CLUB RIVA
+UID:84eb64cf-8fdf-43e5-a23e-d45ec1e10a9f@84eb.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allievi - OUTDOOR  - Girone B1 / Giornata 5\nGara 867\nCampo Hockey Club Riva - Via Mazzoldi\, snc Riva del Garda\nHOCKEY CLUB RIVA - POLISPORTIVA CAMELOT
@@ -39,7 +31,15 @@ GEO:45.888250;10.862919
 LOCATION:Via Sisto Mazzoldi\, Sant'Alessandro\, Riva del Garda\, Comunità Alto Garda e Ledro\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38066\, Italia
 DTSTART:20270411T090000Z
 SUMMARY:Allievi - OUTDOOR  - Girone B1 / Giornata 5 - HOCKEY CLUB RIVA - POLISPORTIVA CAMELOT
-UID:e5c2ce1d-eb8a-4666-b347-342a749093ce@e5c2.org
+UID:85ce9da7-fbc9-4074-8aa8-07f90826cb1c@85ce.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Allievi - OUTDOOR  - Girone B1 / Giornata 1\nGara 400\nImpianti L. Merigliano - via J. Corrado\, 4 Padova\nPOLISPORTIVA CAMELOT - HOCKEY CUSCUBE BRESCIA
+GEO:45.391408;11.805849
+LOCATION:Padova\, Veneto\, Italia
+DTSTART:20261018T110000Z
+SUMMARY:Allievi - OUTDOOR  - Girone B1 / Giornata 1 - POLISPORTIVA CAMELOT - HOCKEY CUSCUBE BRESCIA
+UID:5550ac47-e129-4089-b244-cf4565d660ed@5550.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allievi - OUTDOOR  - Girone B1 / Giornata 2\nGara 403\nImpianti L. Merigliano - via J. Corrado\, 4 Padova\nPOLISPORTIVA CAMELOT - HOCKEY CLUB RIVA\n\nRisultato: 1-11
@@ -47,6 +47,6 @@ GEO:45.391408;11.805849
 LOCATION:Padova\, Veneto\, Italia
 DTSTART:20261025T110000Z
 SUMMARY:Allievi - OUTDOOR  - Girone B1 / Giornata 2 - POLISPORTIVA CAMELOT - HOCKEY CLUB RIVA
-UID:7fc89b84-064c-488c-b934-2d925de7e506@7fc8.org
+UID:797c202c-df29-4dc6-a426-caf14f612c29@797c.org
 END:VEVENT
 END:VCALENDAR

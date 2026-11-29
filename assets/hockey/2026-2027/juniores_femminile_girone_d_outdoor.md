@@ -6,6 +6,8 @@
 
 <strong>S.G. AMSICORA ASD - POLISPORTIVA GALATEA ASD</strong>
 
+**Risultato: 2-0**
+
 Gara: 1063
 
 Campo: AMSICORA 

@@ -6,6 +6,8 @@
 
 <strong>ASD HOCKEY CLUB ROMA - AZ HOCKEY TEAM</strong>
 
+**Risultato: 8-0**
+
 Gara: 370
 
 Campo: TENSOSTRUTTURA C/O PARROCCHIA SACRA FAMIGLIA DEL DIVINO AMORE 
@@ -19,6 +21,8 @@ Geo: Geo(latitude=41.7756166, longitude=12.5459376)
 ## Dom 29/11/2026 12.00
 
 <strong>POLISPORTIVA L'AQUILA HOCKEY - HOCKEY POTENZA PICENA</strong>
+
+**Risultato: 3-8**
 
 Gara: 371
 
@@ -34,6 +38,8 @@ Geo: Geo(latitude=41.7756166, longitude=12.5459376)
 
 <strong>ASD HOCKEY CLUB MOGLIANO - ASD HOCKEY CLUB ROMA</strong>
 
+**Risultato: 2-6**
+
 Gara: 372
 
 Campo: TENSOSTRUTTURA C/O PARROCCHIA SACRA FAMIGLIA DEL DIVINO AMORE 
@@ -48,6 +54,8 @@ Geo: Geo(latitude=41.7756166, longitude=12.5459376)
 
 <strong>AZ HOCKEY TEAM - POLISPORTIVA L'AQUILA HOCKEY</strong>
 
+**Risultato: 1-8**
+
 Gara: 373
 
 Campo: TENSOSTRUTTURA C/O PARROCCHIA SACRA FAMIGLIA DEL DIVINO AMORE 
@@ -61,6 +69,8 @@ Geo: Geo(latitude=41.7756166, longitude=12.5459376)
 ## Dom 29/11/2026 15.00
 
 <strong>HOCKEY POTENZA PICENA - ASD HOCKEY CLUB MOGLIANO</strong>
+
+**Risultato: 8-3**
 
 Gara: 374
 

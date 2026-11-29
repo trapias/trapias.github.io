@@ -70,6 +70,8 @@ Geo: Geo(latitude=41.8204854, longitude=12.4562685)
 
 <strong>LAZIO HOCKEY - BUTTERFLY ROMA H.C.C.</strong>
 
+**Risultato: 2-15**
+
 Gara: 706
 
 Campo: COMPL.SPORT.TRE FONTANE ESEDRA SINISTRA 

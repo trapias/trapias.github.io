@@ -107,6 +107,8 @@ Geo: Geo(latitude=42.3548544, longitude=13.3944939)
 
 <strong>HOCKEY CLUB TIBERINA A.S.D. - BUTTERFLY ROMA H.C.C.</strong>
 
+**Risultato: 11-0**
+
 Gara: 978
 
 Campo: EUROMA STADIUM 

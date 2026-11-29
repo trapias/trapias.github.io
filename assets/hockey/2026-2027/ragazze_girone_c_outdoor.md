@@ -57,6 +57,8 @@ Geo: Geo(latitude=44.4277407, longitude=8.9197437)
 
 <strong>H.C. GENOVA - CUS PISA ASD</strong>
 
+**Risultato: 1-10**
+
 Gara: 933
 
 Campo: CAMPO G.ARNALDI 

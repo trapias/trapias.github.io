@@ -2,28 +2,20 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Ragazzi - OUTDOOR  - Girone E2 / Giornata 5\nGara 572\nEUROMA STADIUM - Via Bilbao\, 12 Roma\nTEVERE EUR HOCKEY ASD - LAZIO HOCKEY
-GEO:41.820485;12.456269
-LOCATION:12\, Via Bilbao\, Torrino\, Municipio Roma IX\, Roma\, Roma Capitale\, Lazio\, 00144\, Italia
-DTSTART:20270321T110000Z
-SUMMARY:Ragazzi - OUTDOOR  - Girone E2 / Giornata 5 - TEVERE EUR HOCKEY ASD - LAZIO HOCKEY
-UID:aaa5f634-1661-4336-817f-8c7a1346bf99@aaa5.org
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Ragazzi - OUTDOOR  - Girone E2 / Giornata 4\nGara 571\nCampo Sportivo Comunale Hockey Loc. Cretara - Via dei Gladioli\, snc Avezzano\nAZ HOCKEY TEAM - TEVERE EUR HOCKEY ASD
 GEO:42.043231;13.437583
 LOCATION:Via dei Gladioli\, Avezzano\, L'Aquila\, 67051\, Italia
 DTSTART:20270307T130000Z
 SUMMARY:Ragazzi - OUTDOOR  - Girone E2 / Giornata 4 - AZ HOCKEY TEAM - TEVERE EUR HOCKEY ASD
-UID:c2e243ab-875c-4b58-acb5-0f42329ed867@c2e2.org
+UID:63f72949-90b5-4195-a4fd-6e5c2c93ff0e@63f7.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Ragazzi - OUTDOOR  - Girone E2 / Giornata 6\nGara 573\nCampo Sportivo Comunale Hockey Loc. Cretara - Via dei Gladioli\, snc Avezzano\nAZ HOCKEY TEAM - LAZIO HOCKEY
-GEO:42.043231;13.437583
-LOCATION:Via dei Gladioli\, Avezzano\, L'Aquila\, 67051\, Italia
-DTSTART:20270411T100000Z
-SUMMARY:Ragazzi - OUTDOOR  - Girone E2 / Giornata 6 - AZ HOCKEY TEAM - LAZIO HOCKEY
-UID:04303aa0-a654-4652-b228-edc661a087d4@0430.org
+DESCRIPTION:Ragazzi - OUTDOOR  - Girone E2 / Giornata 5\nGara 572\nEUROMA STADIUM - Via Bilbao\, 12 Roma\nTEVERE EUR HOCKEY ASD - LAZIO HOCKEY
+GEO:41.820485;12.456269
+LOCATION:12\, Via Bilbao\, Torrino\, Municipio Roma IX\, Roma\, Roma Capitale\, Lazio\, 00144\, Italia
+DTSTART:20270321T110000Z
+SUMMARY:Ragazzi - OUTDOOR  - Girone E2 / Giornata 5 - TEVERE EUR HOCKEY ASD - LAZIO HOCKEY
+UID:4024c010-b89d-4d5d-9c85-4a24da0c0aaf@4024.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Ragazzi - OUTDOOR  - Girone E2 / Giornata 3\nGara 570\nCOMPL.SPORT.TRE FONTANE ESEDRA SINISTRA - VIA TRE FONTANE\, 25 ROMA\nLAZIO HOCKEY - AZ HOCKEY TEAM\n\nRisultato: 6-0
@@ -31,7 +23,15 @@ GEO:41.838527;12.476376
 LOCATION:Via delle Tre Fontane\, E.U.R.\, Municipio Roma IX\, Roma\, Roma Capitale\, Lazio\, 00142\, Italia
 DTSTART:20261115T110000Z
 SUMMARY:Ragazzi - OUTDOOR  - Girone E2 / Giornata 3 - LAZIO HOCKEY - AZ HOCKEY TEAM
-UID:bba97e56-f41d-4cf6-9918-e370cb0302d0@bba9.org
+UID:fdedd0cd-a9f1-4312-b27f-e3ad527bd56e@fded.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Ragazzi - OUTDOOR  - Girone E2 / Giornata 6\nGara 573\nCampo Sportivo Comunale Hockey Loc. Cretara - Via dei Gladioli\, snc Avezzano\nAZ HOCKEY TEAM - LAZIO HOCKEY
+GEO:42.043231;13.437583
+LOCATION:Via dei Gladioli\, Avezzano\, L'Aquila\, 67051\, Italia
+DTSTART:20270411T100000Z
+SUMMARY:Ragazzi - OUTDOOR  - Girone E2 / Giornata 6 - AZ HOCKEY TEAM - LAZIO HOCKEY
+UID:354430a7-858e-43a0-8db2-6443f786bae1@3544.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Ragazzi - OUTDOOR  - Girone E2 / Giornata 1\nGara 568\nEUROMA STADIUM - Via Bilbao\, 12 Roma\nTEVERE EUR HOCKEY ASD - AZ HOCKEY TEAM\n\nRisultato: 3-1
@@ -39,7 +39,7 @@ GEO:41.820485;12.456269
 LOCATION:12\, Via Bilbao\, Torrino\, Municipio Roma IX\, Roma\, Roma Capitale\, Lazio\, 00144\, Italia
 DTSTART:20261107T150000Z
 SUMMARY:Ragazzi - OUTDOOR  - Girone E2 / Giornata 1 - TEVERE EUR HOCKEY ASD - AZ HOCKEY TEAM
-UID:84d6dfda-9118-48ea-b413-cb57e3a6e500@84d6.org
+UID:1b9fda9a-2420-4cc6-9c6a-4456676613b7@1b9f.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Ragazzi - OUTDOOR  - Girone E2 / Giornata 2\nGara 569\nCOMPL.SPORT.TRE FONTANE ESEDRA SINISTRA - VIA TRE FONTANE\, 25 ROMA\nLAZIO HOCKEY - TEVERE EUR HOCKEY ASD\n\nRisultato: 1-1
@@ -47,6 +47,6 @@ GEO:41.838527;12.476376
 LOCATION:Via delle Tre Fontane\, E.U.R.\, Municipio Roma IX\, Roma\, Roma Capitale\, Lazio\, 00142\, Italia
 DTSTART:20261018T100000Z
 SUMMARY:Ragazzi - OUTDOOR  - Girone E2 / Giornata 2 - LAZIO HOCKEY - TEVERE EUR HOCKEY ASD
-UID:981c014b-464d-424b-be4a-5b66be66b9fa@981c.org
+UID:f72fa799-3bf7-4dd8-af04-f77bbc94268f@f72f.org
 END:VEVENT
 END:VCALENDAR

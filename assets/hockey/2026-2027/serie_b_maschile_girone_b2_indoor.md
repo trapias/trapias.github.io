@@ -6,6 +6,8 @@
 
 <strong>A.R.FINCANTIERI A.S.D. - HC GRANTORTO A</strong>
 
+**Risultato: 1-7**
+
 Gara: 392
 
 Campo: palestra macoratti 
@@ -19,6 +21,8 @@ Geo: Geo(latitude=45.8967164, longitude=13.4911036)
 ## Dom 29/11/2026 12.00
 
 <strong>HC GRANTORTO B - HOCKEY CUSCUBE BRESCIA</strong>
+
+**Risultato: 2-8**
 
 Gara: 393
 
@@ -34,6 +38,8 @@ Geo: Geo(latitude=45.8967164, longitude=13.4911036)
 
 <strong>A.R.FINCANTIERI A.S.D. - HC GRANTORTO B</strong>
 
+**Risultato: 3-7**
+
 Gara: 394
 
 Campo: palestra macoratti 
@@ -47,6 +53,8 @@ Geo: Geo(latitude=45.8967164, longitude=13.4911036)
 ## Dom 29/11/2026 14.30
 
 <strong>HC GRANTORTO A - HOCKEY CUSCUBE BRESCIA</strong>
+
+**Risultato: 7-6**
 
 Gara: 395
 
@@ -62,6 +70,8 @@ Geo: Geo(latitude=45.8967164, longitude=13.4911036)
 
 <strong>HC GRANTORTO A - HC GRANTORTO B</strong>
 
+**Risultato: 7-2**
+
 Gara: 396
 
 Campo: palestra macoratti 
@@ -75,6 +85,8 @@ Geo: Geo(latitude=45.8967164, longitude=13.4911036)
 ## Dom 29/11/2026 16.30
 
 <strong>HOCKEY CUSCUBE BRESCIA - A.R.FINCANTIERI A.S.D.</strong>
+
+**Risultato: 8-5**
 
 Gara: 397
 
