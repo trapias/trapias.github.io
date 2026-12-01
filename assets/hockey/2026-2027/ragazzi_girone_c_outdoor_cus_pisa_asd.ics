@@ -2,20 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Ragazzi - OUTDOOR  - Girone C / Giornata 2\nGara 391\nCP BARCA - Bologna - VIA SANZIO\, 8\, 2 Bologna\nHOCKEY TEAM BOLOGNA - CUS PISA ASD\n\nRisultato: 7-0
-GEO:44.494706;11.280302
-LOCATION:8\, Via Raffaello Sanzio\, Barca\, Borgo Panigale-Reno\, Casteldebole\, Bologna\, Emilia-Romagna\, 40133\, Italia
-DTSTART:20261011T093000Z
-SUMMARY:Ragazzi - OUTDOOR  - Girone C / Giornata 2 - HOCKEY TEAM BOLOGNA - CUS PISA ASD
-UID:f40b9c0a-34b9-471e-bfa7-297746949262@f40b.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Ragazzi - OUTDOOR  - Girone C / Giornata 4\nGara 394\nSport Arena - Via Avvenire Paterlini\, snc Reggio nell'Emilia\nASD CITTA' DEL TRICOLORE - CUS PISA ASD
-GEO:44.708262;10.635422
-LOCATION:Via Avvenire Paterlini\, Tribunale\, San Paolo Tribunale\, Reggio Emilia\, Reggio nell'Emilia\, Emilia-Romagna\, 42121\, Italia
-DTSTART:20270314T120000Z
-SUMMARY:Ragazzi - OUTDOOR  - Girone C / Giornata 4 - ASD CITTA' DEL TRICOLORE - CUS PISA ASD
-UID:a6245736-4fa8-4874-8e26-9931759193ee@a624.org
+DESCRIPTION:Ragazzi - OUTDOOR  - Girone C / Giornata 6\nGara 399\nHOCKEY STADIUM ANDREA BRUSCHI - VIA PER MONTAGNANA\, 330 MONTAGNANA (pT)\nCUS PISA ASD - HOCKEY CLUB BONDENO
+GEO:43.950983;10.829288
+LOCATION:Via per Montagnana\, Montagnana\, Marliana\, Pistoia\, Toscana\, 51130\, Italia
+DTSTART:20270502T133000Z
+SUMMARY:Ragazzi - OUTDOOR  - Girone C / Giornata 6 - CUS PISA ASD - HOCKEY CLUB BONDENO
+UID:46ee6b74-329e-42bb-8114-af98b5c8c6eb@46ee.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Ragazzi - OUTDOOR  - Girone C / Giornata 5\nGara 397\nHOCKEY STADIUM ANDREA BRUSCHI - VIA PER MONTAGNANA\, 330 MONTAGNANA (pT)\nCUS PISA ASD - HOCKEY TEAM BOLOGNA
@@ -23,7 +15,7 @@ GEO:43.950983;10.829288
 LOCATION:Via per Montagnana\, Montagnana\, Marliana\, Pistoia\, Toscana\, 51130\, Italia
 DTSTART:20270404T090000Z
 SUMMARY:Ragazzi - OUTDOOR  - Girone C / Giornata 5 - CUS PISA ASD - HOCKEY TEAM BOLOGNA
-UID:ff4aa597-505a-4cea-ab76-771aa7a8a890@ff4a.org
+UID:b7b14ea7-94ba-4f50-bc1e-eefab9a5b2de@b7b1.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Ragazzi - OUTDOOR  - Girone C / Giornata 3\nGara 393\nA. GIATTI - VIA NAPOLEONICA\, 87 BONDENO\nHOCKEY CLUB BONDENO - CUS PISA ASD\n\nRisultato: 2-0
@@ -31,15 +23,15 @@ GEO:44.880264;11.425681
 LOCATION:87\, Via Napoleonica\, Schiavona\, Ospitale\, Bondeno\, Unione Alto Ferrarese\, Ferrara\, Emilia-Romagna\, 44012\, Italia
 DTSTART:20261108T120000Z
 SUMMARY:Ragazzi - OUTDOOR  - Girone C / Giornata 3 - HOCKEY CLUB BONDENO - CUS PISA ASD
-UID:9b431718-ae33-43ba-9a49-c6537fc6c8c2@9b43.org
+UID:023f7690-3f10-4066-b176-4d57ee6e495f@023f.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Ragazzi - OUTDOOR  - Girone C / Giornata 6\nGara 399\nHOCKEY STADIUM ANDREA BRUSCHI - VIA PER MONTAGNANA\, 330 MONTAGNANA (pT)\nCUS PISA ASD - HOCKEY CLUB BONDENO
-GEO:43.950983;10.829288
-LOCATION:Via per Montagnana\, Montagnana\, Marliana\, Pistoia\, Toscana\, 51130\, Italia
-DTSTART:20270502T133000Z
-SUMMARY:Ragazzi - OUTDOOR  - Girone C / Giornata 6 - CUS PISA ASD - HOCKEY CLUB BONDENO
-UID:a1ec3f2c-916a-47cb-944a-397fb48332b0@a1ec.org
+DESCRIPTION:Ragazzi - OUTDOOR  - Girone C / Giornata 2\nGara 391\nCP BARCA - Bologna - VIA SANZIO\, 8\, 2 Bologna\nHOCKEY TEAM BOLOGNA - CUS PISA ASD\n\nRisultato: 7-0
+GEO:44.494706;11.280302
+LOCATION:8\, Via Raffaello Sanzio\, Barca\, Borgo Panigale-Reno\, Casteldebole\, Bologna\, Emilia-Romagna\, 40133\, Italia
+DTSTART:20261011T093000Z
+SUMMARY:Ragazzi - OUTDOOR  - Girone C / Giornata 2 - HOCKEY TEAM BOLOGNA - CUS PISA ASD
+UID:572007a7-625a-4dbf-9b3c-0c5728d34f29@5720.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Ragazzi - OUTDOOR  - Girone C / Giornata 1\nGara 388\nHOCKEY STADIUM ANDREA BRUSCHI - VIA PER MONTAGNANA\, 330 MONTAGNANA (pT)\nCUS PISA ASD - ASD CITTA' DEL TRICOLORE\n\nRisultato: 18-0
@@ -47,6 +39,14 @@ GEO:43.950983;10.829288
 LOCATION:Via per Montagnana\, Montagnana\, Marliana\, Pistoia\, Toscana\, 51130\, Italia
 DTSTART:20260927T103000Z
 SUMMARY:Ragazzi - OUTDOOR  - Girone C / Giornata 1 - CUS PISA ASD - ASD CITTA' DEL TRICOLORE
-UID:dced8e5f-5184-4e31-a89d-227c30da39db@dced.org
+UID:21e2c089-0bf8-477a-85b5-f6864b120373@21e2.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Ragazzi - OUTDOOR  - Girone C / Giornata 4\nGara 394\nSport Arena - Via Avvenire Paterlini\, snc Reggio nell'Emilia\nASD CITTA' DEL TRICOLORE - CUS PISA ASD
+GEO:44.708262;10.635422
+LOCATION:Via Avvenire Paterlini\, Tribunale\, San Paolo Tribunale\, Reggio Emilia\, Reggio nell'Emilia\, Emilia-Romagna\, 42121\, Italia
+DTSTART:20270314T120000Z
+SUMMARY:Ragazzi - OUTDOOR  - Girone C / Giornata 4 - ASD CITTA' DEL TRICOLORE - CUS PISA ASD
+UID:e364d782-a7c2-49a4-b5ac-f584849109de@e364.org
 END:VEVENT
 END:VCALENDAR

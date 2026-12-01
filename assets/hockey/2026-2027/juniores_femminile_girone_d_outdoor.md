@@ -25,6 +25,8 @@ Geo: Geo(latitude=39.204954, longitude=9.1401682)
 
 <strong>POLISPORTIVA GALATEA ASD - S.G. AMSICORA ASD</strong>
 
+**Risultato: 1-1**
+
 Gara: 1064
 
 Campo: AMSICORA 
