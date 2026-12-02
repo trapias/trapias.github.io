@@ -18,7 +18,7 @@ Location: 1, Via dei Salinieri, Monte Mixi, Casteddu/Cagliari, Sardigna/Sardegna
 Geo: Geo(latitude=39.204954, longitude=9.1401682)
 
 
-## -
+## Ven 04/12/2026 19.30
 
 <strong>FORTITUDO HOCKEY CAGLIARI - CUS CAGLIARI</strong>
 
@@ -80,7 +80,7 @@ Location: 1, Via dei Salinieri, Monte Mixi, Casteddu/Cagliari, Sardigna/Sardegna
 Geo: Geo(latitude=39.204954, longitude=9.1401682)
 
 
-## Dom 28/02/2027 11.00
+## Mer 09/12/2026 19.30
 
 <strong>POLISPORTIVA FERRINI CAGLIARI RIS. - FORTITUDO HOCKEY CAGLIARI</strong>
 
