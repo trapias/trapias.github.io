@@ -2,28 +2,20 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Serie B Maschile - Indoor  - Girone B2 / Giornata 1\nGara 396\npalestra macoratti - PIAZZALE ATLETI AZZURRI D'ITALIA GRADISCA D'ISONZO\nHC GRANTORTO A - HC GRANTORTO B\n\nRisultato: 7-2
-GEO:45.896716;13.491104
-LOCATION:Piazzale Atleti Azzurri d'Italia\, Gradisca d'Isonzo / Gardiscje\, Gorizia / Gurize / Gorica\, Friuli-Venezia Giulia\, 34072\, Italia
-DTSTART:20261129T143000Z
-SUMMARY:Serie B Maschile - Indoor  - Girone B2 / Giornata 1 - HC GRANTORTO A - HC GRANTORTO B
-UID:e477a046-08a3-409b-bb4d-d46ffd248a42@e477.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Serie B Maschile - Indoor  - Girone B2 / Giornata 2\nGara 403\nPolivalente Verrocchio - Via Verrocchio\, 328 Brescia\nHC GRANTORTO B - HOCKEY CUSCUBE BRESCIA
-GEO:45.519604;10.258212
-LOCATION:Biblioteca San Polo - Parco dei Libri\, 328\, Via Andrea del Verrocchio\, San Polo Cimabue\, Zona Est\, Brescia\, Lombardia\, 25124\, Italia
-DTSTART:20270106T153000Z
-SUMMARY:Serie B Maschile - Indoor  - Girone B2 / Giornata 2 - HC GRANTORTO B - HOCKEY CUSCUBE BRESCIA
-UID:f3671353-186a-405b-87e2-e52a70cace1c@f367.org
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Serie B Maschile - Indoor  - Girone B2 / Giornata 1\nGara 393\npalestra macoratti - PIAZZALE ATLETI AZZURRI D'ITALIA GRADISCA D'ISONZO\nHC GRANTORTO B - HOCKEY CUSCUBE BRESCIA\n\nRisultato: 2-8
 GEO:45.896716;13.491104
 LOCATION:Piazzale Atleti Azzurri d'Italia\, Gradisca d'Isonzo / Gardiscje\, Gorizia / Gurize / Gorica\, Friuli-Venezia Giulia\, 34072\, Italia
 DTSTART:20261129T110000Z
 SUMMARY:Serie B Maschile - Indoor  - Girone B2 / Giornata 1 - HC GRANTORTO B - HOCKEY CUSCUBE BRESCIA
-UID:84787c5b-34d4-4078-900a-6493712e5574@8478.org
+UID:b6e9431f-8529-4e36-98d9-1683252e7cb1@b6e9.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Serie B Maschile - Indoor  - Girone B2 / Giornata 1\nGara 396\npalestra macoratti - PIAZZALE ATLETI AZZURRI D'ITALIA GRADISCA D'ISONZO\nHC GRANTORTO A - HC GRANTORTO B\n\nRisultato: 7-2
+GEO:45.896716;13.491104
+LOCATION:Piazzale Atleti Azzurri d'Italia\, Gradisca d'Isonzo / Gardiscje\, Gorizia / Gurize / Gorica\, Friuli-Venezia Giulia\, 34072\, Italia
+DTSTART:20261129T143000Z
+SUMMARY:Serie B Maschile - Indoor  - Girone B2 / Giornata 1 - HC GRANTORTO A - HC GRANTORTO B
+UID:baa98c1b-2acf-4970-9c50-63e180b59e23@baa9.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Serie B Maschile - Indoor  - Girone B2 / Giornata 2\nGara 398\nPolivalente Verrocchio - Via Verrocchio\, 328 Brescia\nHC GRANTORTO A - HC GRANTORTO B
@@ -31,7 +23,15 @@ GEO:45.519604;10.258212
 LOCATION:Biblioteca San Polo - Parco dei Libri\, 328\, Via Andrea del Verrocchio\, San Polo Cimabue\, Zona Est\, Brescia\, Lombardia\, 25124\, Italia
 DTSTART:20270106T100000Z
 SUMMARY:Serie B Maschile - Indoor  - Girone B2 / Giornata 2 - HC GRANTORTO A - HC GRANTORTO B
-UID:eca1ca74-cb41-4d4a-b493-444c59d48613@eca1.org
+UID:6148f1be-43e5-4299-9bd1-a364d2758eab@6148.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Serie B Maschile - Indoor  - Girone B2 / Giornata 2\nGara 403\nPolivalente Verrocchio - Via Verrocchio\, 328 Brescia\nHC GRANTORTO B - HOCKEY CUSCUBE BRESCIA
+GEO:45.519604;10.258212
+LOCATION:Biblioteca San Polo - Parco dei Libri\, 328\, Via Andrea del Verrocchio\, San Polo Cimabue\, Zona Est\, Brescia\, Lombardia\, 25124\, Italia
+DTSTART:20270106T153000Z
+SUMMARY:Serie B Maschile - Indoor  - Girone B2 / Giornata 2 - HC GRANTORTO B - HOCKEY CUSCUBE BRESCIA
+UID:c1a0ed76-7ad7-4d61-b81b-03f008d44b28@c1a0.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Serie B Maschile - Indoor  - Girone B2 / Giornata 2\nGara 401\nPolivalente Verrocchio - Via Verrocchio\, 328 Brescia\nA.R.FINCANTIERI A.S.D. - HC GRANTORTO B
@@ -39,7 +39,7 @@ GEO:45.519604;10.258212
 LOCATION:Biblioteca San Polo - Parco dei Libri\, 328\, Via Andrea del Verrocchio\, San Polo Cimabue\, Zona Est\, Brescia\, Lombardia\, 25124\, Italia
 DTSTART:20270106T133000Z
 SUMMARY:Serie B Maschile - Indoor  - Girone B2 / Giornata 2 - A.R.FINCANTIERI A.S.D. - HC GRANTORTO B
-UID:fa14e26e-13a6-47bd-97e9-828d13d313e8@fa14.org
+UID:51880896-0008-4c11-a36b-5c538986dafe@5188.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Serie B Maschile - Indoor  - Girone B2 / Giornata 1\nGara 394\npalestra macoratti - PIAZZALE ATLETI AZZURRI D'ITALIA GRADISCA D'ISONZO\nA.R.FINCANTIERI A.S.D. - HC GRANTORTO B\n\nRisultato: 3-7
@@ -47,6 +47,6 @@ GEO:45.896716;13.491104
 LOCATION:Piazzale Atleti Azzurri d'Italia\, Gradisca d'Isonzo / Gardiscje\, Gorizia / Gurize / Gorica\, Friuli-Venezia Giulia\, 34072\, Italia
 DTSTART:20261129T123000Z
 SUMMARY:Serie B Maschile - Indoor  - Girone B2 / Giornata 1 - A.R.FINCANTIERI A.S.D. - HC GRANTORTO B
-UID:e388f650-eb8a-48ab-9ad1-83eafde6acd6@e388.org
+UID:cfeea09d-7ed8-46d5-9989-a9c02074a401@cfee.org
 END:VEVENT
 END:VCALENDAR
