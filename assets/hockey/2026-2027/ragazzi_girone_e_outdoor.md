@@ -1,6 +1,6 @@
 
 
-# Ragazzi - OUTDOOR  - Girone E / Giornata 1
+# Ragazzi - OUTDOOR  - Girone F / Giornata 1
 
 ## Dom 13/12/2026 11.00
 
@@ -17,7 +17,7 @@ Geo: Geo(latitude=38.2255449, longitude=15.5532721)
 
 
 
-# Ragazzi - OUTDOOR  - Girone E / Giornata 2
+# Ragazzi - OUTDOOR  - Girone F / Giornata 2
 
 ## Sab 17/04/2027 15.30
 

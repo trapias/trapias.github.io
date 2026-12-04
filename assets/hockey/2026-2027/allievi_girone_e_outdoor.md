@@ -197,6 +197,8 @@ Geo: Geo(latitude=38.1483059, longitude=15.2175523)
 
 <strong>VALVERDE HOCKEY 2018 - POLISPORTIVA GALATEA ASD</strong>
 
+**Risultato: 1-14**
+
 Gara: 1026
 
 Campo: Comunale Valverde 
