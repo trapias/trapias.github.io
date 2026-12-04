@@ -6,6 +6,28 @@
         <description>Updates for easyZip — a modern macOS archive browser.</description>
         <language>en</language>
         <item>
+            <title>Version 0.1.2</title>
+            <pubDate>Fri, 04 Dec 2026 16:08:37 GMT</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h3>Archive handling and preferences</h3>
+                <ul>
+                    <li>Open single-file Gzip, Bzip2, XZ and Zstandard streams without decompressing them to populate the file list.</li>
+                    <li>Keep existing files until their replacements finish extracting. Interrupted or failed extraction discards the temporary output.</li>
+                    <li>Use Zstandard with native support or an installed <code>zstd</code> executable.</li>
+                    <li>Choose the default compression preset, suggested extraction folder and how EasyZip handles existing files in General settings.</li>
+                    <li>Find the Buy Me a Coffee link in About easyZip.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://www.trapias.it/assets/Mac/easyZip/easyZip-0.1.2.dmg"
+                sparkle:edSignature="AnqWhUU6/9rr+JewtM4HdAYr/miYGifN/mKeZmg8mjxj9Z+VXVUBjjiag8gsn3IkGRov+ViRPyrTPYzvKluDAQ=="
+                length="2592285"
+                type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 0.1.1</title>
             <pubDate>Wed, 13 May 2026 10:00:00 +0200</pubDate>
             <sparkle:version>2</sparkle:version>
