@@ -2,36 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Allievi - OUTDOOR  - Girone D2 / Giornata 2\nGara 724\nSTADIO HOCKEY POTENZA PICENA - CONTRADA SAN GIRIO\, SNC Potenza Picena\nH.POTENZA PICENA - L'AQUILA HOCKEY\n\nRisultato: 10-3
-GEO:43.386400;13.654670
-LOCATION:Contrada San Girio\, San Girio\, Potenza Picena\, Macerata\, Italia
-DTSTART:20261025T140000Z
-SUMMARY:Allievi - OUTDOOR  - Girone D2 / Giornata 2 - H.POTENZA PICENA - L'AQUILA HOCKEY
-UID:eafb85aa-dfdd-4619-946e-e67a5b05196f@eafb.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Allievi - OUTDOOR  - Girone D2 / Giornata 4\nGara 728\nCampo Sportivo Comunale Hockey Loc. Cretara - Via dei Gladioli\, snc Avezzano\nAZ HOCKEY TEAM - L'AQUILA HOCKEY
-GEO:42.043231;13.437583
-LOCATION:Via dei Gladioli\, Avezzano\, L'Aquila\, 67051\, Italia
-DTSTART:20270306T120000Z
-SUMMARY:Allievi - OUTDOOR  - Girone D2 / Giornata 4 - AZ HOCKEY TEAM - L'AQUILA HOCKEY
-UID:68e7e9f4-3c5a-49b1-9752-c8b40149e2b6@68e7.org
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Allievi - OUTDOOR  - Girone D2 / Giornata 5\nGara 730\nOpera Salesiana San Giovanni Bosco - VIALE SAN GIOVANNI BOSCO\, 13 L'AQUILA\nL'AQUILA HOCKEY - H.POTENZA PICENA
 GEO:42.354854;13.394494
 LOCATION:Viale Don Bosco\, Quarto di San Pietro\, Torretta\, L'Aquila\, Abruzzo\, 67100\, Italia
 DTSTART:20270320T130000Z
 SUMMARY:Allievi - OUTDOOR  - Girone D2 / Giornata 5 - L'AQUILA HOCKEY - H.POTENZA PICENA
-UID:8aba22a2-5f3d-4fa4-8a90-37e8b3f4c1ec@8aba.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Allievi - OUTDOOR  - Girone D2 / Giornata 6\nGara 732\nOpera Salesiana San Giovanni Bosco - VIALE SAN GIOVANNI BOSCO\, 13 L'AQUILA\nL'AQUILA HOCKEY - ASD HOCKEY CLUB MOGLIANO
-GEO:42.354854;13.394494
-LOCATION:Viale Don Bosco\, Quarto di San Pietro\, Torretta\, L'Aquila\, Abruzzo\, 67100\, Italia
-DTSTART:20270404T100000Z
-SUMMARY:Allievi - OUTDOOR  - Girone D2 / Giornata 6 - L'AQUILA HOCKEY - ASD HOCKEY CLUB MOGLIANO
-UID:a98d0cfc-9265-41d2-bac3-ce5cdb7cd57d@a98d.org
+UID:646114aa-228c-47ec-aab9-240b77e785da@6461.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allievi - OUTDOOR  - Girone D2 / Giornata 3\nGara 726\nBAGLIANO - STRADA PROVINCIALE 72\, 25 MOGLIANO\nASD HOCKEY CLUB MOGLIANO - L'AQUILA HOCKEY\n\nRisultato: 5-3
@@ -39,7 +15,23 @@ GEO:43.172615;13.487342
 LOCATION:Strada Provinciale 72 Mogliano - Fiume\, Piani d'Ete\, Mogliano\, Macerata\, Marche\, 63834\, Italia
 DTSTART:20261108T120000Z
 SUMMARY:Allievi - OUTDOOR  - Girone D2 / Giornata 3 - ASD HOCKEY CLUB MOGLIANO - L'AQUILA HOCKEY
-UID:b2f54abe-071f-489f-943a-c667769174d3@b2f5.org
+UID:79bfef6f-8fe6-48ba-bb61-fe4b70946b68@79bf.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Allievi - OUTDOOR  - Girone D2 / Giornata 4\nGara 728\nCampo Sportivo Comunale Hockey Loc. Cretara - Via dei Gladioli\, snc Avezzano\nAZ HOCKEY TEAM - L'AQUILA HOCKEY
+GEO:42.043231;13.437583
+LOCATION:Via dei Gladioli\, Avezzano\, L'Aquila\, 67051\, Italia
+DTSTART:20270306T120000Z
+SUMMARY:Allievi - OUTDOOR  - Girone D2 / Giornata 4 - AZ HOCKEY TEAM - L'AQUILA HOCKEY
+UID:3f77286f-a227-44d4-b2cb-1b5c298804fb@3f77.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Allievi - OUTDOOR  - Girone D2 / Giornata 6\nGara 732\nOpera Salesiana San Giovanni Bosco - VIALE SAN GIOVANNI BOSCO\, 13 L'AQUILA\nL'AQUILA HOCKEY - ASD HOCKEY CLUB MOGLIANO
+GEO:42.354854;13.394494
+LOCATION:Viale Don Bosco\, Quarto di San Pietro\, Torretta\, L'Aquila\, Abruzzo\, 67100\, Italia
+DTSTART:20270404T100000Z
+SUMMARY:Allievi - OUTDOOR  - Girone D2 / Giornata 6 - L'AQUILA HOCKEY - ASD HOCKEY CLUB MOGLIANO
+UID:2ba17bb0-7e93-465c-9570-328a80eec33b@2ba1.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allievi - OUTDOOR  - Girone D2 / Giornata 1\nGara 722\nOpera Salesiana San Giovanni Bosco - VIALE SAN GIOVANNI BOSCO\, 13 L'AQUILA\nL'AQUILA HOCKEY - AZ HOCKEY TEAM
@@ -47,6 +39,14 @@ GEO:42.354854;13.394494
 LOCATION:Viale Don Bosco\, Quarto di San Pietro\, Torretta\, L'Aquila\, Abruzzo\, 67100\, Italia
 DTSTART:20270228T110000Z
 SUMMARY:Allievi - OUTDOOR  - Girone D2 / Giornata 1 - L'AQUILA HOCKEY - AZ HOCKEY TEAM
-UID:75b5141f-2ab7-4b59-afca-12154f75df23@75b5.org
+UID:a4c63c53-a575-4bab-8646-a5caf6553d10@a4c6.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Allievi - OUTDOOR  - Girone D2 / Giornata 2\nGara 724\nSTADIO HOCKEY POTENZA PICENA - CONTRADA SAN GIRIO\, SNC Potenza Picena\nH.POTENZA PICENA - L'AQUILA HOCKEY\n\nRisultato: 10-3
+GEO:43.386400;13.654670
+LOCATION:Contrada San Girio\, San Girio\, Potenza Picena\, Macerata\, Italia
+DTSTART:20261025T140000Z
+SUMMARY:Allievi - OUTDOOR  - Girone D2 / Giornata 2 - H.POTENZA PICENA - L'AQUILA HOCKEY
+UID:ba11ed0d-fdaa-4802-9875-c30c1a4562ce@ba11.org
 END:VEVENT
 END:VCALENDAR

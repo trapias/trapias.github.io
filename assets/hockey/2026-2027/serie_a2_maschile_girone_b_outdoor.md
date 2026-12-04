@@ -106,7 +106,7 @@ Location: 2b, Via Bartolomeo Bianco, Lagaccio, Centro Est, Genova, Liguria, 1613
 Geo: Geo(latitude=44.4277407, longitude=8.9197437)
 
 
-## Sab 20/03/2027 15.00
+## Sab 20/03/2027 16.00
 
 <strong>POLISPORTIVA GALATEA ASD - ASD HOCKEY CLUB MOGLIANO</strong>
 
