@@ -2,9 +2,11 @@
 
 # Ragazze - OUTDOOR  - Girone D / Giornata 1
 
-## Sab 31/10/2026 15.00
+## Sab 31/10/2026 12.00
 
 <strong>H.POTENZA PICENA - HOCKEY CLUB TIBERINA A.S.D.</strong>
+
+**Risultato: 1-3**
 
 Gara: 612
 
@@ -16,7 +18,7 @@ Location: Contrada San Girio, San Girio, Potenza Picena, Macerata, Italia
 Geo: Geo(latitude=43.3863999, longitude=13.6546703)
 
 
-## Sab 10/10/2026 17.00
+## Mer 07/04/2027 18.30
 
 <strong>BUTTERFLY ROMA H.C.C. - AZ HOCKEY TEAM</strong>
 
@@ -37,6 +39,8 @@ Geo: Geo(latitude=41.9321224, longitude=12.486847)
 
 <strong>HOCKEY CLUB TIBERINA A.S.D. - LAZIO HOCKEY</strong>
 
+**Risultato: 7-0**
+
 Gara: 614
 
 Campo: EUROMA STADIUM 
@@ -51,6 +55,8 @@ Geo: Geo(latitude=41.8204854, longitude=12.4562685)
 
 <strong>AZ HOCKEY TEAM - H.POTENZA PICENA</strong>
 
+**Risultato: 1-7**
+
 Gara: 615
 
 Campo: Campo Sportivo Comunale Hockey Loc. Cretara 
@@ -64,9 +70,11 @@ Geo: Geo(latitude=42.0432315, longitude=13.437583)
 
 # Ragazze - OUTDOOR  - Girone D / Giornata 3
 
-## Sab 07/11/2026 17.00
+## Sab 07/11/2026 17.45
 
 <strong>LAZIO HOCKEY - BUTTERFLY ROMA H.C.C.</strong>
+
+**Risultato: 3-1**
 
 Gara: 616
 
@@ -78,7 +86,7 @@ Location: Via delle Tre Fontane, E.U.R., Municipio Roma IX, Roma, Roma Capitale,
 Geo: Geo(latitude=41.8385269, longitude=12.476376)
 
 
-## Sab 07/11/2026 17.30
+## Dom 28/02/2027 12.00
 
 <strong>HOCKEY CLUB TIBERINA A.S.D. - AZ HOCKEY TEAM</strong>
 
@@ -97,19 +105,21 @@ Geo: Geo(latitude=41.8204854, longitude=12.4562685)
 
 ## Sab 14/11/2026 15.00
 
-<strong>BUTTERFLY ROMA H.C.C. - H.POTENZA PICENA</strong>
+<strong>H.POTENZA PICENA - BUTTERFLY ROMA H.C.C.</strong>
+
+**Risultato: 1-0**
 
 Gara: 618
 
-Campo: CENTRO GIULIO ONESTI 
+Campo: STADIO HOCKEY POTENZA PICENA 
 
-Indirizzo Campo:  VIA DEI CAMPI SPORTIVI, 48 - Roma
+Indirizzo Campo:  CONTRADA SAN GIRIO, SNC - Potenza Picena
 
-Location: Via dei Campi Sportivi, Parioli, Municipio Roma II, Roma, Roma Capitale, Lazio, 00197, Italia
-Geo: Geo(latitude=41.9321224, longitude=12.486847)
+Location: Contrada San Girio, San Girio, Potenza Picena, Macerata, Italia
+Geo: Geo(latitude=43.3863999, longitude=13.6546703)
 
 
-## Sab 14/11/2026 15.00
+## Mer 03/02/2027 17.30
 
 <strong>LAZIO HOCKEY - AZ HOCKEY TEAM</strong>
 
@@ -250,18 +260,18 @@ Geo: Geo(latitude=42.0432315, longitude=13.437583)
 
 # Ragazze - OUTDOOR  - Girone D / Giornata 9
 
-## Sab 24/04/2027 15.00
+## Sab 24/04/2027 17.00
 
-<strong>H.POTENZA PICENA - BUTTERFLY ROMA H.C.C.</strong>
+<strong>BUTTERFLY ROMA H.C.C. - H.POTENZA PICENA</strong>
 
 Gara: 628
 
-Campo: STADIO HOCKEY POTENZA PICENA 
+Campo: CENTRO GIULIO ONESTI 
 
-Indirizzo Campo:  CONTRADA SAN GIRIO, SNC - Potenza Picena
+Indirizzo Campo:  VIA DEI CAMPI SPORTIVI, 48 - Roma
 
-Location: Contrada San Girio, San Girio, Potenza Picena, Macerata, Italia
-Geo: Geo(latitude=43.3863999, longitude=13.6546703)
+Location: Via dei Campi Sportivi, Parioli, Municipio Roma II, Roma, Roma Capitale, Lazio, 00197, Italia
+Geo: Geo(latitude=41.9321224, longitude=12.486847)
 
 
 ## Sab 24/04/2027 15.00

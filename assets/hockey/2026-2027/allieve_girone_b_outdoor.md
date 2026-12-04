@@ -6,6 +6,8 @@
 
 <strong>HOCKEY CLUB RIVA - HOCKEY CLUB BONDENO</strong>
 
+**Risultato: 6-2**
+
 Gara: 882
 
 Campo: Campo Hockey Club Riva 
@@ -20,6 +22,8 @@ Geo: Geo(latitude=45.8882504, longitude=10.8629194)
 
 <strong>CUS PADOVA ASD - ASD ADIGE UHC</strong>
 
+**Risultato: 1-8**
+
 Gara: 883
 
 Campo: Impianti L. Merigliano 
@@ -33,9 +37,11 @@ Geo: Geo(latitude=45.391408, longitude=11.8058487)
 
 # Allieve - OUTDOOR  - Girone B / Giornata 2
 
-## Dom 11/10/2026 11.00
+## Dom 25/10/2026 13.30
 
 <strong>CUS PADOVA ASD - HOCKEY CLUB RIVA</strong>
+
+**Risultato: 4-5**
 
 Gara: 884
 
@@ -47,9 +53,11 @@ Location: Padova, Veneto, Italia
 Geo: Geo(latitude=45.391408, longitude=11.8058487)
 
 
-## Dom 08/11/2026 11.00
+## Dom 25/10/2026 11.00
 
 <strong>HOCKEY CLUB BONDENO - ASD ADIGE UHC</strong>
+
+**Risultato: 2-7**
 
 Gara: 885
 
@@ -68,6 +76,8 @@ Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 
 <strong>ASD ADIGE UHC - HOCKEY CLUB RIVA</strong>
 
+**Risultato: 5-0**
+
 Gara: 886
 
 Campo: Comunale Mori 
@@ -78,7 +88,7 @@ Location: Via Lomba, Villanuova, Mori, Comunità della Vallagarina, Provincia di
 Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 
 
-## Dom 25/10/2026 11.00
+## Dom 08/11/2026 11.00
 
 <strong>HOCKEY CLUB BONDENO - CUS PADOVA ASD</strong>
 
@@ -126,7 +136,7 @@ Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 
 # Allieve - OUTDOOR  - Girone B / Giornata 5
 
-## Dom 11/04/2027 11.00
+## Dom 11/04/2027 12.30
 
 <strong>HOCKEY CLUB RIVA - CUS PADOVA ASD</strong>
 

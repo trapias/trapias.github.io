@@ -6,6 +6,8 @@
 
 <strong>CUS TORINO - HF GENOVA 1980</strong>
 
+**Risultato: 5-0**
+
 Gara: 311
 
 Campo: Tazzoli 
@@ -22,6 +24,8 @@ Geo: Geo(latitude=45.0335085, longitude=7.6333842)
 ## Dom 04/10/2026 15.00
 
 <strong>HF GENOVA 1980 - H.C. GENOVA</strong>
+
+**Risultato: 2-0**
 
 Gara: 312
 
@@ -40,6 +44,8 @@ Geo: Geo(latitude=44.4277407, longitude=8.9197437)
 
 <strong>H.C. GENOVA - CUS TORINO</strong>
 
+**Risultato: 0-3**
+
 Gara: 313
 
 Campo: CAMPO G.ARNALDI 
@@ -53,9 +59,11 @@ Geo: Geo(latitude=44.4277407, longitude=8.9197437)
 
 # COPPA Federale Femminile OUTDOOR  - Girone A / Giornata 4
 
-## Dom 18/10/2026 15.00
+## Sab 07/11/2026 17.00
 
 <strong>HF GENOVA 1980 - CUS TORINO</strong>
+
+**Risultato: 0-6**
 
 Gara: 314
 
@@ -74,6 +82,8 @@ Geo: Geo(latitude=44.4277407, longitude=8.9197437)
 
 <strong>H.C. GENOVA - HF GENOVA 1980</strong>
 
+**Risultato: 0-1**
+
 Gara: 315
 
 Campo: CAMPO G.ARNALDI 
@@ -90,6 +100,8 @@ Geo: Geo(latitude=44.4277407, longitude=8.9197437)
 ## Dom 01/11/2026 15.00
 
 <strong>CUS TORINO - H.C. GENOVA</strong>
+
+**Risultato: 10-0**
 
 Gara: 316
 

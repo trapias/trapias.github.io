@@ -6,6 +6,8 @@
 
 <strong>HOCKEY TEAM FEMMINILE BOLOGNA - DEL PINTO & ASSOCIATI H. PISTOIA</strong>
 
+**Risultato: 4-1**
+
 Gara: 329
 
 Campo: CP BARCA 
@@ -22,6 +24,8 @@ Geo: Geo(latitude=44.4947059, longitude=11.2803018)
 ## Dom 04/10/2026 15.00
 
 <strong>DEL PINTO & ASSOCIATI H. PISTOIA - CUS PISA ASD</strong>
+
+**Risultato: 2-3**
 
 Gara: 330
 
@@ -40,6 +44,8 @@ Geo: Geo(latitude=43.9509826, longitude=10.8292878)
 
 <strong>CUS PISA ASD - HOCKEY TEAM FEMMINILE BOLOGNA</strong>
 
+**Risultato: 1-2**
+
 Gara: 331
 
 Campo: HOCKEY STADIUM ANDREA BRUSCHI 
@@ -56,6 +62,8 @@ Geo: Geo(latitude=43.9509826, longitude=10.8292878)
 ## Dom 18/10/2026 15.00
 
 <strong>DEL PINTO & ASSOCIATI H. PISTOIA - HOCKEY TEAM FEMMINILE BOLOGNA</strong>
+
+**Risultato: 1-7**
 
 Gara: 332
 
@@ -74,6 +82,8 @@ Geo: Geo(latitude=43.9509826, longitude=10.8292878)
 
 <strong>CUS PISA ASD - DEL PINTO & ASSOCIATI H. PISTOIA</strong>
 
+**Risultato: 2-2**
+
 Gara: 333
 
 Campo: HOCKEY STADIUM ANDREA BRUSCHI 
@@ -90,6 +100,8 @@ Geo: Geo(latitude=43.9509826, longitude=10.8292878)
 ## Dom 01/11/2026 15.00
 
 <strong>HOCKEY TEAM FEMMINILE BOLOGNA - CUS PISA ASD</strong>
+
+**Risultato: 6-4**
 
 Gara: 334
 

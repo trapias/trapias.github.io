@@ -6,6 +6,8 @@
 
 <strong>ASD HF LORENZONI - HOCKEY CLUB TIBERINA A.S.D.</strong>
 
+**Risultato: 12-0**
+
 Gara: 91
 
 Campo: Augusto Lorenzoni 
@@ -19,6 +21,8 @@ Geo: Geo(latitude=44.7031944, longitude=7.8366967)
 ## Dom 27/09/2026 13.30
 
 <strong>S.G. AMSICORA ASD - H.POTENZA PICENA</strong>
+
+**Risultato: 2-0**
 
 Gara: 92
 
@@ -34,6 +38,8 @@ Geo: Geo(latitude=39.204954, longitude=9.1401682)
 
 <strong>POLISPORTIVA FERRINI CAGLIARI - LAZIO HOCKEY</strong>
 
+**Risultato: 0-2**
+
 Gara: 93
 
 Campo: A. Maxia 
@@ -48,6 +54,8 @@ Geo: Geo(latitude=39.2351856, longitude=9.1394085)
 
 <strong>MILANO HOCKEY PRATO - BUTTERFLY ROMA H.C.C.</strong>
 
+**Risultato: 1-0**
+
 Gara: 94
 
 Campo: Campo Comunale 
@@ -61,9 +69,11 @@ Geo: Geo(latitude=45.5311332, longitude=9.3433455)
 
 # Serie A Elite Femminile - OUTDOOR / Giornata 2
 
-## Dom 04/10/2026 15.00
+## Dom 04/10/2026 14.00
 
 <strong>H.POTENZA PICENA - ASD HF LORENZONI</strong>
+
+**Risultato: 1-0**
 
 Gara: 95
 
@@ -79,6 +89,8 @@ Geo: Geo(latitude=43.3863999, longitude=13.6546703)
 
 <strong>HOCKEY CLUB TIBERINA A.S.D. - MILANO HOCKEY PRATO</strong>
 
+**Risultato: 0-9**
+
 Gara: 96
 
 Campo: EUROMA STADIUM 
@@ -93,6 +105,8 @@ Geo: Geo(latitude=41.8204854, longitude=12.4562685)
 
 <strong>POLISPORTIVA FERRINI CAGLIARI - S.G. AMSICORA ASD</strong>
 
+**Risultato: 0-3**
+
 Gara: 97
 
 Campo: A. Maxia 
@@ -106,6 +120,8 @@ Geo: Geo(latitude=39.2351856, longitude=9.1394085)
 ## Dom 04/10/2026 15.00
 
 <strong>LAZIO HOCKEY - BUTTERFLY ROMA H.C.C.</strong>
+
+**Risultato: 2-1**
 
 Gara: 98
 
@@ -124,6 +140,8 @@ Geo: Geo(latitude=41.8385269, longitude=12.476376)
 
 <strong>ASD HF LORENZONI - POLISPORTIVA FERRINI CAGLIARI</strong>
 
+**Risultato: 2-1**
+
 Gara: 99
 
 Campo: Augusto Lorenzoni 
@@ -138,6 +156,8 @@ Geo: Geo(latitude=44.7031944, longitude=7.8366967)
 
 <strong>HOCKEY CLUB TIBERINA A.S.D. - H.POTENZA PICENA</strong>
 
+**Risultato: 0-2**
+
 Gara: 100
 
 Campo: EUROMA STADIUM 
@@ -148,9 +168,11 @@ Location: 12, Via Bilbao, Torrino, Municipio Roma IX, Roma, Roma Capitale, Lazio
 Geo: Geo(latitude=41.8204854, longitude=12.4562685)
 
 
-## Dom 11/10/2026 15.00
+## Dom 11/10/2026 14.30
 
 <strong>BUTTERFLY ROMA H.C.C. - S.G. AMSICORA ASD</strong>
+
+**Risultato: 0-2**
 
 Gara: 101
 
@@ -165,6 +187,8 @@ Geo: Geo(latitude=41.9321224, longitude=12.486847)
 ## Dom 11/10/2026 15.00
 
 <strong>MILANO HOCKEY PRATO - LAZIO HOCKEY</strong>
+
+**Risultato: 2-0**
 
 Gara: 102
 
@@ -183,6 +207,8 @@ Geo: Geo(latitude=45.5311332, longitude=9.3433455)
 
 <strong>BUTTERFLY ROMA H.C.C. - ASD HF LORENZONI</strong>
 
+**Risultato: 1-5**
+
 Gara: 103
 
 Campo: CENTRO GIULIO ONESTI 
@@ -196,6 +222,8 @@ Geo: Geo(latitude=41.9321224, longitude=12.486847)
 ## Dom 18/10/2026 15.00
 
 <strong>POLISPORTIVA FERRINI CAGLIARI - HOCKEY CLUB TIBERINA A.S.D.</strong>
+
+**Risultato: 6-0**
 
 Gara: 104
 
@@ -211,6 +239,8 @@ Geo: Geo(latitude=39.2351856, longitude=9.1394085)
 
 <strong>H.POTENZA PICENA - MILANO HOCKEY PRATO</strong>
 
+**Risultato: 1-2**
+
 Gara: 105
 
 Campo: STADIO HOCKEY POTENZA PICENA 
@@ -221,9 +251,11 @@ Location: Contrada San Girio, San Girio, Potenza Picena, Macerata, Italia
 Geo: Geo(latitude=43.3863999, longitude=13.6546703)
 
 
-## Dom 18/10/2026 15.00
+## Dom 18/10/2026 14.00
 
 <strong>LAZIO HOCKEY - S.G. AMSICORA ASD</strong>
+
+**Risultato: 1-2**
 
 Gara: 106
 
@@ -242,6 +274,8 @@ Geo: Geo(latitude=41.8385269, longitude=12.476376)
 
 <strong>ASD HF LORENZONI - LAZIO HOCKEY</strong>
 
+**Risultato: 2-2**
+
 Gara: 107
 
 Campo: Augusto Lorenzoni 
@@ -256,6 +290,8 @@ Geo: Geo(latitude=44.7031944, longitude=7.8366967)
 
 <strong>HOCKEY CLUB TIBERINA A.S.D. - BUTTERFLY ROMA H.C.C.</strong>
 
+**Risultato: 2-1**
+
 Gara: 108
 
 Campo: EUROMA STADIUM 
@@ -266,23 +302,27 @@ Location: 12, Via Bilbao, Torrino, Municipio Roma IX, Roma, Roma Capitale, Lazio
 Geo: Geo(latitude=41.8204854, longitude=12.4562685)
 
 
-## Dom 25/10/2026 15.00
+## Dom 25/10/2026 12.00
 
 <strong>H.POTENZA PICENA - POLISPORTIVA FERRINI CAGLIARI</strong>
 
+**Risultato: 2-6**
+
 Gara: 109
 
-Campo: STADIO HOCKEY POTENZA PICENA 
+Campo: BAGLIANO 
 
-Indirizzo Campo:  CONTRADA SAN GIRIO, SNC - Potenza Picena
+Indirizzo Campo:  STRADA PROVINCIALE 72, 25 - MOGLIANO
 
-Location: Contrada San Girio, San Girio, Potenza Picena, Macerata, Italia
-Geo: Geo(latitude=43.3863999, longitude=13.6546703)
+Location: Strada Provinciale 72 Mogliano - Fiume, Piani d'Ete, Mogliano, Macerata, Marche, 63834, Italia
+Geo: Geo(latitude=43.1726147, longitude=13.4873422)
 
 
-## Dom 25/10/2026 15.00
+## Dom 25/10/2026 11.30
 
 <strong>S.G. AMSICORA ASD - MILANO HOCKEY PRATO</strong>
+
+**Risultato: 1-0**
 
 Gara: 110
 
@@ -301,6 +341,8 @@ Geo: Geo(latitude=39.204954, longitude=9.1401682)
 
 <strong>S.G. AMSICORA ASD - ASD HF LORENZONI</strong>
 
+**Risultato: 1-2**
+
 Gara: 111
 
 Campo: AMSICORA 
@@ -314,6 +356,8 @@ Geo: Geo(latitude=39.204954, longitude=9.1401682)
 ## Dom 01/11/2026 15.00
 
 <strong>LAZIO HOCKEY - HOCKEY CLUB TIBERINA A.S.D.</strong>
+
+**Risultato: 6-0**
 
 Gara: 112
 
@@ -329,6 +373,8 @@ Geo: Geo(latitude=41.8385269, longitude=12.476376)
 
 <strong>BUTTERFLY ROMA H.C.C. - H.POTENZA PICENA</strong>
 
+**Risultato: 2-3**
+
 Gara: 113
 
 Campo: CENTRO GIULIO ONESTI 
@@ -339,9 +385,11 @@ Location: Via dei Campi Sportivi, Parioli, Municipio Roma II, Roma, Roma Capital
 Geo: Geo(latitude=41.9321224, longitude=12.486847)
 
 
-## Dom 01/11/2026 15.00
+## Dom 01/11/2026 11.00
 
 <strong>MILANO HOCKEY PRATO - POLISPORTIVA FERRINI CAGLIARI</strong>
+
+**Risultato: 1-0**
 
 Gara: 114
 
@@ -356,9 +404,11 @@ Geo: Geo(latitude=45.5311332, longitude=9.3433455)
 
 # Serie A Elite Femminile - OUTDOOR / Giornata 7
 
-## Dom 15/11/2026 15.00
+## Dom 15/11/2026 14.30
 
 <strong>ASD HF LORENZONI - MILANO HOCKEY PRATO</strong>
+
+**Risultato: 4-0**
 
 Gara: 115
 
@@ -370,9 +420,11 @@ Location: Via Alcide De Gasperi, Madonna dei Fiori, Sant'Agnese, Bra, Cuneo, Pie
 Geo: Geo(latitude=44.7031944, longitude=7.8366967)
 
 
-## Dom 15/11/2026 15.00
+## Dom 15/11/2026 14.30
 
 <strong>HOCKEY CLUB TIBERINA A.S.D. - S.G. AMSICORA ASD</strong>
+
+**Risultato: 0-3**
 
 Gara: 116
 
@@ -388,6 +440,8 @@ Geo: Geo(latitude=41.8204854, longitude=12.4562685)
 
 <strong>H.POTENZA PICENA - LAZIO HOCKEY</strong>
 
+**Risultato: 0-1**
+
 Gara: 117
 
 Campo: STADIO HOCKEY POTENZA PICENA 
@@ -401,6 +455,8 @@ Geo: Geo(latitude=43.3863999, longitude=13.6546703)
 ## Dom 15/11/2026 15.00
 
 <strong>POLISPORTIVA FERRINI CAGLIARI - BUTTERFLY ROMA H.C.C.</strong>
+
+**Risultato: 0-0**
 
 Gara: 118
 

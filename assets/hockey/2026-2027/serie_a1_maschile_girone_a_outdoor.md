@@ -6,6 +6,8 @@
 
 <strong>HOCKEY CLUB RIVA - CUS PISA ASD</strong>
 
+**Risultato: 2-0**
+
 Gara: 147
 
 Campo: Comunale Mori 
@@ -16,9 +18,11 @@ Location: Via Lomba, Villanuova, Mori, Comunità della Vallagarina, Provincia di
 Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 
 
-## Sab 19/09/2026 15.00
+## Sab 19/09/2026 16.00
 
 <strong>ASD CITTA' DEL TRICOLORE - CUS CAGLIARI</strong>
+
+**Risultato: 4-2**
 
 Gara: 148
 
@@ -34,6 +38,8 @@ Geo: Geo(latitude=44.7082622, longitude=10.6354218)
 
 <strong>H.POTENZA PICENA - ASD ADIGE UHC</strong>
 
+**Risultato: 4-2**
+
 Gara: 149
 
 Campo: STADIO HOCKEY POTENZA PICENA 
@@ -47,9 +53,11 @@ Geo: Geo(latitude=43.3863999, longitude=13.6546703)
 
 # Serie A1 Maschile - OUTDOOR  - Girone A / Giornata 2
 
-## Sab 26/09/2026 15.00
+## Sab 26/09/2026 14.45
 
 <strong>CUS PISA ASD - H.POTENZA PICENA</strong>
+
+**Risultato: 2-2**
 
 Gara: 150
 
@@ -65,6 +73,8 @@ Geo: Geo(latitude=43.9509826, longitude=10.8292878)
 
 <strong>CUS CAGLIARI - HOCKEY CLUB RIVA</strong>
 
+**Risultato: 1-4**
+
 Gara: 151
 
 Campo: A. Maxia 
@@ -78,6 +88,8 @@ Geo: Geo(latitude=39.2351856, longitude=9.1394085)
 ## Sab 26/09/2026 15.00
 
 <strong>ASD ADIGE UHC - ASD CITTA' DEL TRICOLORE</strong>
+
+**Risultato: 1-3**
 
 Gara: 152
 
@@ -96,6 +108,8 @@ Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 
 <strong>HOCKEY CLUB RIVA - ASD ADIGE UHC</strong>
 
+**Risultato: 4-3**
+
 Gara: 153
 
 Campo: Comunale Mori 
@@ -110,6 +124,8 @@ Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 
 <strong>H.POTENZA PICENA - ASD CITTA' DEL TRICOLORE</strong>
 
+**Risultato: 3-3**
+
 Gara: 154
 
 Campo: STADIO HOCKEY POTENZA PICENA 
@@ -123,6 +139,8 @@ Geo: Geo(latitude=43.3863999, longitude=13.6546703)
 ## Sab 03/10/2026 13.00
 
 <strong>CUS CAGLIARI - CUS PISA ASD</strong>
+
+**Risultato: 5-3**
 
 Gara: 155
 
@@ -141,6 +159,8 @@ Geo: Geo(latitude=39.2351856, longitude=9.1394085)
 
 <strong>ASD CITTA' DEL TRICOLORE - HOCKEY CLUB RIVA</strong>
 
+**Risultato: 3-1**
+
 Gara: 156
 
 Campo: Sport Arena 
@@ -151,9 +171,11 @@ Location: Via Avvenire Paterlini, Tribunale, San Paolo Tribunale, Reggio Emilia,
 Geo: Geo(latitude=44.7082622, longitude=10.6354218)
 
 
-## Sab 10/10/2026 15.00
+## Sab 10/10/2026 13.00
 
 <strong>H.POTENZA PICENA - CUS CAGLIARI</strong>
+
+**Risultato: 6-4**
 
 Gara: 157
 
@@ -168,6 +190,8 @@ Geo: Geo(latitude=43.3863999, longitude=13.6546703)
 ## Sab 10/10/2026 15.00
 
 <strong>ASD ADIGE UHC - CUS PISA ASD</strong>
+
+**Risultato: 2-2**
 
 Gara: 158
 
@@ -186,6 +210,8 @@ Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 
 <strong>HOCKEY CLUB RIVA - H.POTENZA PICENA</strong>
 
+**Risultato: 1-1**
+
 Gara: 159
 
 Campo: Comunale Mori 
@@ -200,6 +226,8 @@ Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 
 <strong>CUS PISA ASD - ASD CITTA' DEL TRICOLORE</strong>
 
+**Risultato: 2-6**
+
 Gara: 160
 
 Campo: HOCKEY STADIUM ANDREA BRUSCHI 
@@ -210,9 +238,11 @@ Location: Via per Montagnana, Montagnana, Marliana, Pistoia, Toscana, 51130, Ita
 Geo: Geo(latitude=43.9509826, longitude=10.8292878)
 
 
-## Sab 17/10/2026 13.00
+## Sab 17/10/2026 11.30
 
 <strong>CUS CAGLIARI - ASD ADIGE UHC</strong>
+
+**Risultato: 4-4**
 
 Gara: 161
 
@@ -231,6 +261,8 @@ Geo: Geo(latitude=39.2351856, longitude=9.1394085)
 
 <strong>CUS PISA ASD - HOCKEY CLUB RIVA</strong>
 
+**Risultato: 4-2**
+
 Gara: 162
 
 Campo: HOCKEY STADIUM ANDREA BRUSCHI 
@@ -241,9 +273,11 @@ Location: Via per Montagnana, Montagnana, Marliana, Pistoia, Toscana, 51130, Ita
 Geo: Geo(latitude=43.9509826, longitude=10.8292878)
 
 
-## Sab 24/10/2026 15.00
+## Sab 24/10/2026 16.30
 
 <strong>CUS CAGLIARI - ASD CITTA' DEL TRICOLORE</strong>
+
+**Risultato: 2-1**
 
 Gara: 163
 
@@ -258,6 +292,8 @@ Geo: Geo(latitude=39.2351856, longitude=9.1394085)
 ## Sab 24/10/2026 15.00
 
 <strong>ASD ADIGE UHC - H.POTENZA PICENA</strong>
+
+**Risultato: 7-2**
 
 Gara: 164
 
@@ -276,6 +312,8 @@ Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 
 <strong>H.POTENZA PICENA - CUS PISA ASD</strong>
 
+**Risultato: 4-2**
+
 Gara: 165
 
 Campo: STADIO HOCKEY POTENZA PICENA 
@@ -290,6 +328,8 @@ Geo: Geo(latitude=43.3863999, longitude=13.6546703)
 
 <strong>HOCKEY CLUB RIVA - CUS CAGLIARI</strong>
 
+**Risultato: 2-1**
+
 Gara: 166
 
 Campo: Comunale Mori 
@@ -303,6 +343,8 @@ Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 ## Sab 07/11/2026 15.00
 
 <strong>ASD CITTA' DEL TRICOLORE - ASD ADIGE UHC</strong>
+
+**Risultato: 6-1**
 
 Gara: 167
 
@@ -321,6 +363,8 @@ Geo: Geo(latitude=44.7082622, longitude=10.6354218)
 
 <strong>ASD ADIGE UHC - HOCKEY CLUB RIVA</strong>
 
+**Risultato: 2-2**
+
 Gara: 168
 
 Campo: Comunale Mori 
@@ -335,6 +379,8 @@ Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 
 <strong>ASD CITTA' DEL TRICOLORE - H.POTENZA PICENA</strong>
 
+**Risultato: 5-2**
+
 Gara: 169
 
 Campo: Sport Arena 
@@ -345,9 +391,11 @@ Location: Via Avvenire Paterlini, Tribunale, San Paolo Tribunale, Reggio Emilia,
 Geo: Geo(latitude=44.7082622, longitude=10.6354218)
 
 
-## Sab 14/11/2026 15.00
+## Sab 14/11/2026 11.00
 
 <strong>CUS PISA ASD - CUS CAGLIARI</strong>
+
+**Risultato: 0-3**
 
 Gara: 170
 

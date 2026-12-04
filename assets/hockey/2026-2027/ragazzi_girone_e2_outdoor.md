@@ -6,6 +6,8 @@
 
 <strong>TEVERE EUR HOCKEY ASD - AZ HOCKEY TEAM</strong>
 
+**Risultato: 3-1**
+
 Gara: 568
 
 Campo: EUROMA STADIUM 
@@ -23,6 +25,8 @@ Geo: Geo(latitude=41.8204854, longitude=12.4562685)
 
 <strong>LAZIO HOCKEY - TEVERE EUR HOCKEY ASD</strong>
 
+**Risultato: 1-1**
+
 Gara: 569
 
 Campo: COMPL.SPORT.TRE FONTANE ESEDRA SINISTRA 
@@ -39,6 +43,8 @@ Geo: Geo(latitude=41.8385269, longitude=12.476376)
 ## Dom 15/11/2026 12.00
 
 <strong>LAZIO HOCKEY - AZ HOCKEY TEAM</strong>
+
+**Risultato: 6-0**
 
 Gara: 570
 

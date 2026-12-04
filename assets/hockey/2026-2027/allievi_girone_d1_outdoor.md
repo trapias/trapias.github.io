@@ -2,7 +2,7 @@
 
 # Allievi - OUTDOOR  - Girone D1 / Giornata 1
 
-## Dom 11/10/2026 14.00
+## Sab 13/02/2027 15.00
 
 <strong>ASD HOCKEY CLUB ROMA - HOCKEY CLUB OLIMPIA</strong>
 
@@ -20,6 +20,8 @@ Geo: Geo(latitude=41.8385269, longitude=12.476376)
 
 <strong>BUTTERFLY ROMA H.C.C. - TEVERE EUR HOCKEY ASD</strong>
 
+**Risultato: 5-3**
+
 Gara: 703
 
 Campo: CENTRO GIULIO ONESTI 
@@ -33,7 +35,7 @@ Geo: Geo(latitude=41.9321224, longitude=12.486847)
 
 # Allievi - OUTDOOR  - Girone D1 / Giornata 2
 
-## Dom 25/10/2026 13.00
+## Sab 13/02/2027 12.30
 
 <strong>LAZIO HOCKEY - HOCKEY CLUB OLIMPIA</strong>
 
@@ -47,7 +49,7 @@ Location: Via delle Tre Fontane, E.U.R., Municipio Roma IX, Roma, Roma Capitale,
 Geo: Geo(latitude=41.8385269, longitude=12.476376)
 
 
-## Dom 25/10/2026 10.00
+## Sab 27/02/2027 16.00
 
 <strong>TEVERE EUR HOCKEY ASD - ASD HOCKEY CLUB ROMA</strong>
 
@@ -64,9 +66,11 @@ Geo: Geo(latitude=41.8204854, longitude=12.4562685)
 
 # Allievi - OUTDOOR  - Girone D1 / Giornata 3
 
-## Sab 31/10/2026 17.00
+## Sab 28/11/2026 17.00
 
 <strong>LAZIO HOCKEY - BUTTERFLY ROMA H.C.C.</strong>
+
+**Risultato: 2-15**
 
 Gara: 706
 
@@ -78,7 +82,7 @@ Location: Via delle Tre Fontane, E.U.R., Municipio Roma IX, Roma, Roma Capitale,
 Geo: Geo(latitude=41.8385269, longitude=12.476376)
 
 
-## Sab 31/10/2026 16.00
+## Sab 20/02/2027 14.00
 
 <strong>TEVERE EUR HOCKEY ASD - HOCKEY CLUB OLIMPIA</strong>
 
@@ -99,6 +103,8 @@ Geo: Geo(latitude=41.8204854, longitude=12.4562685)
 
 <strong>BUTTERFLY ROMA H.C.C. - ASD HOCKEY CLUB ROMA</strong>
 
+**Risultato: 4-3**
+
 Gara: 708
 
 Campo: CENTRO GIULIO ONESTI 
@@ -112,6 +118,8 @@ Geo: Geo(latitude=41.9321224, longitude=12.486847)
 ## Dom 08/11/2026 12.00
 
 <strong>LAZIO HOCKEY - TEVERE EUR HOCKEY ASD</strong>
+
+**Risultato: 2-17**
 
 Gara: 709
 

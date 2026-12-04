@@ -6,6 +6,8 @@
 
 <strong>HOCKEY CLUB RIVA - POLISPORTIVA CAMELOT</strong>
 
+**Risultato: 5-1**
+
 Gara: 376
 
 Campo: Comunale Mori 
@@ -19,6 +21,8 @@ Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 ## Dom 27/09/2026 11.00
 
 <strong>CSP SAN GIORGIO - ASD ADIGE UHC</strong>
+
+**Risultato: 10-0**
 
 Gara: 377
 
@@ -37,6 +41,8 @@ Geo: Geo(latitude=45.1902954, longitude=11.4686403)
 
 <strong>HOCKEY CLUB RIVA - CSP SAN GIORGIO</strong>
 
+**Risultato: 3-2**
+
 Gara: 378
 
 Campo: Comunale Mori 
@@ -47,9 +53,11 @@ Location: Via Lomba, Villanuova, Mori, Comunità della Vallagarina, Provincia di
 Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 
 
-## Dom 11/10/2026 13.00
+## Dom 22/11/2026 13.00
 
 <strong>POLISPORTIVA CAMELOT - ASD ADIGE UHC</strong>
+
+**Risultato: 13-0**
 
 Gara: 379
 
@@ -68,6 +76,8 @@ Geo: Geo(latitude=45.391408, longitude=11.8058487)
 
 <strong>ASD ADIGE UHC - HOCKEY CLUB RIVA</strong>
 
+**Risultato: 0-16**
+
 Gara: 380
 
 Campo: Comunale Mori 
@@ -81,6 +91,8 @@ Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 ## Dom 08/11/2026 11.00
 
 <strong>POLISPORTIVA CAMELOT - CSP SAN GIORGIO</strong>
+
+**Risultato: 1-1**
 
 Gara: 381
 

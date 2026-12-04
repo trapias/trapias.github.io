@@ -6,6 +6,8 @@
 
 <strong>A.S.D. H.C. NOVARA OLD BLACK - HCU RASSEMBLEMENT TORINO</strong>
 
+**Risultato: 1-5**
+
 Gara: 271
 
 Campo: Campo Giovanni Gondo 
@@ -22,6 +24,8 @@ Geo: Geo(latitude=45.4388788, longitude=8.599161)
 ## Sab 03/10/2026 15.00
 
 <strong>HCU RASSEMBLEMENT TORINO - ASD CERNUSCO FIELD HOCKEY</strong>
+
+**Risultato: 4-1**
 
 Gara: 272
 
@@ -40,6 +44,8 @@ Geo: Geo(latitude=45.0335085, longitude=7.6333842)
 
 <strong>ASD CERNUSCO FIELD HOCKEY - A.S.D. H.C. NOVARA OLD BLACK</strong>
 
+**Risultato: 5-1**
+
 Gara: 273
 
 Campo: Campo Comunale 
@@ -56,6 +62,8 @@ Geo: Geo(latitude=45.5311332, longitude=9.3433455)
 ## Sab 17/10/2026 15.00
 
 <strong>HCU RASSEMBLEMENT TORINO - A.S.D. H.C. NOVARA OLD BLACK</strong>
+
+**Risultato: 7-1**
 
 Gara: 274
 
@@ -74,6 +82,8 @@ Geo: Geo(latitude=45.0335085, longitude=7.6333842)
 
 <strong>ASD CERNUSCO FIELD HOCKEY - HCU RASSEMBLEMENT TORINO</strong>
 
+**Risultato: 2-1**
+
 Gara: 275
 
 Campo: Campo Comunale 
@@ -90,6 +100,8 @@ Geo: Geo(latitude=45.5311332, longitude=9.3433455)
 ## Sab 31/10/2026 15.00
 
 <strong>A.S.D. H.C. NOVARA OLD BLACK - ASD CERNUSCO FIELD HOCKEY</strong>
+
+**Risultato: 1-5**
 
 Gara: 276
 

@@ -6,6 +6,8 @@
 
 <strong>AZ HOCKEY TEAM - ASD HOCKEY CAMPAGNANO</strong>
 
+**Risultato: 5-2**
+
 Gara: 295
 
 Campo: Campo Sportivo Comunale Hockey Loc. Cretara 
@@ -16,9 +18,11 @@ Location: Via dei Gladioli, Avezzano, L'Aquila, 67051, Italia
 Geo: Geo(latitude=42.0432315, longitude=13.437583)
 
 
-## Sab 26/09/2026 14.00
+## Sab 31/10/2026 14.00
 
 <strong>ASD HOCKEY CLUB MOGLIANO - HOCKEY CLUB OLIMPIA</strong>
+
+**Risultato: 13-0**
 
 Gara: 296
 
@@ -37,6 +41,8 @@ Geo: Geo(latitude=43.1726147, longitude=13.4873422)
 
 <strong>ASD HOCKEY CAMPAGNANO - ASD HOCKEY CLUB MOGLIANO</strong>
 
+**Risultato: 0-1**
+
 Gara: 297
 
 Campo: CENTRO GIULIO ONESTI 
@@ -49,7 +55,9 @@ Geo: Geo(latitude=41.9321224, longitude=12.486847)
 
 ## Sab 03/10/2026 15.00
 
-<strong>ASD HOCKEY CLUB ROMA - HOCKEY CLUB OLIMPIA</strong>
+<strong>UTOR HOCKEY CLUB ROMA - HOCKEY CLUB OLIMPIA</strong>
+
+**Risultato: 5-1**
 
 Gara: 298
 
@@ -66,7 +74,9 @@ Geo: Geo(latitude=41.8385269, longitude=12.476376)
 
 ## Sab 10/10/2026 15.00
 
-<strong>ASD HOCKEY CLUB MOGLIANO - ASD HOCKEY CLUB ROMA</strong>
+<strong>ASD HOCKEY CLUB MOGLIANO - UTOR HOCKEY CLUB ROMA</strong>
+
+**Risultato: 0-3**
 
 Gara: 299
 
@@ -78,9 +88,11 @@ Location: Strada Provinciale 72 Mogliano - Fiume, Piani d'Ete, Mogliano, Macerat
 Geo: Geo(latitude=43.1726147, longitude=13.4873422)
 
 
-## Dom 11/10/2026 13.00
+## Dom 11/10/2026 14.00
 
 <strong>HOCKEY CLUB OLIMPIA - AZ HOCKEY TEAM</strong>
+
+**Risultato: 1-2**
 
 Gara: 300
 
@@ -95,9 +107,11 @@ Geo: Geo(latitude=40.465627, longitude=17.735612)
 
 # Coppa Federale Maschile - OUTDOOR  - Girone C / Giornata 4
 
-## Sab 24/10/2026 14.00
+## Dom 25/10/2026 11.30
 
 <strong>AZ HOCKEY TEAM - ASD HOCKEY CLUB MOGLIANO</strong>
+
+**Risultato: 3-1**
 
 Gara: 301
 
@@ -111,7 +125,9 @@ Geo: Geo(latitude=42.0432315, longitude=13.437583)
 
 ## Dom 25/10/2026 11.00
 
-<strong>ASD HOCKEY CAMPAGNANO - ASD HOCKEY CLUB ROMA</strong>
+<strong>ASD HOCKEY CAMPAGNANO - UTOR HOCKEY CLUB ROMA</strong>
+
+**Risultato: 0-14**
 
 Gara: 302
 
@@ -128,7 +144,9 @@ Geo: Geo(latitude=41.9321224, longitude=12.486847)
 
 ## Sab 31/10/2026 15.00
 
-<strong>ASD HOCKEY CLUB ROMA - AZ HOCKEY TEAM</strong>
+<strong>UTOR HOCKEY CLUB ROMA - AZ HOCKEY TEAM</strong>
+
+**Risultato: 5-2**
 
 Gara: 303
 
@@ -140,9 +158,11 @@ Location: Via delle Tre Fontane, E.U.R., Municipio Roma IX, Roma, Roma Capitale,
 Geo: Geo(latitude=41.8385269, longitude=12.476376)
 
 
-## Dom 01/11/2026 13.00
+## Dom 01/11/2026 10.30
 
 <strong>HOCKEY CLUB OLIMPIA - ASD HOCKEY CAMPAGNANO</strong>
+
+**Risultato: 11-2**
 
 Gara: 304
 

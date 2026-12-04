@@ -6,6 +6,8 @@
 
 <strong>A.S.D. POLISPORTIVA  JUVENILIA - CSP SAN GIORGIO</strong>
 
+**Risultato: 2-3**
+
 Gara: 177
 
 Campo: Comunale Uras 
@@ -20,6 +22,8 @@ Geo: Geo(latitude=39.6941171, longitude=8.7021294)
 
 <strong>ASD H.C. VILLAFRANCA - A.S.D. S.H. PAOLO BONOMI</strong>
 
+**Risultato: 0-2**
+
 Gara: 178
 
 Campo: Lamacchi 
@@ -32,6 +36,8 @@ Location:  Tosoni - Via A. Porta, snc Villafranca di Verona
 ## Sab 19/09/2026 15.00
 
 <strong>SUPERBA - USD MONCALVESE HOCKEY</strong>
+
+**Risultato: 4-3**
 
 Gara: 179
 
@@ -50,6 +56,8 @@ Geo: Geo(latitude=44.4277407, longitude=8.9197437)
 
 <strong>CSP SAN GIORGIO - SUPERBA</strong>
 
+**Risultato: 3-6**
+
 Gara: 180
 
 Campo: campo hockey s. farinazzo 
@@ -63,6 +71,8 @@ Geo: Geo(latitude=45.1902954, longitude=11.4686403)
 ## Sab 26/09/2026 17.00
 
 <strong>A.S.D. POLISPORTIVA  JUVENILIA - A.S.D. S.H. PAOLO BONOMI</strong>
+
+**Risultato: 3-6**
 
 Gara: 181
 
@@ -78,6 +88,8 @@ Geo: Geo(latitude=39.6941171, longitude=8.7021294)
 
 <strong>USD MONCALVESE HOCKEY - ASD H.C. VILLAFRANCA</strong>
 
+**Risultato: 6-1**
+
 Gara: 182
 
 Campo: UMBERTO MICCO 
@@ -91,9 +103,11 @@ Geo: Geo(latitude=45.050205, longitude=8.2650382)
 
 # Serie A1 Maschile - OUTDOOR  - Girone B / Giornata 3
 
-## Sab 03/10/2026 15.00
+## Sab 03/10/2026 16.00
 
 <strong>A.S.D. POLISPORTIVA  JUVENILIA - USD MONCALVESE HOCKEY</strong>
+
+**Risultato: 3-3**
 
 Gara: 183
 
@@ -109,6 +123,8 @@ Geo: Geo(latitude=39.6941171, longitude=8.7021294)
 
 <strong>SUPERBA - ASD H.C. VILLAFRANCA</strong>
 
+**Risultato: 4-1**
+
 Gara: 184
 
 Campo: CAMPO G.ARNALDI 
@@ -122,6 +138,8 @@ Geo: Geo(latitude=44.4277407, longitude=8.9197437)
 ## Sab 03/10/2026 15.00
 
 <strong>A.S.D. S.H. PAOLO BONOMI - CSP SAN GIORGIO</strong>
+
+**Risultato: 3-4**
 
 Gara: 185
 
@@ -140,6 +158,8 @@ Geo: Geo(latitude=45.2404163, longitude=8.6981976)
 
 <strong>ASD H.C. VILLAFRANCA - A.S.D. POLISPORTIVA  JUVENILIA</strong>
 
+**Risultato: 2-2**
+
 Gara: 186
 
 Campo: Lamacchi 
@@ -152,6 +172,8 @@ Location:  Tosoni - Via A. Porta, snc Villafranca di Verona
 ## Sab 10/10/2026 15.00
 
 <strong>SUPERBA - A.S.D. S.H. PAOLO BONOMI</strong>
+
+**Risultato: 5-5**
 
 Gara: 187
 
@@ -167,6 +189,8 @@ Geo: Geo(latitude=44.4277407, longitude=8.9197437)
 
 <strong>USD MONCALVESE HOCKEY - CSP SAN GIORGIO</strong>
 
+**Risultato: 3-1**
+
 Gara: 188
 
 Campo: UMBERTO MICCO 
@@ -180,9 +204,11 @@ Geo: Geo(latitude=45.050205, longitude=8.2650382)
 
 # Serie A1 Maschile - OUTDOOR  - Girone B / Giornata 5
 
-## Sab 17/10/2026 15.00
+## Sab 17/10/2026 14.30
 
 <strong>A.S.D. POLISPORTIVA  JUVENILIA - SUPERBA</strong>
+
+**Risultato: 4-3**
 
 Gara: 189
 
@@ -198,6 +224,8 @@ Geo: Geo(latitude=39.6941171, longitude=8.7021294)
 
 <strong>CSP SAN GIORGIO - ASD H.C. VILLAFRANCA</strong>
 
+**Risultato: 4-5**
+
 Gara: 190
 
 Campo: campo hockey s. farinazzo 
@@ -212,6 +240,8 @@ Geo: Geo(latitude=45.1902954, longitude=11.4686403)
 
 <strong>A.S.D. S.H. PAOLO BONOMI - USD MONCALVESE HOCKEY</strong>
 
+**Risultato: 3-2**
+
 Gara: 191
 
 Campo: CENTRO S. COMUNALE 
@@ -225,9 +255,11 @@ Geo: Geo(latitude=45.2404163, longitude=8.6981976)
 
 # Serie A1 Maschile - OUTDOOR  - Girone B / Giornata 6
 
-## Sab 24/10/2026 15.00
+## Sab 24/10/2026 16.00
 
 <strong>CSP SAN GIORGIO - A.S.D. POLISPORTIVA  JUVENILIA</strong>
+
+**Risultato: 3-2**
 
 Gara: 192
 
@@ -243,6 +275,8 @@ Geo: Geo(latitude=45.1902954, longitude=11.4686403)
 
 <strong>A.S.D. S.H. PAOLO BONOMI - ASD H.C. VILLAFRANCA</strong>
 
+**Risultato: 3-2**
+
 Gara: 193
 
 Campo: CENTRO S. COMUNALE 
@@ -256,6 +290,8 @@ Geo: Geo(latitude=45.2404163, longitude=8.6981976)
 ## Sab 24/10/2026 15.00
 
 <strong>USD MONCALVESE HOCKEY - SUPERBA</strong>
+
+**Risultato: 3-4**
 
 Gara: 194
 
@@ -274,6 +310,8 @@ Geo: Geo(latitude=45.050205, longitude=8.2650382)
 
 <strong>SUPERBA - CSP SAN GIORGIO</strong>
 
+**Risultato: 5-1**
+
 Gara: 195
 
 Campo: CAMPO G.ARNALDI 
@@ -288,6 +326,8 @@ Geo: Geo(latitude=44.4277407, longitude=8.9197437)
 
 <strong>A.S.D. S.H. PAOLO BONOMI - A.S.D. POLISPORTIVA  JUVENILIA</strong>
 
+**Risultato: 6-2**
+
 Gara: 196
 
 Campo: CENTRO S. COMUNALE 
@@ -298,9 +338,11 @@ Location: Via Milano, Castello d'Agogna, Pavia, Lombardia, 27036, Italia
 Geo: Geo(latitude=45.2404163, longitude=8.6981976)
 
 
-## Sab 07/11/2026 15.00
+## Sab 07/11/2026 14.00
 
 <strong>ASD H.C. VILLAFRANCA - USD MONCALVESE HOCKEY</strong>
+
+**Risultato: 2-3**
 
 Gara: 197
 
@@ -318,6 +360,8 @@ Location:  Tosoni - Via A. Porta, snc Villafranca di Verona
 
 <strong>USD MONCALVESE HOCKEY - A.S.D. POLISPORTIVA  JUVENILIA</strong>
 
+**Risultato: 0-1**
+
 Gara: 198
 
 Campo: UMBERTO MICCO 
@@ -328,9 +372,11 @@ Location: Moncalvo, Asti, Piemonte, 14036, Italia
 Geo: Geo(latitude=45.050205, longitude=8.2650382)
 
 
-## Sab 14/11/2026 15.00
+## Sab 14/11/2026 14.00
 
 <strong>ASD H.C. VILLAFRANCA - SUPERBA</strong>
+
+**Risultato: 6-3**
 
 Gara: 199
 
@@ -344,6 +390,8 @@ Location:  Tosoni - Via A. Porta, snc Villafranca di Verona
 ## Sab 14/11/2026 15.00
 
 <strong>CSP SAN GIORGIO - A.S.D. S.H. PAOLO BONOMI</strong>
+
+**Risultato: 1-1**
 
 Gara: 200
 

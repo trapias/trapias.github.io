@@ -6,6 +6,8 @@
 
 <strong>HOCKEY CLUB RIVA - ASD ADIGE UHC</strong>
 
+**Risultato: 3-2**
+
 Gara: 323
 
 Campo: Comunale Mori 
@@ -22,6 +24,8 @@ Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 ## Dom 04/10/2026 15.00
 
 <strong>ASD ADIGE UHC - HOCKEY CLUB BONDENO</strong>
+
+**Risultato: 7-1**
 
 Gara: 324
 
@@ -40,6 +44,8 @@ Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 
 <strong>HOCKEY CLUB BONDENO - HOCKEY CLUB RIVA</strong>
 
+**Risultato: 0-1**
+
 Gara: 325
 
 Campo: A. GIATTI 
@@ -56,6 +62,8 @@ Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 ## Dom 18/10/2026 15.00
 
 <strong>ASD ADIGE UHC - HOCKEY CLUB RIVA</strong>
+
+**Risultato: 1-1**
 
 Gara: 326
 
@@ -74,6 +82,8 @@ Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 
 <strong>HOCKEY CLUB BONDENO - ASD ADIGE UHC</strong>
 
+**Risultato: 2-6**
+
 Gara: 327
 
 Campo: A. GIATTI 
@@ -90,6 +100,8 @@ Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 ## Dom 01/11/2026 15.00
 
 <strong>HOCKEY CLUB RIVA - HOCKEY CLUB BONDENO</strong>
+
+**Risultato: 1-1**
 
 Gara: 328
 

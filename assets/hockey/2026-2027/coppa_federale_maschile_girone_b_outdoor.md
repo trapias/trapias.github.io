@@ -2,23 +2,27 @@
 
 # Coppa Federale Maschile - OUTDOOR  - Girone B / Giornata 1
 
-## Sab 26/09/2026 15.00
+## Sab 26/09/2026 13.00
 
-<strong>HC SAVONA - HC PISTOIA</strong>
+<strong>HC SAVONA - GRUPPO EGS H. PISTOIA</strong>
+
+**Risultato: 2-0**
 
 Gara: 283
 
-Campo: Campo Sportivo Augusto Briano 
+Campo: CAMPO G.ARNALDI 
 
-Indirizzo Campo:  Via Santuario, snc - Savona
+Indirizzo Campo:  VIA BARTOLOMEO BIANCO, 2B - Genova
 
-Location: Via Santuario, Lavagnola, Savona, Liguria, 17100, Italia
-Geo: Geo(latitude=44.3230861, longitude=8.464578)
+Location: 2b, Via Bartolomeo Bianco, Lagaccio, Centro Est, Genova, Liguria, 16134, Italia
+Geo: Geo(latitude=44.4277407, longitude=8.9197437)
 
 
 ## Sab 26/09/2026 15.00
 
 <strong>H.C. GENOVA - GENOVA HOCKEY 1980</strong>
+
+**Risultato: 0-3**
 
 Gara: 284
 
@@ -35,7 +39,9 @@ Geo: Geo(latitude=44.4277407, longitude=8.9197437)
 
 ## Sab 03/10/2026 15.00
 
-<strong>HC PISTOIA - CUS GENOVA HOCKEY</strong>
+<strong>GRUPPO EGS H. PISTOIA - CUS GENOVA HOCKEY</strong>
+
+**Risultato: 3-1**
 
 Gara: 285
 
@@ -50,6 +56,8 @@ Geo: Geo(latitude=43.9509826, longitude=10.8292878)
 ## Sab 03/10/2026 13.00
 
 <strong>GENOVA HOCKEY 1980 - HC SAVONA</strong>
+
+**Risultato: 6-2**
 
 Gara: 286
 
@@ -68,6 +76,8 @@ Geo: Geo(latitude=44.4277407, longitude=8.9197437)
 
 <strong>CUS GENOVA HOCKEY - H.C. GENOVA</strong>
 
+**Risultato: 1-7**
+
 Gara: 287
 
 Campo: CAMPO G.ARNALDI 
@@ -80,7 +90,9 @@ Geo: Geo(latitude=44.4277407, longitude=8.9197437)
 
 ## Sab 10/10/2026 15.00
 
-<strong>HC PISTOIA - GENOVA HOCKEY 1980</strong>
+<strong>GRUPPO EGS H. PISTOIA - GENOVA HOCKEY 1980</strong>
+
+**Risultato: 1-3**
 
 Gara: 288
 
@@ -95,9 +107,11 @@ Geo: Geo(latitude=43.9509826, longitude=10.8292878)
 
 # Coppa Federale Maschile - OUTDOOR  - Girone B / Giornata 4
 
-## Sab 24/10/2026 15.00
+## Sab 24/10/2026 11.00
 
 <strong>HC SAVONA - H.C. GENOVA</strong>
+
+**Risultato: 4-2**
 
 Gara: 289
 
@@ -112,6 +126,8 @@ Geo: Geo(latitude=44.3230861, longitude=8.464578)
 ## Sab 24/10/2026 15.00
 
 <strong>GENOVA HOCKEY 1980 - CUS GENOVA HOCKEY</strong>
+
+**Risultato: 12-0**
 
 Gara: 290
 
@@ -130,6 +146,8 @@ Geo: Geo(latitude=44.4277407, longitude=8.9197437)
 
 <strong>CUS GENOVA HOCKEY - HC SAVONA</strong>
 
+**Risultato: 1-3**
+
 Gara: 291
 
 Campo: CAMPO G.ARNALDI 
@@ -142,7 +160,9 @@ Geo: Geo(latitude=44.4277407, longitude=8.9197437)
 
 ## Sab 31/10/2026 15.00
 
-<strong>H.C. GENOVA - HC PISTOIA</strong>
+<strong>H.C. GENOVA - GRUPPO EGS H. PISTOIA</strong>
+
+**Risultato: 2-3**
 
 Gara: 292
 

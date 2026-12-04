@@ -6,6 +6,8 @@
 
 <strong>HOCKEY CLUB RIVA - MILANO HOCKEY PRATO</strong>
 
+**Risultato: 0-3**
+
 Gara: 448
 
 Campo: Comunale Mori 
@@ -20,6 +22,8 @@ Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 
 <strong>HOCKEY CLUB BONDENO - ASD ADIGE UHC</strong>
 
+**Risultato: 3-4**
+
 Gara: 449
 
 Campo: A. GIATTI 
@@ -33,7 +37,7 @@ Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 
 # Juniores Femminile - OUTDOOR  - Girone B / Giornata 2
 
-## Sab 14/11/2026 15.00
+## Dom 28/02/2027 11.00
 
 <strong>HOCKEY CLUB BONDENO - HOCKEY CLUB RIVA</strong>
 
@@ -50,6 +54,8 @@ Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 ## Sab 10/10/2026 17.00
 
 <strong>MILANO HOCKEY PRATO - ASD ADIGE UHC</strong>
+
+**Risultato: 4-1**
 
 Gara: 451
 
@@ -68,6 +74,8 @@ Geo: Geo(latitude=45.5311332, longitude=9.3433455)
 
 <strong>ASD ADIGE UHC - HOCKEY CLUB RIVA</strong>
 
+**Risultato: 1-2**
+
 Gara: 452
 
 Campo: Comunale Mori 
@@ -81,6 +89,8 @@ Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 ## Sab 24/10/2026 17.00
 
 <strong>MILANO HOCKEY PRATO - HOCKEY CLUB BONDENO</strong>
+
+**Risultato: 1-2**
 
 Gara: 453
 

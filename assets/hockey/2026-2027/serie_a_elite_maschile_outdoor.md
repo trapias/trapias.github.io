@@ -6,6 +6,8 @@
 
 <strong>HOCKEY CLUB BRA A.S.D. - HT SARDEGNA</strong>
 
+**Risultato: 6-1**
+
 Gara: 1
 
 Campo: PINO PALMIERI 
@@ -20,6 +22,8 @@ Geo: Geo(latitude=44.7046812, longitude=7.8430689)
 
 <strong>HOCKEY CLUB BONDENO - BUTTERFLY ROMA H.C.C.</strong>
 
+**Risultato: 6-3**
+
 Gara: 2
 
 Campo: A. GIATTI 
@@ -33,6 +37,8 @@ Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 ## Sab 19/09/2026 15.00
 
 <strong>POLISPORTIVA FERRINI CAGLIARI - S.G. AMSICORA ASD</strong>
+
+**Risultato: 2-6**
 
 Gara: 3
 
@@ -49,6 +55,8 @@ Geo: Geo(latitude=39.2351856, longitude=9.1394085)
 
 <strong>HOCKEY SU PRATO VALCHISONE - TEVERE EUR HOCKEY ASD</strong>
 
+**Risultato: 0-1**
+
 Gara: 4
 
 Campo: CAMPO HOCKEY SANDRO MICHELLONET 
@@ -64,6 +72,8 @@ Geo: Geo(latitude=44.9206934, longitude=7.2445978)
 ## Sab 19/09/2026 15.00
 
 <strong>HOCKEY TEAM BOLOGNA - LAZIO HOCKEY</strong>
+
+**Risultato: 0-4**
 
 Gara: 5
 
@@ -82,6 +92,8 @@ Geo: Geo(latitude=44.4947059, longitude=11.2803018)
 
 <strong>TEVERE EUR HOCKEY ASD - HOCKEY CLUB BRA A.S.D.</strong>
 
+**Risultato: 4-3**
+
 Gara: 6
 
 Campo: EUROMA STADIUM 
@@ -95,6 +107,8 @@ Geo: Geo(latitude=41.8204854, longitude=12.4562685)
 ## Sab 26/09/2026 16.30
 
 <strong>S.G. AMSICORA ASD - HOCKEY TEAM BOLOGNA</strong>
+
+**Risultato: 6-2**
 
 Gara: 7
 
@@ -110,6 +124,8 @@ Geo: Geo(latitude=39.204954, longitude=9.1401682)
 
 <strong>HT SARDEGNA - HOCKEY CLUB BONDENO</strong>
 
+**Risultato: 2-2**
+
 Gara: 8
 
 Campo: Comunale Uras 
@@ -123,6 +139,8 @@ Geo: Geo(latitude=39.6941171, longitude=8.7021294)
 ## Sab 26/09/2026 15.00
 
 <strong>BUTTERFLY ROMA H.C.C. - POLISPORTIVA FERRINI CAGLIARI</strong>
+
+**Risultato: 4-3**
 
 Gara: 9
 
@@ -138,6 +156,8 @@ Geo: Geo(latitude=41.9321224, longitude=12.486847)
 ## Sab 26/09/2026 15.00 ⭐
 
 <strong>LAZIO HOCKEY - HOCKEY SU PRATO VALCHISONE</strong>
+
+**Risultato: 4-3**
 
 Gara: 10
 
@@ -158,6 +178,8 @@ Geo: Geo(latitude=41.8385269, longitude=12.476376)
 
 <strong>POLISPORTIVA FERRINI CAGLIARI - HT SARDEGNA</strong>
 
+**Risultato: 4-4**
+
 Gara: 11
 
 Campo: A. Maxia 
@@ -171,6 +193,8 @@ Geo: Geo(latitude=39.2351856, longitude=9.1394085)
 ## Sab 03/10/2026 15.00
 
 <strong>S.G. AMSICORA ASD - BUTTERFLY ROMA H.C.C.</strong>
+
+**Risultato: 10-0**
 
 Gara: 12
 
@@ -186,6 +210,8 @@ Geo: Geo(latitude=39.204954, longitude=9.1401682)
 
 <strong>HOCKEY CLUB BONDENO - TEVERE EUR HOCKEY ASD</strong>
 
+**Risultato: 1-1**
+
 Gara: 13
 
 Campo: A. GIATTI 
@@ -199,6 +225,8 @@ Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 ## Sab 03/10/2026 15.00
 
 <strong>HOCKEY CLUB BRA A.S.D. - LAZIO HOCKEY</strong>
+
+**Risultato: 2-4**
 
 Gara: 14
 
@@ -214,6 +242,8 @@ Geo: Geo(latitude=44.7046812, longitude=7.8430689)
 ## Sab 03/10/2026 15.00 ⭐
 
 <strong>HOCKEY TEAM BOLOGNA - HOCKEY SU PRATO VALCHISONE</strong>
+
+**Risultato: 1-2**
 
 Gara: 15
 
@@ -234,6 +264,8 @@ Geo: Geo(latitude=44.4947059, longitude=11.2803018)
 
 <strong>BUTTERFLY ROMA H.C.C. - HOCKEY TEAM BOLOGNA</strong>
 
+**Risultato: 4-1**
+
 Gara: 16
 
 Campo: CENTRO GIULIO ONESTI 
@@ -247,6 +279,8 @@ Geo: Geo(latitude=41.9321224, longitude=12.486847)
 ## Sab 10/10/2026 15.00
 
 <strong>HT SARDEGNA - S.G. AMSICORA ASD</strong>
+
+**Risultato: 0-3**
 
 Gara: 17
 
@@ -262,6 +296,8 @@ Geo: Geo(latitude=39.6941171, longitude=8.7021294)
 
 <strong>TEVERE EUR HOCKEY ASD - POLISPORTIVA FERRINI CAGLIARI</strong>
 
+**Risultato: 3-1**
+
 Gara: 18
 
 Campo: EUROMA STADIUM 
@@ -275,6 +311,8 @@ Geo: Geo(latitude=41.8204854, longitude=12.4562685)
 ## Sab 10/10/2026 15.00
 
 <strong>LAZIO HOCKEY - HOCKEY CLUB BONDENO</strong>
+
+**Risultato: 1-1**
 
 Gara: 19
 
@@ -290,6 +328,8 @@ Geo: Geo(latitude=41.8385269, longitude=12.476376)
 ## Sab 10/10/2026 15.00 ⭐
 
 <strong>HOCKEY SU PRATO VALCHISONE - HOCKEY CLUB BRA A.S.D.</strong>
+
+**Risultato: 1-2**
 
 Gara: 20
 
@@ -310,6 +350,8 @@ Geo: Geo(latitude=44.9206934, longitude=7.2445978)
 
 <strong>POLISPORTIVA FERRINI CAGLIARI - LAZIO HOCKEY</strong>
 
+**Risultato: 3-2**
+
 Gara: 21
 
 Campo: A. Maxia 
@@ -324,6 +366,8 @@ Geo: Geo(latitude=39.2351856, longitude=9.1394085)
 
 <strong>S.G. AMSICORA ASD - TEVERE EUR HOCKEY ASD</strong>
 
+**Risultato: 4-1**
+
 Gara: 22
 
 Campo: AMSICORA 
@@ -337,6 +381,8 @@ Geo: Geo(latitude=39.204954, longitude=9.1401682)
 ## Sab 17/10/2026 15.00
 
 <strong>BUTTERFLY ROMA H.C.C. - HT SARDEGNA</strong>
+
+**Risultato: 4-4**
 
 Gara: 23
 
@@ -353,6 +399,8 @@ Geo: Geo(latitude=41.9321224, longitude=12.486847)
 
 <strong>HOCKEY CLUB BONDENO - HOCKEY SU PRATO VALCHISONE</strong>
 
+**Risultato: 2-1**
+
 Gara: 24
 
 Campo: A. GIATTI 
@@ -368,6 +416,8 @@ Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 ## Sab 17/10/2026 15.00
 
 <strong>HOCKEY TEAM BOLOGNA - HOCKEY CLUB BRA A.S.D.</strong>
+
+**Risultato: 0-3**
 
 Gara: 25
 
@@ -387,6 +437,8 @@ Geo: Geo(latitude=44.4947059, longitude=11.2803018)
 
 <strong>HOCKEY SU PRATO VALCHISONE - POLISPORTIVA FERRINI CAGLIARI</strong>
 
+**Risultato: 1-2**
+
 Gara: 26
 
 Campo: CAMPO HOCKEY SANDRO MICHELLONET 
@@ -403,6 +455,8 @@ Geo: Geo(latitude=44.9206934, longitude=7.2445978)
 
 <strong>LAZIO HOCKEY - S.G. AMSICORA ASD</strong>
 
+**Risultato: 1-6**
+
 Gara: 27
 
 Campo: COMPL.SPORT.TRE FONTANE ESEDRA SINISTRA 
@@ -416,6 +470,8 @@ Geo: Geo(latitude=41.8385269, longitude=12.476376)
 ## Sab 24/10/2026 15.00
 
 <strong>TEVERE EUR HOCKEY ASD - BUTTERFLY ROMA H.C.C.</strong>
+
+**Risultato: 1-1**
 
 Gara: 28
 
@@ -431,6 +487,8 @@ Geo: Geo(latitude=41.8204854, longitude=12.4562685)
 
 <strong>HOCKEY TEAM BOLOGNA - HT SARDEGNA</strong>
 
+**Risultato: 2-0**
+
 Gara: 29
 
 Campo: CP BARCA 
@@ -444,6 +502,8 @@ Geo: Geo(latitude=44.4947059, longitude=11.2803018)
 ## Sab 24/10/2026 15.00
 
 <strong>HOCKEY CLUB BRA A.S.D. - HOCKEY CLUB BONDENO</strong>
+
+**Risultato: 8-7**
 
 Gara: 30
 
@@ -462,6 +522,8 @@ Geo: Geo(latitude=44.7046812, longitude=7.8430689)
 
 <strong>HOCKEY CLUB BONDENO - HOCKEY TEAM BOLOGNA</strong>
 
+**Risultato: 5-1**
+
 Gara: 31
 
 Campo: A. GIATTI 
@@ -476,6 +538,8 @@ Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 ## Sab 31/10/2026 15.00 ⭐
 
 <strong>S.G. AMSICORA ASD - HOCKEY SU PRATO VALCHISONE</strong>
+
+**Risultato: 8-4**
 
 Gara: 32
 
@@ -493,6 +557,8 @@ Geo: Geo(latitude=39.204954, longitude=9.1401682)
 
 <strong>BUTTERFLY ROMA H.C.C. - LAZIO HOCKEY</strong>
 
+**Risultato: 2-4**
+
 Gara: 33
 
 Campo: CENTRO GIULIO ONESTI 
@@ -507,6 +573,8 @@ Geo: Geo(latitude=41.9321224, longitude=12.486847)
 
 <strong>HT SARDEGNA - TEVERE EUR HOCKEY ASD</strong>
 
+**Risultato: 2-2**
+
 Gara: 34
 
 Campo: Comunale Uras 
@@ -520,6 +588,8 @@ Geo: Geo(latitude=39.6941171, longitude=8.7021294)
 ## Sab 31/10/2026 15.00
 
 <strong>POLISPORTIVA FERRINI CAGLIARI - HOCKEY CLUB BRA A.S.D.</strong>
+
+**Risultato: 3-3**
 
 Gara: 35
 
@@ -538,6 +608,8 @@ Geo: Geo(latitude=39.2351856, longitude=9.1394085)
 
 <strong>HOCKEY CLUB BONDENO - POLISPORTIVA FERRINI CAGLIARI</strong>
 
+**Risultato: 5-2**
+
 Gara: 36
 
 Campo: A. GIATTI 
@@ -548,9 +620,11 @@ Location: 87, Via Napoleonica, Schiavona, Ospitale, Bondeno, Unione Alto Ferrare
 Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 
 
-## Sab 07/11/2026 15.00
+## Sab 07/11/2026 14.30
 
 <strong>HOCKEY CLUB BRA A.S.D. - S.G. AMSICORA ASD</strong>
+
+**Risultato: 2-3**
 
 Gara: 37
 
@@ -563,9 +637,11 @@ Geo: Geo(latitude=44.7046812, longitude=7.8430689)
 
 
 <!-- VALCHISONE_START -->
-## Sab 07/11/2026 15.00 ⭐
+## Sab 07/11/2026 14.30 ⭐
 
 <strong>HOCKEY SU PRATO VALCHISONE - BUTTERFLY ROMA H.C.C.</strong>
+
+**Risultato: 2-2**
 
 Gara: 38
 
@@ -583,6 +659,8 @@ Geo: Geo(latitude=44.9206934, longitude=7.2445978)
 
 <strong>LAZIO HOCKEY - HT SARDEGNA</strong>
 
+**Risultato: 3-2**
+
 Gara: 39
 
 Campo: COMPL.SPORT.TRE FONTANE ESEDRA SINISTRA 
@@ -596,6 +674,8 @@ Geo: Geo(latitude=41.8385269, longitude=12.476376)
 ## Sab 07/11/2026 15.00
 
 <strong>HOCKEY TEAM BOLOGNA - TEVERE EUR HOCKEY ASD</strong>
+
+**Risultato: 2-4**
 
 Gara: 40
 
@@ -615,6 +695,8 @@ Geo: Geo(latitude=44.4947059, longitude=11.2803018)
 
 <strong>HT SARDEGNA - HOCKEY SU PRATO VALCHISONE</strong>
 
+**Risultato: 4-6**
+
 Gara: 41
 
 Campo: Comunale Uras 
@@ -631,6 +713,8 @@ Geo: Geo(latitude=39.6941171, longitude=8.7021294)
 
 <strong>S.G. AMSICORA ASD - HOCKEY CLUB BONDENO</strong>
 
+**Risultato: 5-2**
+
 Gara: 42
 
 Campo: AMSICORA 
@@ -645,6 +729,8 @@ Geo: Geo(latitude=39.204954, longitude=9.1401682)
 
 <strong>BUTTERFLY ROMA H.C.C. - HOCKEY CLUB BRA A.S.D.</strong>
 
+**Risultato: 5-3**
+
 Gara: 43
 
 Campo: COMPL.SPORT.TRE FONTANE ESEDRA SINISTRA 
@@ -655,9 +741,11 @@ Location: Via delle Tre Fontane, E.U.R., Municipio Roma IX, Roma, Roma Capitale,
 Geo: Geo(latitude=41.8385269, longitude=12.476376)
 
 
-## Sab 21/11/2026 15.00
+## Sab 21/11/2026 14.30
 
 <strong>POLISPORTIVA FERRINI CAGLIARI - HOCKEY TEAM BOLOGNA</strong>
+
+**Risultato: 2-3**
 
 Gara: 44
 
@@ -672,6 +760,8 @@ Geo: Geo(latitude=39.2351856, longitude=9.1394085)
 ## Sab 21/11/2026 15.00
 
 <strong>TEVERE EUR HOCKEY ASD - LAZIO HOCKEY</strong>
+
+**Risultato: 4-3**
 
 Gara: 45
 

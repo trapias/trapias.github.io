@@ -2,9 +2,11 @@
 
 # Ragazzi - OUTDOOR  - Girone C / Giornata 1
 
-## Dom 04/10/2026 11.30
+## Dom 27/09/2026 12.30
 
 <strong>CUS PISA ASD - ASD CITTA' DEL TRICOLORE</strong>
+
+**Risultato: 18-0**
 
 Gara: 388
 
@@ -19,6 +21,8 @@ Geo: Geo(latitude=43.9509826, longitude=10.8292878)
 ## Dom 15/11/2026 11.00
 
 <strong>HOCKEY CLUB BONDENO - HOCKEY TEAM BOLOGNA</strong>
+
+**Risultato: 2-5**
 
 Gara: 389
 
@@ -37,6 +41,8 @@ Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 
 <strong>HOCKEY CLUB BONDENO - ASD CITTA' DEL TRICOLORE</strong>
 
+**Risultato: 15-1**
+
 Gara: 390
 
 Campo: A. GIATTI 
@@ -47,9 +53,11 @@ Location: 87, Via Napoleonica, Schiavona, Ospitale, Bondeno, Unione Alto Ferrare
 Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 
 
-## Dom 11/10/2026 11.00
+## Dom 11/10/2026 11.30
 
 <strong>HOCKEY TEAM BOLOGNA - CUS PISA ASD</strong>
+
+**Risultato: 7-0**
 
 Gara: 391
 
@@ -68,6 +76,8 @@ Geo: Geo(latitude=44.4947059, longitude=11.2803018)
 
 <strong>HOCKEY TEAM BOLOGNA - ASD CITTA' DEL TRICOLORE</strong>
 
+**Risultato: 20-0**
+
 Gara: 392
 
 Campo: CP BARCA 
@@ -81,6 +91,8 @@ Geo: Geo(latitude=44.4947059, longitude=11.2803018)
 ## Dom 08/11/2026 13.00
 
 <strong>HOCKEY CLUB BONDENO - CUS PISA ASD</strong>
+
+**Risultato: 2-0**
 
 Gara: 393
 

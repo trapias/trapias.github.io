@@ -6,6 +6,8 @@
 
 <strong>ASD ADIGE UHC - HOCKEY TEAM FEMMINILE BOLOGNA</strong>
 
+**Risultato: 6-2**
+
 Gara: 460
 
 Campo: Comunale Mori 
@@ -23,6 +25,8 @@ Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 
 <strong>HOCKEY CLUB BONDENO - HOCKEY TEAM FEMMINILE BOLOGNA</strong>
 
+**Risultato: 5-0**
+
 Gara: 461
 
 Campo: A. GIATTI 
@@ -39,6 +43,8 @@ Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 ## Dom 15/11/2026 13.00
 
 <strong>ASD ADIGE UHC - HOCKEY CLUB BONDENO</strong>
+
+**Risultato: 1-3**
 
 Gara: 462
 

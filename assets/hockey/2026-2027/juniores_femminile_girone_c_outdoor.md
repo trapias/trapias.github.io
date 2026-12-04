@@ -6,6 +6,8 @@
 
 <strong>HOCKEY CLUB TIBERINA A.S.D. - H.POTENZA PICENA</strong>
 
+**Risultato: 1-0**
+
 Gara: 592
 
 Campo: EUROMA STADIUM 
@@ -19,6 +21,8 @@ Geo: Geo(latitude=41.8204854, longitude=12.4562685)
 ## Sab 03/10/2026 17.00
 
 <strong>LAZIO HOCKEY - AZ HOCKEY TEAM</strong>
+
+**Risultato: 10-0**
 
 Gara: 593
 
@@ -37,6 +41,8 @@ Geo: Geo(latitude=41.8385269, longitude=12.476376)
 
 <strong>H.POTENZA PICENA - BUTTERFLY ROMA H.C.C.</strong>
 
+**Risultato: 1-1**
+
 Gara: 594
 
 Campo: STADIO HOCKEY POTENZA PICENA 
@@ -47,9 +53,11 @@ Location: Contrada San Girio, San Girio, Potenza Picena, Macerata, Italia
 Geo: Geo(latitude=43.3863999, longitude=13.6546703)
 
 
-## Dom 22/11/2026 12.00
+## Dom 22/11/2026 13.00
 
 <strong>HOCKEY CLUB TIBERINA A.S.D. - AZ HOCKEY TEAM</strong>
+
+**Risultato: 14-0**
 
 Gara: 595
 
@@ -68,6 +76,8 @@ Geo: Geo(latitude=41.8204854, longitude=12.4562685)
 
 <strong>BUTTERFLY ROMA H.C.C. - LAZIO HOCKEY</strong>
 
+**Risultato: 1-2**
+
 Gara: 596
 
 Campo: CENTRO GIULIO ONESTI 
@@ -78,7 +88,7 @@ Location: Via dei Campi Sportivi, Parioli, Municipio Roma II, Roma, Roma Capital
 Geo: Geo(latitude=41.9321224, longitude=12.486847)
 
 
-## Sab 31/10/2026 16.00
+## Sab 27/02/2027 16.00
 
 <strong>AZ HOCKEY TEAM - H.POTENZA PICENA</strong>
 
@@ -99,6 +109,8 @@ Geo: Geo(latitude=42.0432315, longitude=13.437583)
 
 <strong>LAZIO HOCKEY - HOCKEY CLUB TIBERINA A.S.D.</strong>
 
+**Risultato: 4-0**
+
 Gara: 598
 
 Campo: COMPL.SPORT.TRE FONTANE ESEDRA SINISTRA 
@@ -113,6 +125,8 @@ Geo: Geo(latitude=41.8385269, longitude=12.476376)
 
 <strong>BUTTERFLY ROMA H.C.C. - AZ HOCKEY TEAM</strong>
 
+**Risultato: 16-0**
+
 Gara: 599
 
 Campo: CENTRO GIULIO ONESTI 
@@ -126,9 +140,11 @@ Geo: Geo(latitude=41.9321224, longitude=12.486847)
 
 # Juniores Femminile - OUTDOOR  - Girone C / Giornata 5
 
-## Sab 21/11/2026 17.00
+## Mer 18/11/2026 19.00
 
 <strong>HOCKEY CLUB TIBERINA A.S.D. - BUTTERFLY ROMA H.C.C.</strong>
+
+**Risultato: 1-3**
 
 Gara: 600
 
@@ -143,6 +159,8 @@ Geo: Geo(latitude=41.8204854, longitude=12.4562685)
 ## Sab 21/11/2026 15.00
 
 <strong>H.POTENZA PICENA - LAZIO HOCKEY</strong>
+
+**Risultato: 0-3**
 
 Gara: 601
 

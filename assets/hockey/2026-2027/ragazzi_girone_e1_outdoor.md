@@ -2,9 +2,11 @@
 
 # Ragazzi - OUTDOOR  - Girone E1 / Giornata 1
 
-## Dom 04/10/2026 14.00
+## Sab 24/10/2026 15.00
 
 <strong>BUTTERFLY ROMA H.C.C. - ASD HOCKEY AVEZZANO 1969</strong>
+
+**Risultato: 18-0**
 
 Gara: 556
 
@@ -16,9 +18,11 @@ Location: Via dei Campi Sportivi, Parioli, Municipio Roma II, Roma, Roma Capital
 Geo: Geo(latitude=41.9321224, longitude=12.486847)
 
 
-## Dom 04/10/2026 12.00
+## Sab 21/11/2026 17.00
 
 <strong>ASD HOCKEY CLUB ROMA - H.POTENZA PICENA</strong>
+
+**Risultato: 2-1**
 
 Gara: 557
 
@@ -37,6 +41,8 @@ Geo: Geo(latitude=41.8385269, longitude=12.476376)
 
 <strong>ASD HOCKEY CLUB ROMA - BUTTERFLY ROMA H.C.C.</strong>
 
+**Risultato: 0-6**
+
 Gara: 558
 
 Campo: COMPL.SPORT.TRE FONTANE ESEDRA SINISTRA 
@@ -50,6 +56,8 @@ Geo: Geo(latitude=41.8385269, longitude=12.476376)
 ## Dom 18/10/2026 13.00
 
 <strong>ASD HOCKEY AVEZZANO 1969 - H.POTENZA PICENA</strong>
+
+**Risultato: 4-11**
 
 Gara: 559
 
@@ -68,6 +76,8 @@ Geo: Geo(latitude=42.0432315, longitude=13.437583)
 
 <strong>H.POTENZA PICENA - BUTTERFLY ROMA H.C.C.</strong>
 
+**Risultato: 2-8**
+
 Gara: 560
 
 Campo: STADIO HOCKEY POTENZA PICENA 
@@ -78,9 +88,11 @@ Location: Contrada San Girio, San Girio, Potenza Picena, Macerata, Italia
 Geo: Geo(latitude=43.3863999, longitude=13.6546703)
 
 
-## Dom 15/11/2026 12.00
+## Sab 07/11/2026 13.00
 
 <strong>ASD HOCKEY AVEZZANO 1969 - ASD HOCKEY CLUB ROMA</strong>
+
+**Risultato: 3-6**
 
 Gara: 561
 
