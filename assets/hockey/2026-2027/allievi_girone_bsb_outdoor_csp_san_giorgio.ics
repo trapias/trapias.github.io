@@ -2,20 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Allievi - OUTDOOR  - Girone B2 / Giornata 5\nGara 420\ncampo hockey s. farinazzo - VIA CAMPOLONGO\, 17 CASALE DI SCODOSIA\nCSP SAN GIORGIO - ASD CITTA' DEL TRICOLORE
-GEO:45.190295;11.468640
-LOCATION:Via Campolongo\, Casale di Scodosia\, Padova\, Veneto\, 35040\, Italia
-DTSTART:20270411T090000Z
-SUMMARY:Allievi - OUTDOOR  - Girone B2 / Giornata 5 - CSP SAN GIORGIO - ASD CITTA' DEL TRICOLORE
-UID:1393f57f-7abb-488d-8e73-ace066df2774@1393.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Allievi - OUTDOOR  - Girone B2 / Giornata 1\nGara 412\ncampo hockey s. farinazzo - VIA CAMPOLONGO\, 17 CASALE DI SCODOSIA\nCSP SAN GIORGIO - GRUPPO EGS H. PISTOIA\n\nRisultato: 3-2
-GEO:45.190295;11.468640
-LOCATION:Via Campolongo\, Casale di Scodosia\, Padova\, Veneto\, 35040\, Italia
-DTSTART:20261018T110000Z
-SUMMARY:Allievi - OUTDOOR  - Girone B2 / Giornata 1 - CSP SAN GIORGIO - GRUPPO EGS H. PISTOIA
-UID:cbad4edd-8284-47f4-8673-cfb52d4bf402@cbad.org
+DESCRIPTION:Allievi - OUTDOOR  - Girone B2 / Giornata 3\nGara 416\nA. GIATTI - VIA NAPOLEONICA\, 87 BONDENO\nHOCKEY CLUB BONDENO - CSP SAN GIORGIO
+GEO:44.880264;11.425681
+LOCATION:87\, Via Napoleonica\, Schiavona\, Ospitale\, Bondeno\, Unione Alto Ferrarese\, Ferrara\, Emilia-Romagna\, 44012\, Italia
+DTSTART:20261101T100000Z
+SUMMARY:Allievi - OUTDOOR  - Girone B2 / Giornata 3 - HOCKEY CLUB BONDENO - CSP SAN GIORGIO
+UID:5ebec496-174d-45eb-8fb3-8f08a7577dc5@5ebe.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allievi - OUTDOOR  - Girone B2 / Giornata 6\nGara 422\ncampo hockey s. farinazzo - VIA CAMPOLONGO\, 17 CASALE DI SCODOSIA\nCSP SAN GIORGIO - HOCKEY CLUB BONDENO
@@ -23,7 +15,15 @@ GEO:45.190295;11.468640
 LOCATION:Via Campolongo\, Casale di Scodosia\, Padova\, Veneto\, 35040\, Italia
 DTSTART:20270425T110000Z
 SUMMARY:Allievi - OUTDOOR  - Girone B2 / Giornata 6 - CSP SAN GIORGIO - HOCKEY CLUB BONDENO
-UID:0fbb99e4-0936-4dc9-a4a7-e65ae33e2e76@0fbb.org
+UID:d3d2e171-ffc3-4210-9b79-52516d30151d@d3d2.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Allievi - OUTDOOR  - Girone B2 / Giornata 5\nGara 420\ncampo hockey s. farinazzo - VIA CAMPOLONGO\, 17 CASALE DI SCODOSIA\nCSP SAN GIORGIO - ASD CITTA' DEL TRICOLORE
+GEO:45.190295;11.468640
+LOCATION:Via Campolongo\, Casale di Scodosia\, Padova\, Veneto\, 35040\, Italia
+DTSTART:20270411T090000Z
+SUMMARY:Allievi - OUTDOOR  - Girone B2 / Giornata 5 - CSP SAN GIORGIO - ASD CITTA' DEL TRICOLORE
+UID:5f16a9a7-5860-4163-9a0a-dc35587fc11a@5f16.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allievi - OUTDOOR  - Girone B2 / Giornata 2\nGara 414\nSport Arena - Via Avvenire Paterlini\, snc Reggio nell'Emilia\nASD CITTA' DEL TRICOLORE - CSP SAN GIORGIO\n\nRisultato: 5-2
@@ -31,7 +31,15 @@ GEO:44.708262;10.635422
 LOCATION:Via Avvenire Paterlini\, Tribunale\, San Paolo Tribunale\, Reggio Emilia\, Reggio nell'Emilia\, Emilia-Romagna\, 42121\, Italia
 DTSTART:20261025T100000Z
 SUMMARY:Allievi - OUTDOOR  - Girone B2 / Giornata 2 - ASD CITTA' DEL TRICOLORE - CSP SAN GIORGIO
-UID:732f6cf3-8bad-4536-91a2-856aec6f54cb@732f.org
+UID:f4a61c92-8be3-4123-b1f0-ca6b8230bb8d@f4a6.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Allievi - OUTDOOR  - Girone B2 / Giornata 1\nGara 412\ncampo hockey s. farinazzo - VIA CAMPOLONGO\, 17 CASALE DI SCODOSIA\nCSP SAN GIORGIO - GRUPPO EGS H. PISTOIA\n\nRisultato: 3-2
+GEO:45.190295;11.468640
+LOCATION:Via Campolongo\, Casale di Scodosia\, Padova\, Veneto\, 35040\, Italia
+DTSTART:20261018T110000Z
+SUMMARY:Allievi - OUTDOOR  - Girone B2 / Giornata 1 - CSP SAN GIORGIO - GRUPPO EGS H. PISTOIA
+UID:064734a6-ebb8-4a82-94f5-8ddef07b1c3c@0647.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allievi - OUTDOOR  - Girone B2 / Giornata 4\nGara 418\nFrascari - Via Calamandrei (Campo Frascari)\, snc Pistoia\nGRUPPO EGS H. PISTOIA - CSP SAN GIORGIO
@@ -39,14 +47,6 @@ GEO:43.974096;10.868708
 LOCATION:Pistoia\, Toscana\, Italia
 DTSTART:20270321T120000Z
 SUMMARY:Allievi - OUTDOOR  - Girone B2 / Giornata 4 - GRUPPO EGS H. PISTOIA - CSP SAN GIORGIO
-UID:571fb36f-9ea4-4706-a9dd-04b5cd75a0b0@571f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Allievi - OUTDOOR  - Girone B2 / Giornata 3\nGara 416\nA. GIATTI - VIA NAPOLEONICA\, 87 BONDENO\nHOCKEY CLUB BONDENO - CSP SAN GIORGIO
-GEO:44.880264;11.425681
-LOCATION:87\, Via Napoleonica\, Schiavona\, Ospitale\, Bondeno\, Unione Alto Ferrarese\, Ferrara\, Emilia-Romagna\, 44012\, Italia
-DTSTART:20261101T100000Z
-SUMMARY:Allievi - OUTDOOR  - Girone B2 / Giornata 3 - HOCKEY CLUB BONDENO - CSP SAN GIORGIO
-UID:6b811156-46b8-4daa-b750-873736f1ed0e@6b81.org
+UID:3a482100-249e-4bbf-9576-7485d451362a@3a48.org
 END:VEVENT
 END:VCALENDAR
