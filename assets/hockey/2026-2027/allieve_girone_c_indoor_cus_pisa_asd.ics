@@ -2,28 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Allieve  - Girone C / Giornata 2\nGara 286\nCENTRO S. COMUNALE - Castello D'Agogna - VIA MILANO\, 65 Castello d'Agogna\nHF GENOVA 1980 - CUS PISA ASD
-GEO:45.240416;8.698198
-LOCATION:Via Milano\, Castello d'Agogna\, Pavia\, Lombardia\, 27036\, Italia
-DTSTART:20270131T120000Z
-SUMMARY:Allieve  - Girone C / Giornata 2 - HF GENOVA 1980 - CUS PISA ASD
-UID:9c85d0eb-5d69-45aa-a85f-aa0f50aaeb6c@9c85.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Allieve  - Girone C / Giornata 3\nGara 291\nPalazinola - Via Antonio Brilla\, snc Savona\nHC GENOVA RAINBOW - CUS PISA ASD
-GEO:44.282710;8.445407
-LOCATION:Via Antonio Brilla\, Zinola\, Savona\, Liguria\, 17047\, Italia
-DTSTART:20270207T150000Z
-SUMMARY:Allieve  - Girone C / Giornata 3 - HC GENOVA RAINBOW - CUS PISA ASD
-UID:8fc77a1f-9961-4fcd-9877-7c41ab8fc6c7@8fc7.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Allieve  - Girone C / Giornata 3\nGara 289\nPalazinola - Via Antonio Brilla\, snc Savona\nHC RAINBOW SAMPIERDARENA - CUS PISA ASD
-GEO:44.282710;8.445407
-LOCATION:Via Antonio Brilla\, Zinola\, Savona\, Liguria\, 17047\, Italia
-DTSTART:20270207T110000Z
-SUMMARY:Allieve  - Girone C / Giornata 3 - HC RAINBOW SAMPIERDARENA - CUS PISA ASD
-UID:fca6f185-08db-4bf9-8b5a-255531fb3e66@fca6.org
+DESCRIPTION:Allieve  - Girone C / Giornata 1\nGara 283\nPISTA DI PATTINAGGIO E PALESTRA FORNACI  - VIA DEL FORNACIONE\, 78 PISTOIA\nCUS PISA ASD - HC RAINBOW SAMPIERDARENA
+GEO:43.944387;10.929450
+LOCATION:Via del Fornacione\, Le Fornaci\, Candeglia\, Pistoia\, Toscana\, 51100\, Italia
+DTSTART:20270117T130000Z
+SUMMARY:Allieve  - Girone C / Giornata 1 - CUS PISA ASD - HC RAINBOW SAMPIERDARENA
+UID:75d0fecf-4744-42d9-a5f2-2e04cbc2def5@75d0.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allieve  - Girone C / Giornata 2\nGara 285\nCENTRO S. COMUNALE - Castello D'Agogna - VIA MILANO\, 65 Castello d'Agogna\nCUS PISA ASD - HC GENOVA RAINBOW
@@ -31,7 +15,15 @@ GEO:45.240416;8.698198
 LOCATION:Via Milano\, Castello d'Agogna\, Pavia\, Lombardia\, 27036\, Italia
 DTSTART:20270131T100000Z
 SUMMARY:Allieve  - Girone C / Giornata 2 - CUS PISA ASD - HC GENOVA RAINBOW
-UID:a70528c1-71b2-452b-b0bd-7360a22273e4@a705.org
+UID:e04067e7-cfb0-4837-a744-f65cfd0ca34f@e040.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Allieve  - Girone C / Giornata 2\nGara 286\nCENTRO S. COMUNALE - Castello D'Agogna - VIA MILANO\, 65 Castello d'Agogna\nHF GENOVA 1980 - CUS PISA ASD
+GEO:45.240416;8.698198
+LOCATION:Via Milano\, Castello d'Agogna\, Pavia\, Lombardia\, 27036\, Italia
+DTSTART:20270131T120000Z
+SUMMARY:Allieve  - Girone C / Giornata 2 - HF GENOVA 1980 - CUS PISA ASD
+UID:b39a44ad-67f2-4353-887e-fbb49053544d@b39a.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allieve  - Girone C / Giornata 1\nGara 280\nPISTA DI PATTINAGGIO E PALESTRA FORNACI  - VIA DEL FORNACIONE\, 78 PISTOIA\nCUS PISA ASD - HF GENOVA 1980
@@ -39,14 +31,22 @@ GEO:43.944387;10.929450
 LOCATION:Via del Fornacione\, Le Fornaci\, Candeglia\, Pistoia\, Toscana\, 51100\, Italia
 DTSTART:20270117T080000Z
 SUMMARY:Allieve  - Girone C / Giornata 1 - CUS PISA ASD - HF GENOVA 1980
-UID:312e2bc1-77b2-4dff-89a5-2fcd2aa8a214@312e.org
+UID:2aece926-c8b8-4a5f-8e5f-d58eada28380@2aec.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Allieve  - Girone C / Giornata 1\nGara 283\nPISTA DI PATTINAGGIO E PALESTRA FORNACI  - VIA DEL FORNACIONE\, 78 PISTOIA\nCUS PISA ASD - HC RAINBOW SAMPIERDARENA
-GEO:43.944387;10.929450
-LOCATION:Via del Fornacione\, Le Fornaci\, Candeglia\, Pistoia\, Toscana\, 51100\, Italia
-DTSTART:20270117T130000Z
-SUMMARY:Allieve  - Girone C / Giornata 1 - CUS PISA ASD - HC RAINBOW SAMPIERDARENA
-UID:2c71a614-56ec-41c9-a44e-fe01749461e1@2c71.org
+DESCRIPTION:Allieve  - Girone C / Giornata 3\nGara 291\nPalazinola - Via Antonio Brilla\, snc Savona\nHC GENOVA RAINBOW - CUS PISA ASD
+GEO:44.282710;8.445407
+LOCATION:Via Antonio Brilla\, Zinola\, Savona\, Liguria\, 17047\, Italia
+DTSTART:20270207T150000Z
+SUMMARY:Allieve  - Girone C / Giornata 3 - HC GENOVA RAINBOW - CUS PISA ASD
+UID:01c104ba-5d47-467d-840f-e54a843793d2@01c1.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Allieve  - Girone C / Giornata 3\nGara 289\nPalazinola - Via Antonio Brilla\, snc Savona\nHC RAINBOW SAMPIERDARENA - CUS PISA ASD
+GEO:44.282710;8.445407
+LOCATION:Via Antonio Brilla\, Zinola\, Savona\, Liguria\, 17047\, Italia
+DTSTART:20270207T110000Z
+SUMMARY:Allieve  - Girone C / Giornata 3 - HC RAINBOW SAMPIERDARENA - CUS PISA ASD
+UID:182eb694-a7be-4ca3-bddf-7ef39589a297@182e.org
 END:VEVENT
 END:VCALENDAR
