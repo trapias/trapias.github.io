@@ -6,6 +6,8 @@
 
 <strong>HF LORENZONI - CUS TORINO</strong>
 
+**Risultato: 5-2**
+
 Gara: 136
 
 Campo: PALAZZETTO DELL SPORT 
@@ -20,6 +22,8 @@ Geo: Geo(latitude=44.6990294, longitude=7.8420903)
 ## Dom 06/12/2026 10.00 ⭐
 
 <strong>HOCKEY PRATO VALCHISONE FEMMINILE - ASD GENOVA HOCKEY CLUB</strong>
+
+**Risultato: 1-4**
 
 Gara: 137
 
@@ -38,6 +42,8 @@ Geo: Geo(latitude=44.6990294, longitude=7.8420903)
 
 <strong>ASD SUPERBA HC - HOCKEY PRATO VALCHISONE FEMMINILE</strong>
 
+**Risultato: 4-3**
+
 Gara: 138
 
 Campo: PALAZZETTO DELL SPORT 
@@ -54,6 +60,8 @@ Geo: Geo(latitude=44.6990294, longitude=7.8420903)
 
 <strong>ASD GENOVA HOCKEY CLUB - HF GENOVA 1980</strong>
 
+**Risultato: 3-3**
+
 Gara: 139
 
 Campo: PALAZZETTO DELL SPORT 
@@ -67,6 +75,8 @@ Geo: Geo(latitude=44.6990294, longitude=7.8420903)
 ## Dom 06/12/2026 17.00
 
 <strong>HF LORENZONI - ASD SUPERBA HC</strong>
+
+**Risultato: 5-4**
 
 Gara: 140
 

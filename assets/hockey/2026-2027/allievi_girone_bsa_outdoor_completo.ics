@@ -2,28 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Allievi - OUTDOOR  - Girone B1 / Giornata 6\nGara 868\nComunale San Polo - Via Giotto\, 1 Brescia\nHOCKEY CUSCUBE BRESCIA - HOCKEY CLUB RIVA
-GEO:45.449027;10.227648
-LOCATION:1\, Via Giotto\, Montirone\, Brescia\, Lombardia\, 25010\, Italia
-DTSTART:20270425T090000Z
-SUMMARY:Allievi - OUTDOOR  - Girone B1 / Giornata 6 - HOCKEY CUSCUBE BRESCIA - HOCKEY CLUB RIVA
-UID:d4569659-161d-48e9-9054-44df0c6adf54@d456.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Allievi - OUTDOOR  - Girone B1 / Giornata 4\nGara 864\nComunale San Polo - Via Giotto\, 1 Brescia\nHOCKEY CUSCUBE BRESCIA - POLISPORTIVA CAMELOT
-GEO:45.449027;10.227648
-LOCATION:1\, Via Giotto\, Montirone\, Brescia\, Lombardia\, 25010\, Italia
-DTSTART:20270321T120000Z
-SUMMARY:Allievi - OUTDOOR  - Girone B1 / Giornata 4 - HOCKEY CUSCUBE BRESCIA - POLISPORTIVA CAMELOT
-UID:e9559edf-7e5c-450f-9431-14396355d261@e955.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Allievi - OUTDOOR  - Girone B1 / Giornata 2\nGara 403\nImpianti L. Merigliano - via J. Corrado\, 4 Padova\nPOLISPORTIVA CAMELOT - HOCKEY CLUB RIVA\n\nRisultato: 1-11
-GEO:45.391408;11.805849
-LOCATION:Padova\, Veneto\, Italia
-DTSTART:20261025T110000Z
-SUMMARY:Allievi - OUTDOOR  - Girone B1 / Giornata 2 - POLISPORTIVA CAMELOT - HOCKEY CLUB RIVA
-UID:2c1c54f4-bfd1-4922-bd97-6df77a5675df@2c1c.org
+DESCRIPTION:Allievi - OUTDOOR  - Girone B1 / Giornata 5\nGara 867\nCampo Hockey Club Riva - Via Mazzoldi\, snc Riva del Garda\nHOCKEY CLUB RIVA - POLISPORTIVA CAMELOT
+GEO:45.888250;10.862919
+LOCATION:Via Sisto Mazzoldi\, Sant'Alessandro\, Riva del Garda\, Comunità Alto Garda e Ledro\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38066\, Italia
+DTSTART:20270411T090000Z
+SUMMARY:Allievi - OUTDOOR  - Girone B1 / Giornata 5 - HOCKEY CLUB RIVA - POLISPORTIVA CAMELOT
+UID:0b367523-992b-425f-8ecb-9bafc3dbc24d@0b36.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allievi - OUTDOOR  - Girone B1 / Giornata 3\nGara 404\nCampo Hockey Club Riva - Via Mazzoldi\, snc Riva del Garda\nHOCKEY CLUB RIVA - HOCKEY CUSCUBE BRESCIA\n\nRisultato: 17-0
@@ -31,7 +15,23 @@ GEO:45.888250;10.862919
 LOCATION:Via Sisto Mazzoldi\, Sant'Alessandro\, Riva del Garda\, Comunità Alto Garda e Ledro\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38066\, Italia
 DTSTART:20261023T160000Z
 SUMMARY:Allievi - OUTDOOR  - Girone B1 / Giornata 3 - HOCKEY CLUB RIVA - HOCKEY CUSCUBE BRESCIA
-UID:89b865f8-28ac-423d-b885-f6a768e7e6f9@89b8.org
+UID:57639a3a-feff-4a3c-84c7-aeb1ec383060@5763.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Allievi - OUTDOOR  - Girone B1 / Giornata 6\nGara 868\nComunale San Polo - Via Giotto\, 1 Brescia\nHOCKEY CUSCUBE BRESCIA - HOCKEY CLUB RIVA
+GEO:45.449027;10.227648
+LOCATION:1\, Via Giotto\, Montirone\, Brescia\, Lombardia\, 25010\, Italia
+DTSTART:20270425T090000Z
+SUMMARY:Allievi - OUTDOOR  - Girone B1 / Giornata 6 - HOCKEY CUSCUBE BRESCIA - HOCKEY CLUB RIVA
+UID:0bc7edce-88d4-4fdd-864c-ff92a2867710@0bc7.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Allievi - OUTDOOR  - Girone B1 / Giornata 4\nGara 864\nComunale San Polo - Via Giotto\, 1 Brescia\nHOCKEY CUSCUBE BRESCIA - POLISPORTIVA CAMELOT
+GEO:45.449027;10.227648
+LOCATION:1\, Via Giotto\, Montirone\, Brescia\, Lombardia\, 25010\, Italia
+DTSTART:20270321T120000Z
+SUMMARY:Allievi - OUTDOOR  - Girone B1 / Giornata 4 - HOCKEY CUSCUBE BRESCIA - POLISPORTIVA CAMELOT
+UID:e09199b6-bc93-4f5d-bb0c-ba976153d008@e091.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allievi - OUTDOOR  - Girone B1 / Giornata 1\nGara 400\nImpianti L. Merigliano - via J. Corrado\, 4 Padova\nPOLISPORTIVA CAMELOT - HOCKEY CUSCUBE BRESCIA
@@ -39,14 +39,14 @@ GEO:45.391408;11.805849
 LOCATION:Padova\, Veneto\, Italia
 DTSTART:20261018T110000Z
 SUMMARY:Allievi - OUTDOOR  - Girone B1 / Giornata 1 - POLISPORTIVA CAMELOT - HOCKEY CUSCUBE BRESCIA
-UID:f7e731e2-bd75-4e89-b6f3-6465c3059a45@f7e7.org
+UID:7025701a-16c3-44b5-abc3-ddb22bc8e21e@7025.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Allievi - OUTDOOR  - Girone B1 / Giornata 5\nGara 867\nCampo Hockey Club Riva - Via Mazzoldi\, snc Riva del Garda\nHOCKEY CLUB RIVA - POLISPORTIVA CAMELOT
-GEO:45.888250;10.862919
-LOCATION:Via Sisto Mazzoldi\, Sant'Alessandro\, Riva del Garda\, Comunità Alto Garda e Ledro\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38066\, Italia
-DTSTART:20270411T090000Z
-SUMMARY:Allievi - OUTDOOR  - Girone B1 / Giornata 5 - HOCKEY CLUB RIVA - POLISPORTIVA CAMELOT
-UID:8e977b62-f1bd-46d9-89d9-15ae766f55bb@8e97.org
+DESCRIPTION:Allievi - OUTDOOR  - Girone B1 / Giornata 2\nGara 403\nImpianti L. Merigliano - via J. Corrado\, 4 Padova\nPOLISPORTIVA CAMELOT - HOCKEY CLUB RIVA\n\nRisultato: 1-11
+GEO:45.391408;11.805849
+LOCATION:Padova\, Veneto\, Italia
+DTSTART:20261025T110000Z
+SUMMARY:Allievi - OUTDOOR  - Girone B1 / Giornata 2 - POLISPORTIVA CAMELOT - HOCKEY CLUB RIVA
+UID:80f2e248-ec19-4cb9-b5d3-1c9e74e78685@80f2.org
 END:VEVENT
 END:VCALENDAR

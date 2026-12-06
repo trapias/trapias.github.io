@@ -6,6 +6,8 @@
 
 <strong>ASD ADIGE UHC - HOCKEY CLUB RIVA</strong>
 
+**Risultato: 0-4**
+
 Gara: 410
 
 Campo: Comunale Mori 
@@ -19,6 +21,8 @@ Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 ## Dom 06/12/2026 12.00
 
 <strong>CUS BOLOGNA - MILANO HP</strong>
+
+**Risultato: 4-2**
 
 Gara: 411
 
@@ -34,6 +38,8 @@ Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 
 <strong>MILANO HP - ASD ADIGE UHC</strong>
 
+**Risultato: 2-3**
+
 Gara: 412
 
 Campo: Comunale Mori 
@@ -47,6 +53,8 @@ Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 ## Dom 06/12/2026 15.00
 
 <strong>CUS BOLOGNA - HOCKEY CLUB RIVA</strong>
+
+**Risultato: 4-1**
 
 Gara: 413
 

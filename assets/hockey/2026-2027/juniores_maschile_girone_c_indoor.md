@@ -6,6 +6,8 @@
 
 <strong>HC SAVONA - GENOVA HOCKEY 1980</strong>
 
+**Risultato: 2-8**
+
 Gara: 151
 
 Campo: Palazinola 
@@ -19,6 +21,8 @@ Geo: Geo(latitude=44.2827104, longitude=8.4454069)
 ## Dom 06/12/2026 12.00
 
 <strong>BAD LAKE - ASD GENOVA HOCKEY CLUB</strong>
+
+**Risultato: 7-6**
 
 Gara: 152
 
@@ -34,6 +38,8 @@ Geo: Geo(latitude=44.2827104, longitude=8.4454069)
 
 <strong>GENOVA HOCKEY 1980 - CUS PISA ASD</strong>
 
+**Risultato: 12-5**
+
 Gara: 153
 
 Campo: Palazinola 
@@ -48,6 +54,8 @@ Geo: Geo(latitude=44.2827104, longitude=8.4454069)
 
 <strong>HC SAVONA - BAD LAKE</strong>
 
+**Risultato: 0-6**
+
 Gara: 154
 
 Campo: Palazinola 
@@ -61,6 +69,8 @@ Geo: Geo(latitude=44.2827104, longitude=8.4454069)
 ## Dom 06/12/2026 15.00
 
 <strong>CUS PISA ASD - ASD GENOVA HOCKEY CLUB</strong>
+
+**Risultato: 5-10**
 
 Gara: 155
 

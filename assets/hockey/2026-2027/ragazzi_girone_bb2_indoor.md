@@ -6,6 +6,8 @@
 
 <strong>HOCKEY CLUB BONDENO - HOCKEY TEAM BOLOGNA</strong>
 
+**Risultato: 2-2**
+
 Gara: 434
 
 Campo: Palestra Adriano Bonini 
@@ -19,6 +21,8 @@ Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 ## Dom 06/12/2026 11.00
 
 <strong>HOCKEY CLUB BONDENO 2.0 - ASD CITTA' DEL TRICOLORE</strong>
+
+**Risultato: 7-1**
 
 Gara: 435
 
@@ -34,6 +38,8 @@ Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 
 <strong>HOCKEY TEAM BOLOGNA - ASD CITTA' DEL TRICOLORE</strong>
 
+**Risultato: 18-0**
+
 Gara: 436
 
 Campo: Palestra Adriano Bonini 
@@ -47,6 +53,8 @@ Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 ## Dom 06/12/2026 13.30
 
 <strong>HOCKEY CLUB BONDENO - HOCKEY CLUB BONDENO 2.0</strong>
+
+**Risultato: 10-0**
 
 Gara: 437
 
@@ -62,6 +70,8 @@ Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 
 <strong>HOCKEY CLUB BONDENO 2.0 - HOCKEY TEAM BOLOGNA</strong>
 
+**Risultato: 2-7**
+
 Gara: 438
 
 Campo: Palestra Adriano Bonini 
@@ -75,6 +85,8 @@ Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 ## Dom 06/12/2026 16.00
 
 <strong>HOCKEY CLUB BONDENO - ASD CITTA' DEL TRICOLORE</strong>
+
+**Risultato: 24-0**
 
 Gara: 439
 
