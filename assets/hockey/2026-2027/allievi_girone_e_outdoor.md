@@ -232,6 +232,8 @@ Geo: Geo(latitude=38.1397618, longitude=13.3164366)
 
 <strong>SSD UNIME ARL - POLISPORTIVA GALATEA ASD</strong>
 
+**Risultato: 2-11**
+
 Gara: 1029
 
 Campo: Cittadella Universitaria 
@@ -245,6 +247,8 @@ Geo: Geo(latitude=38.2255449, longitude=15.5532721)
 ## Dom 06/12/2026 10.00
 
 <strong>ASD SAN PIETRO CLARENZA - VALVERDE HOCKEY 2018</strong>
+
+**Risultato: 5-0**
 
 Gara: 1031
 
