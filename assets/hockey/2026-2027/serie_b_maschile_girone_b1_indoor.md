@@ -6,6 +6,8 @@
 
 <strong>HOCKEY CLUB BONDENO - HOCKEY TEAM BOLOGNA</strong>
 
+**Risultato: 6-2**
+
 Gara: 404
 
 Campo: Palestra Adriano Bonini 
@@ -20,6 +22,8 @@ Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 
 <strong>HOCKEY TEAM BOLOGNA - ASD CITTA' DEL TRICOLORE</strong>
 
+**Risultato: 10-9**
+
 Gara: 405
 
 Campo: Palestra Adriano Bonini 
@@ -33,6 +37,8 @@ Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 ## Mar 08/12/2026 14.00
 
 <strong>HOCKEY CLUB BONDENO - ASD CITTA' DEL TRICOLORE</strong>
+
+**Risultato: 8-4**
 
 Gara: 406
 

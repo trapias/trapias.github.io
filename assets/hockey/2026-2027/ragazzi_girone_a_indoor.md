@@ -95,6 +95,8 @@ Geo: Geo(latitude=45.2404163, longitude=8.6981976)
 
 <strong>SCUOLA HOCKEY INDER SINGH - HCU RASSEMBLEMENT TORINO</strong>
 
+**Risultato: 5-3**
+
 Gara: 176
 
 Campo: PALAZZETTO DELL SPORT 
@@ -109,6 +111,8 @@ Geo: Geo(latitude=44.6990294, longitude=7.8420903)
 ## Mar 08/12/2026 12.00 ⭐
 
 <strong>HOCKEY SU PRATO VALCHISONE - A.S.D. S.H. PAOLO BONOMI</strong>
+
+**Risultato: 1-8**
 
 Gara: 177
 
@@ -127,6 +131,8 @@ Geo: Geo(latitude=44.6990294, longitude=7.8420903)
 
 <strong>HOCKEY SU PRATO VALCHISONE - ASD CERNUSCO FIELD HOCKEY</strong>
 
+**Risultato: 2-2**
+
 Gara: 180
 
 Campo: PALAZZETTO DELL SPORT 
@@ -143,6 +149,8 @@ Geo: Geo(latitude=44.6990294, longitude=7.8420903)
 
 <strong>HCU RASSEMBLEMENT TORINO - A.S.D. S.H. PAOLO BONOMI</strong>
 
+**Risultato: 0-13**
+
 Gara: 181
 
 Campo: PALAZZETTO DELL SPORT 
@@ -156,6 +164,8 @@ Geo: Geo(latitude=44.6990294, longitude=7.8420903)
 ## Mar 08/12/2026 17.00
 
 <strong>SCUOLA HOCKEY INDER SINGH - ASD CERNUSCO FIELD HOCKEY</strong>
+
+**Risultato: 12-3**
 
 Gara: 182
 

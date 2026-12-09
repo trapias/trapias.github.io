@@ -6,6 +6,8 @@
 
 <strong>ASD ADIGE UHC - HOCKEY TEAM FEMMINILE BOLOGNA</strong>
 
+**Risultato: 4-2**
+
 Gara: 446
 
 Campo: Comunale Mori 
@@ -19,6 +21,8 @@ Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 ## Mar 08/12/2026 13.00
 
 <strong>CUS BOLOGNA - A.R.FINCANTIERI A.S.D.</strong>
+
+**Risultato: 24-0**
 
 Gara: 447
 
@@ -34,6 +38,8 @@ Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 
 <strong>HOCKEY TEAM FEMMINILE BOLOGNA - CUS BOLOGNA</strong>
 
+**Risultato: 4-2**
+
 Gara: 448
 
 Campo: Comunale Mori 
@@ -47,6 +53,8 @@ Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 ## Mar 08/12/2026 16.00
 
 <strong>ASD ADIGE UHC - A.R.FINCANTIERI A.S.D.</strong>
+
+**Risultato: 28-0**
 
 Gara: 449
 

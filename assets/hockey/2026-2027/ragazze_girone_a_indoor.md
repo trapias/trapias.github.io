@@ -6,6 +6,8 @@
 
 <strong>HF LORENZONI - CUS TORINO</strong>
 
+**Risultato: 8-1**
+
 Gara: 225
 
 Campo: PALAZZETTO DELL SPORT 
@@ -20,6 +22,8 @@ Geo: Geo(latitude=44.6990294, longitude=7.8420903)
 ## Mar 08/12/2026 10.00 ⭐
 
 <strong>HOCKEY PRATO VALCHISONE FEMMINILE - USD MONCALVESE HOCKEY</strong>
+
+**Risultato: 11-1**
 
 Gara: 226
 
@@ -38,6 +42,8 @@ Geo: Geo(latitude=44.6990294, longitude=7.8420903)
 
 <strong>HOCKEY PRATO VALCHISONE FEMMINILE - CUS TORINO</strong>
 
+**Risultato: 11-0**
+
 Gara: 227
 
 Campo: PALAZZETTO DELL SPORT 
@@ -53,6 +59,8 @@ Geo: Geo(latitude=44.6990294, longitude=7.8420903)
 ## Mar 08/12/2026 14.00
 
 <strong>HF LORENZONI - USD MONCALVESE HOCKEY</strong>
+
+**Risultato: 9-0**
 
 Gara: 228
 
