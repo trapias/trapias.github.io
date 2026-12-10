@@ -4,76 +4,6 @@
 
 ## Dom 13/06/2027 11.00
 
-<strong>CUS TORINO - SQUADRA JOLLY</strong>
-
-Gara: 1100
-
-Campo: Tazzoli 
-
-Indirizzo Campo:  Corso Tazzoli, 78 - Torino
-
-Location: 78, Corso Enrico Tazzoli, Borgo Cina, Circoscrizione 2, Torino, Piemonte, 10135, Italia
-Geo: Geo(latitude=45.0335085, longitude=7.6333842)
-
-
-## Dom 13/06/2027 11.00
-
-<strong>ASD HF LORENZONI - SQUADRA JOLLY</strong>
-
-Gara: 1101
-
-Campo: Augusto Lorenzoni 
-
-Indirizzo Campo:  VIA MADONNA DEI FIORI, 49 - Bra
-
-Location: Via Alcide De Gasperi, Madonna dei Fiori, Sant'Agnese, Bra, Cuneo, Piemonte, 12042, Italia
-Geo: Geo(latitude=44.7031944, longitude=7.8366967)
-
-
-## Dom 13/06/2027 11.00
-
-<strong>HOCKEY CLUB RIVA - SQUADRA JOLLY</strong>
-
-Gara: 1102
-
-Campo: Campo Hockey Club Riva 
-
-Indirizzo Campo:  Via Mazzoldi, snc - Riva del Garda
-
-Location: Via Sisto Mazzoldi, Sant'Alessandro, Riva del Garda, Comunità Alto Garda e Ledro, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38066, Italia
-Geo: Geo(latitude=45.8882504, longitude=10.8629194)
-
-
-## Dom 13/06/2027 11.00
-
-<strong>ASD ADIGE UHC - SQUADRA JOLLY</strong>
-
-Gara: 1103
-
-Campo: Comunale Mori 
-
-Indirizzo Campo:  Via Lomba, 23 - Mori
-
-Location: Via Lomba, Villanuova, Mori, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38065, Italia
-Geo: Geo(latitude=45.8512102, longitude=10.9865738)
-
-
-## Dom 13/06/2027 11.00
-
-<strong>CUS PADOVA ASD - SQUADRA JOLLY</strong>
-
-Gara: 1104
-
-Campo: Impianti L. Merigliano 
-
-Indirizzo Campo:  via J. Corrado, 4 - Padova
-
-Location: Padova, Veneto, Italia
-Geo: Geo(latitude=45.391408, longitude=11.8058487)
-
-
-## Dom 13/06/2027 11.00
-
 <strong>A.R.FINCANTIERI A.S.D. - SQUADRA JOLLY</strong>
 
 Gara: 1105
@@ -105,20 +35,6 @@ Geo: Geo(latitude=44.4277407, longitude=8.9197437)
 <strong>HF GENOVA 1980 - SQUADRA JOLLY</strong>
 
 Gara: 1107
-
-Campo: CAMPO G.ARNALDI 
-
-Indirizzo Campo:  VIA BARTOLOMEO BIANCO, 2B - Genova
-
-Location: 2b, Via Bartolomeo Bianco, Lagaccio, Centro Est, Genova, Liguria, 16134, Italia
-Geo: Geo(latitude=44.4277407, longitude=8.9197437)
-
-
-## Dom 13/06/2027 11.00
-
-<strong>H.C. GENOVA - SQUADRA JOLLY</strong>
-
-Gara: 1109
 
 Campo: CAMPO G.ARNALDI 
 
@@ -367,4 +283,88 @@ Indirizzo Campo:  VIA DELLO SPORT, 1 - VILLA D'AGRI
 
 Location: San Martino d'Agri, Potenza, Basilicata, Italia
 Geo: Geo(latitude=40.2397458, longitude=16.0530431)
+
+
+## Dom 13/06/2027 11.00
+
+<strong>H.C. GENOVA - SQUADRA JOLLY</strong>
+
+Gara: 1191
+
+Campo: CAMPO G.ARNALDI 
+
+Indirizzo Campo:  VIA BARTOLOMEO BIANCO, 2B - Genova
+
+Location: 2b, Via Bartolomeo Bianco, Lagaccio, Centro Est, Genova, Liguria, 16134, Italia
+Geo: Geo(latitude=44.4277407, longitude=8.9197437)
+
+
+## Dom 13/06/2027 11.00
+
+<strong>CUS TORINO - SQUADRA JOLLY</strong>
+
+Gara: 1192
+
+Campo: Tazzoli 
+
+Indirizzo Campo:  Corso Tazzoli, 78 - Torino
+
+Location: 78, Corso Enrico Tazzoli, Borgo Cina, Circoscrizione 2, Torino, Piemonte, 10135, Italia
+Geo: Geo(latitude=45.0335085, longitude=7.6333842)
+
+
+## Dom 13/06/2027 11.00
+
+<strong>ASD HF LORENZONI - SQUADRA JOLLY</strong>
+
+Gara: 1193
+
+Campo: Augusto Lorenzoni 
+
+Indirizzo Campo:  VIA MADONNA DEI FIORI, 49 - Bra
+
+Location: Via Alcide De Gasperi, Madonna dei Fiori, Sant'Agnese, Bra, Cuneo, Piemonte, 12042, Italia
+Geo: Geo(latitude=44.7031944, longitude=7.8366967)
+
+
+## Dom 13/06/2027 11.00
+
+<strong>HOCKEY CLUB RIVA - SQUADRA JOLLY</strong>
+
+Gara: 1194
+
+Campo: Campo Hockey Club Riva 
+
+Indirizzo Campo:  Via Mazzoldi, snc - Riva del Garda
+
+Location: Via Sisto Mazzoldi, Sant'Alessandro, Riva del Garda, Comunità Alto Garda e Ledro, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38066, Italia
+Geo: Geo(latitude=45.8882504, longitude=10.8629194)
+
+
+## Dom 13/06/2027 11.00
+
+<strong>ASD ADIGE UHC - SQUADRA JOLLY</strong>
+
+Gara: 1195
+
+Campo: Comunale Mori 
+
+Indirizzo Campo:  Via Lomba, 23 - Mori
+
+Location: Via Lomba, Villanuova, Mori, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38065, Italia
+Geo: Geo(latitude=45.8512102, longitude=10.9865738)
+
+
+## Dom 13/06/2027 11.00
+
+<strong>CUS PADOVA ASD - SQUADRA JOLLY</strong>
+
+Gara: 1196
+
+Campo: Impianti L. Merigliano 
+
+Indirizzo Campo:  via J. Corrado, 4 - Padova
+
+Location: Padova, Veneto, Italia
+Geo: Geo(latitude=45.391408, longitude=11.8058487)
 

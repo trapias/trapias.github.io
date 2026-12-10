@@ -2,28 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Juniores Maschile  - Girone B / Giornata 2\nGara 464\npalestra tresto di ospedaletto euganeo - via filippi nuova\, 1 Ospedaletto Euganeo\nHOCKEY TEAM BOLOGNA - CUS PADOVA ASD
-GEO:45.215044;11.606644
-LOCATION:Via Filippi Nuova\, Tresto\, Ospedaletto Euganeo\, Padova\, Veneto\, 35045\, Italia
-DTSTART:20261227T130000Z
-SUMMARY:Juniores Maschile  - Girone B / Giornata 2 - HOCKEY TEAM BOLOGNA - CUS PADOVA ASD
-UID:b8a0ead6-f778-458f-a438-7deba1ae8860@b8a0.org
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Juniores Maschile  - Girone B / Giornata 3\nGara 468\npalestra tresto di ospedaletto euganeo - via filippi nuova\, 1 Ospedaletto Euganeo\nCSP SAN GIORGIO - CUS PADOVA ASD
 GEO:45.215044;11.606644
 LOCATION:Via Filippi Nuova\, Tresto\, Ospedaletto Euganeo\, Padova\, Veneto\, 35045\, Italia
 DTSTART:20270110T130000Z
 SUMMARY:Juniores Maschile  - Girone B / Giornata 3 - CSP SAN GIORGIO - CUS PADOVA ASD
-UID:cf139c6b-0722-45bc-826e-c2f9700136a6@cf13.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Juniores Maschile  - Girone B / Giornata 1\nGara 458\nPALESTRA CUS PADOVA - VIA GIORDANO BRUNO\, 27 Padova\nCUS PADOVA ASD - HOCKEY TEAM BOLOGNA
-GEO:45.392067;11.876041
-LOCATION:Via Giordano Bruno\, Madonna Pellegrina\, Padova\, Veneto\, 35123\, Italia
-DTSTART:20261220T100000Z
-SUMMARY:Juniores Maschile  - Girone B / Giornata 1 - CUS PADOVA ASD - HOCKEY TEAM BOLOGNA
-UID:dd6447a9-4838-4da1-ba38-baf73f5e5a68@dd64.org
+UID:0294543d-f299-4bf6-8b64-43b3a204a4c2@0294.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Juniores Maschile  - Girone B / Giornata 2\nGara 462\npalestra tresto di ospedaletto euganeo - via filippi nuova\, 1 Ospedaletto Euganeo\nCSP SAN GIORGIO - CUS PADOVA ASD
@@ -31,7 +15,7 @@ GEO:45.215044;11.606644
 LOCATION:Via Filippi Nuova\, Tresto\, Ospedaletto Euganeo\, Padova\, Veneto\, 35045\, Italia
 DTSTART:20261227T100000Z
 SUMMARY:Juniores Maschile  - Girone B / Giornata 2 - CSP SAN GIORGIO - CUS PADOVA ASD
-UID:54e4d18b-2de9-451c-9fe4-6f78663b51c6@54e4.org
+UID:ec891a24-35fd-40eb-8cbe-77d227258155@ec89.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Juniores Maschile  - Girone B / Giornata 1\nGara 461\nPALESTRA CUS PADOVA - VIA GIORDANO BRUNO\, 27 Padova\nCUS PADOVA ASD - HOCKEY CLUB RIVA
@@ -39,7 +23,23 @@ GEO:45.392067;11.876041
 LOCATION:Via Giordano Bruno\, Madonna Pellegrina\, Padova\, Veneto\, 35123\, Italia
 DTSTART:20261220T140000Z
 SUMMARY:Juniores Maschile  - Girone B / Giornata 1 - CUS PADOVA ASD - HOCKEY CLUB RIVA
-UID:8e7e23ea-facb-4175-bd05-a0571b816af1@8e7e.org
+UID:7a133afc-4858-455d-bd40-75048607d471@7a13.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Juniores Maschile  - Girone B / Giornata 1\nGara 458\nPALESTRA CUS PADOVA - VIA GIORDANO BRUNO\, 27 Padova\nCUS PADOVA ASD - HOCKEY TEAM BOLOGNA
+GEO:45.392067;11.876041
+LOCATION:Via Giordano Bruno\, Madonna Pellegrina\, Padova\, Veneto\, 35123\, Italia
+DTSTART:20261220T100000Z
+SUMMARY:Juniores Maschile  - Girone B / Giornata 1 - CUS PADOVA ASD - HOCKEY TEAM BOLOGNA
+UID:551f7cd3-17e7-4e85-82bc-973a8a857aee@551f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Juniores Maschile  - Girone B / Giornata 2\nGara 464\npalestra tresto di ospedaletto euganeo - via filippi nuova\, 1 Ospedaletto Euganeo\nHOCKEY TEAM BOLOGNA - CUS PADOVA ASD
+GEO:45.215044;11.606644
+LOCATION:Via Filippi Nuova\, Tresto\, Ospedaletto Euganeo\, Padova\, Veneto\, 35045\, Italia
+DTSTART:20261227T130000Z
+SUMMARY:Juniores Maschile  - Girone B / Giornata 2 - HOCKEY TEAM BOLOGNA - CUS PADOVA ASD
+UID:8ebdb820-c256-450a-b487-1dc73609ba34@8ebd.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Juniores Maschile  - Girone B / Giornata 3\nGara 467\npalestra tresto di ospedaletto euganeo - via filippi nuova\, 1 Ospedaletto Euganeo\nHOCKEY CLUB RIVA - CUS PADOVA ASD
@@ -47,6 +47,6 @@ GEO:45.215044;11.606644
 LOCATION:Via Filippi Nuova\, Tresto\, Ospedaletto Euganeo\, Padova\, Veneto\, 35045\, Italia
 DTSTART:20270110T110000Z
 SUMMARY:Juniores Maschile  - Girone B / Giornata 3 - HOCKEY CLUB RIVA - CUS PADOVA ASD
-UID:9b2c4da7-bd82-4d7e-8bff-d1fb07a12265@9b2c.org
+UID:1de60ed6-6473-44b5-b5ff-dfb3865de127@1de6.org
 END:VEVENT
 END:VCALENDAR

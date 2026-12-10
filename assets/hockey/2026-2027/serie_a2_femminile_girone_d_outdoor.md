@@ -86,6 +86,8 @@ Geo: Geo(latitude=39.204954, longitude=9.1401682)
 
 <strong>POLISPORTIVA FERRINI CAGLIARI RIS. - FORTITUDO HOCKEY CAGLIARI</strong>
 
+**Risultato: 5-0**
+
 Gara: 1037
 
 Campo: A. Maxia 

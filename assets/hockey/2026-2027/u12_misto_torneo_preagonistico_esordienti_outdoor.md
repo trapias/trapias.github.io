@@ -18,20 +18,6 @@ Geo: Geo(latitude=45.050205, longitude=8.2650382)
 
 ## Dom 13/06/2027 11.00
 
-<strong>ASD CITTA DI L'AQUILA - SQUADRA JOLLY</strong>
-
-Gara: 1099
-
-Campo: Campo Sportivo Comunale Hockey Loc. Cretara 
-
-Indirizzo Campo:  Via dei Gladioli, snc - Avezzano
-
-Location: Via dei Gladioli, Avezzano, L'Aquila, 67051, Italia
-Geo: Geo(latitude=42.0432315, longitude=13.437583)
-
-
-## Dom 13/06/2027 11.00
-
 <strong>VALVERDE HOCKEY 2018 - SQUADRA JOLLY</strong>
 
 Gara: 1108
@@ -60,62 +46,6 @@ Geo: Geo(latitude=37.5737465, longitude=15.121129)
 
 ## Dom 13/06/2027 11.00
 
-<strong>ASD ADIGE UHC - SQUADRA JOLLY</strong>
-
-Gara: 1110
-
-Campo: Comunale Mori 
-
-Indirizzo Campo:  Via Lomba, 23 - Mori
-
-Location: Via Lomba, Villanuova, Mori, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38065, Italia
-Geo: Geo(latitude=45.8512102, longitude=10.9865738)
-
-
-## Dom 13/06/2027 11.00
-
-<strong>CUS PADOVA ASD - SQUADRA JOLLY</strong>
-
-Gara: 1111
-
-Campo: Impianti L. Merigliano 
-
-Indirizzo Campo:  via J. Corrado, 4 - Padova
-
-Location: Padova, Veneto, Italia
-Geo: Geo(latitude=45.391408, longitude=11.8058487)
-
-
-## Dom 13/06/2027 11.00
-
-<strong>HC GRANTORTO - SQUADRA JOLLY</strong>
-
-Gara: 1112
-
-Campo: Grantorto Hockey Stadium 
-
-Indirizzo Campo:  Viale dello sport, 7 - Grantorto
-
-Location: Viale dello Sport, Grantorto, Padova, Veneto, 35010, Italia
-Geo: Geo(latitude=45.6015809, longitude=11.7339885)
-
-
-## Dom 13/06/2027 11.00
-
-<strong>CSP SAN GIORGIO - SQUADRA JOLLY</strong>
-
-Gara: 1113
-
-Campo: campo hockey s. farinazzo 
-
-Indirizzo Campo:  VIA CAMPOLONGO, 17 - CASALE DI SCODOSIA
-
-Location: Via Campolongo, Casale di Scodosia, Padova, Veneto, 35040, Italia
-Geo: Geo(latitude=45.1902954, longitude=11.4686403)
-
-
-## Dom 13/06/2027 11.00
-
 <strong>A.R.FINCANTIERI A.S.D. - SQUADRA JOLLY</strong>
 
 Gara: 1114
@@ -130,34 +60,6 @@ Geo: Geo(latitude=45.8010363, longitude=13.5423352)
 
 ## Dom 13/06/2027 11.00
 
-<strong>HOCKEY TEAM BOLOGNA - SQUADRA JOLLY</strong>
-
-Gara: 1115
-
-Campo: CP BARCA 
-
-Indirizzo Campo:  Bologna - VIA SANZIO, 8, 2 - Bologna
-
-Location: 8, Via Raffaello Sanzio, Barca, Borgo Panigale-Reno, Casteldebole, Bologna, Emilia-Romagna, 40133, Italia
-Geo: Geo(latitude=44.4947059, longitude=11.2803018)
-
-
-## Dom 13/06/2027 11.00
-
-<strong>HOCKEY TEAM FEMMINILE BOLOGNA - SQUADRA JOLLY</strong>
-
-Gara: 1116
-
-Campo: CP BARCA 
-
-Indirizzo Campo:  Bologna - VIA SANZIO, 8, 2 - Bologna
-
-Location: 8, Via Raffaello Sanzio, Barca, Borgo Panigale-Reno, Casteldebole, Bologna, Emilia-Romagna, 40133, Italia
-Geo: Geo(latitude=44.4947059, longitude=11.2803018)
-
-
-## Dom 13/06/2027 11.00
-
 <strong>DEL PINTO & ASSOCIATI H. PISTOIA - SQUADRA JOLLY</strong>
 
 Gara: 1117
@@ -168,90 +70,6 @@ Indirizzo Campo:  VIA PER MONTAGNANA, 330 - MONTAGNANA (pT)
 
 Location: Via per Montagnana, Montagnana, Marliana, Pistoia, Toscana, 51130, Italia
 Geo: Geo(latitude=43.9509826, longitude=10.8292878)
-
-
-## Dom 13/06/2027 11.00
-
-<strong>CUS PISA ASD - SQUADRA JOLLY</strong>
-
-Gara: 1118
-
-Campo: HOCKEY STADIUM ANDREA BRUSCHI 
-
-Indirizzo Campo:  VIA PER MONTAGNANA, 330 - MONTAGNANA (pT)
-
-Location: Via per Montagnana, Montagnana, Marliana, Pistoia, Toscana, 51130, Italia
-Geo: Geo(latitude=43.9509826, longitude=10.8292878)
-
-
-## Dom 13/06/2027 11.00
-
-<strong>ASD HOCKEY CLUB MOGLIANO - SQUADRA JOLLY</strong>
-
-Gara: 1119
-
-Campo: BAGLIANO 
-
-Indirizzo Campo:  STRADA PROVINCIALE 72, 25 - MOGLIANO
-
-Location: Strada Provinciale 72 Mogliano - Fiume, Piani d'Ete, Mogliano, Macerata, Marche, 63834, Italia
-Geo: Geo(latitude=43.1726147, longitude=13.4873422)
-
-
-## Dom 13/06/2027 11.00
-
-<strong>ASD HOCKEY CLUB ROMA - SQUADRA JOLLY</strong>
-
-Gara: 1120
-
-Campo: Campo Comunale Oriolo Romano 
-
-Indirizzo Campo:  Via G. Rodari, 5 - Oriolo Romano
-
-Location: Romano, Via Fratelli Cairoli, Romano di Lombardia, Bergamo, Lombardia, 24058, Italia
-Geo: Geo(latitude=45.5238156, longitude=9.7535313)
-
-
-## Dom 13/06/2027 11.00
-
-<strong>TEVERE EUR HOCKEY ASD - SQUADRA JOLLY</strong>
-
-Gara: 1121
-
-Campo: EUROMA STADIUM 
-
-Indirizzo Campo:  Via Bilbao, 12 - Roma
-
-Location: 12, Via Bilbao, Torrino, Municipio Roma IX, Roma, Roma Capitale, Lazio, 00144, Italia
-Geo: Geo(latitude=41.8204854, longitude=12.4562685)
-
-
-## Dom 13/06/2027 11.00
-
-<strong>LAZIO HOCKEY - SQUADRA JOLLY</strong>
-
-Gara: 1123
-
-Campo: COMPL.SPORT.TRE FONTANE ESEDRA SINISTRA 
-
-Indirizzo Campo:  VIA TRE FONTANE, 25 - ROMA
-
-Location: Via delle Tre Fontane, E.U.R., Municipio Roma IX, Roma, Roma Capitale, Lazio, 00142, Italia
-Geo: Geo(latitude=41.8385269, longitude=12.476376)
-
-
-## Dom 13/06/2027 11.00
-
-<strong>HOCKEY CLUB TIBERINA A.S.D. - SQUADRA JOLLY</strong>
-
-Gara: 1124
-
-Campo: EUROMA STADIUM 
-
-Indirizzo Campo:  Via Bilbao, 12 - Roma
-
-Location: 12, Via Bilbao, Torrino, Municipio Roma IX, Roma, Roma Capitale, Lazio, 00144, Italia
-Geo: Geo(latitude=41.8204854, longitude=12.4562685)
 
 
 ## Dom 13/06/2027 11.00
@@ -392,4 +210,186 @@ Indirizzo Campo:  VIA DELLO SPORT, 1 - VILLA D'AGRI
 
 Location: San Martino d'Agri, Potenza, Basilicata, Italia
 Geo: Geo(latitude=40.2397458, longitude=16.0530431)
+
+
+## Dom 13/06/2027 11.00
+
+<strong>ASD CITTA DI L'AQUILA - SQUADRA JOLLY</strong>
+
+Gara: 1199
+
+Campo: Campo Sportivo Comunale Hockey Loc. Cretara 
+
+Indirizzo Campo:  Via dei Gladioli, snc - Avezzano
+
+Location: Via dei Gladioli, Avezzano, L'Aquila, 67051, Italia
+Geo: Geo(latitude=42.0432315, longitude=13.437583)
+
+
+## Dom 13/06/2027 11.00
+
+<strong>ASD ADIGE UHC - SQUADRA JOLLY</strong>
+
+Gara: 11200
+
+Campo: Comunale Mori 
+
+Indirizzo Campo:  Via Lomba, 23 - Mori
+
+Location: Via Lomba, Villanuova, Mori, Comunità della Vallagarina, Provincia di Trento, Trentino-Alto Adige/Südtirol, 38065, Italia
+Geo: Geo(latitude=45.8512102, longitude=10.9865738)
+
+
+## Dom 13/06/2027 11.00
+
+<strong>CUS PADOVA ASD - SQUADRA JOLLY</strong>
+
+Gara: 11201
+
+Campo: Impianti L. Merigliano 
+
+Indirizzo Campo:  via J. Corrado, 4 - Padova
+
+Location: Padova, Veneto, Italia
+Geo: Geo(latitude=45.391408, longitude=11.8058487)
+
+
+## Dom 13/06/2027 11.00
+
+<strong>HC GRANTORTO - SQUADRA JOLLY</strong>
+
+Gara: 11202
+
+Campo: Grantorto Hockey Stadium 
+
+Indirizzo Campo:  Viale dello sport, 7 - Grantorto
+
+Location: Viale dello Sport, Grantorto, Padova, Veneto, 35010, Italia
+Geo: Geo(latitude=45.6015809, longitude=11.7339885)
+
+
+## Dom 13/06/2027 11.00
+
+<strong>CSP SAN GIORGIO - SQUADRA JOLLY</strong>
+
+Gara: 11203
+
+Campo: campo hockey s. farinazzo 
+
+Indirizzo Campo:  VIA CAMPOLONGO, 17 - CASALE DI SCODOSIA
+
+Location: Via Campolongo, Casale di Scodosia, Padova, Veneto, 35040, Italia
+Geo: Geo(latitude=45.1902954, longitude=11.4686403)
+
+
+## Dom 13/06/2027 11.00
+
+<strong>HOCKEY TEAM BOLOGNA - SQUADRA JOLLY</strong>
+
+Gara: 11204
+
+Campo: CP BARCA 
+
+Indirizzo Campo:  Bologna - VIA SANZIO, 8, 2 - Bologna
+
+Location: 8, Via Raffaello Sanzio, Barca, Borgo Panigale-Reno, Casteldebole, Bologna, Emilia-Romagna, 40133, Italia
+Geo: Geo(latitude=44.4947059, longitude=11.2803018)
+
+
+## Dom 13/06/2027 11.00
+
+<strong>HOCKEY TEAM FEMMINILE BOLOGNA - SQUADRA JOLLY</strong>
+
+Gara: 11205
+
+Campo: CP BARCA 
+
+Indirizzo Campo:  Bologna - VIA SANZIO, 8, 2 - Bologna
+
+Location: 8, Via Raffaello Sanzio, Barca, Borgo Panigale-Reno, Casteldebole, Bologna, Emilia-Romagna, 40133, Italia
+Geo: Geo(latitude=44.4947059, longitude=11.2803018)
+
+
+## Dom 13/06/2027 11.00
+
+<strong>CUS PISA ASD - SQUADRA JOLLY</strong>
+
+Gara: 11206
+
+Campo: HOCKEY STADIUM ANDREA BRUSCHI 
+
+Indirizzo Campo:  VIA PER MONTAGNANA, 330 - MONTAGNANA (pT)
+
+Location: Via per Montagnana, Montagnana, Marliana, Pistoia, Toscana, 51130, Italia
+Geo: Geo(latitude=43.9509826, longitude=10.8292878)
+
+
+## Dom 13/06/2027 11.00
+
+<strong>ASD HOCKEY CLUB MOGLIANO - SQUADRA JOLLY</strong>
+
+Gara: 11207
+
+Campo: BAGLIANO 
+
+Indirizzo Campo:  STRADA PROVINCIALE 72, 25 - MOGLIANO
+
+Location: Strada Provinciale 72 Mogliano - Fiume, Piani d'Ete, Mogliano, Macerata, Marche, 63834, Italia
+Geo: Geo(latitude=43.1726147, longitude=13.4873422)
+
+
+## Dom 13/06/2027 11.00
+
+<strong>ASD HOCKEY CLUB ROMA - SQUADRA JOLLY</strong>
+
+Gara: 11208
+
+Campo: Campo Comunale Oriolo Romano 
+
+Indirizzo Campo:  Via G. Rodari, 5 - Oriolo Romano
+
+Location: Romano, Via Fratelli Cairoli, Romano di Lombardia, Bergamo, Lombardia, 24058, Italia
+Geo: Geo(latitude=45.5238156, longitude=9.7535313)
+
+
+## Dom 13/06/2027 11.00
+
+<strong>TEVERE EUR HOCKEY ASD - SQUADRA JOLLY</strong>
+
+Gara: 11209
+
+Campo: EUROMA STADIUM 
+
+Indirizzo Campo:  Via Bilbao, 12 - Roma
+
+Location: 12, Via Bilbao, Torrino, Municipio Roma IX, Roma, Roma Capitale, Lazio, 00144, Italia
+Geo: Geo(latitude=41.8204854, longitude=12.4562685)
+
+
+## Dom 13/06/2027 11.00
+
+<strong>LAZIO HOCKEY - SQUADRA JOLLY</strong>
+
+Gara: 11210
+
+Campo: COMPL.SPORT.TRE FONTANE ESEDRA SINISTRA 
+
+Indirizzo Campo:  VIA TRE FONTANE, 25 - ROMA
+
+Location: Via delle Tre Fontane, E.U.R., Municipio Roma IX, Roma, Roma Capitale, Lazio, 00142, Italia
+Geo: Geo(latitude=41.8385269, longitude=12.476376)
+
+
+## Dom 13/06/2027 11.00
+
+<strong>HOCKEY CLUB TIBERINA A.S.D. - SQUADRA JOLLY</strong>
+
+Gara: 11211
+
+Campo: EUROMA STADIUM 
+
+Indirizzo Campo:  Via Bilbao, 12 - Roma
+
+Location: 12, Via Bilbao, Torrino, Municipio Roma IX, Roma, Roma Capitale, Lazio, 00144, Italia
+Geo: Geo(latitude=41.8204854, longitude=12.4562685)
 
