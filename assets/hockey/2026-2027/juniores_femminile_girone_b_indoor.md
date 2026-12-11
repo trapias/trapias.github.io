@@ -69,7 +69,7 @@ Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 
 # Juniores Femminile  - Girone B / Giornata 2
 
-## Dom 13/12/2026 13.00
+## Dom 13/12/2026 14.00
 
 <strong>MILANO HP - HOCKEY CLUB RIVA</strong>
 
@@ -83,7 +83,7 @@ Location: Centro Universitario Sportivo Milano, 11, Via Arnoldo Mondadori, Trega
 Geo: Geo(latitude=45.4687897, longitude=9.292811)
 
 
-## Dom 13/12/2026 14.00
+## Dom 13/12/2026 15.00
 
 <strong>CUS BOLOGNA - ASD ADIGE UHC</strong>
 
@@ -97,7 +97,7 @@ Location: Centro Universitario Sportivo Milano, 11, Via Arnoldo Mondadori, Trega
 Geo: Geo(latitude=45.4687897, longitude=9.292811)
 
 
-## Dom 13/12/2026 15.30
+## Dom 13/12/2026 16.30
 
 <strong>HOCKEY CLUB RIVA - CUS BOLOGNA</strong>
 
@@ -111,7 +111,7 @@ Location: Centro Universitario Sportivo Milano, 11, Via Arnoldo Mondadori, Trega
 Geo: Geo(latitude=45.4687897, longitude=9.292811)
 
 
-## Dom 13/12/2026 16.30
+## Dom 13/12/2026 17.30
 
 <strong>ASD ADIGE UHC - MILANO HP</strong>
 
