@@ -2,12 +2,20 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DESCRIPTION:Allievi - OUTDOOR  - Girone E / Giornata 3\nGara 1016\ncentro sportivo le siepi - VIA BADIA\, 259 PALERMO\nASD I CICLOPI - ASD SAN PIETRO CLARENZA\n\nRisultato: 7-3
+GEO:38.139762;13.316437
+LOCATION:Via Badia\, Cruillas\, Inserra\, VI Circoscrizione\, Palermo\, Sicilia\, 90145\, Italia
+DTSTART:20261107T110000Z
+SUMMARY:Allievi - OUTDOOR  - Girone E / Giornata 3 - ASD I CICLOPI - ASD SAN PIETRO CLARENZA
+UID:1c86ac0d-d1cc-40fd-89c4-6127ec7977bf@1c86.org
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Allievi - OUTDOOR  - Girone E / Giornata 11\nGara 1082\nDUSMET - VIA NUOVALUCELLO\, 132 Catania\nASD SAN PIETRO CLARENZA - ASD I CICLOPI
 GEO:37.529426;15.096557
 LOCATION:Via Nuovalucello\, Villaggio Dusmet\, Picanello-Ognina-Barriera-Canalicchio\, Catania\, Sicilia\, 95126\, Italia
 DTSTART:20270411T093000Z
 SUMMARY:Allievi - OUTDOOR  - Girone E / Giornata 11 - ASD SAN PIETRO CLARENZA - ASD I CICLOPI
-UID:fd407fb6-8e32-4ef9-b3b8-d7c2ff2fd58b@fd40.org
+UID:8d97959b-6bed-429e-9334-f58de40081b3@8d97.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allievi - OUTDOOR  - Girone E / Giornata 6\nGara 1028\ncentro sportivo le siepi - VIA BADIA\, 259 PALERMO\nASD I CICLOPI - SSD UNIME ARL\n\nRisultato: 1-28
@@ -15,55 +23,7 @@ GEO:38.139762;13.316437
 LOCATION:Via Badia\, Cruillas\, Inserra\, VI Circoscrizione\, Palermo\, Sicilia\, 90145\, Italia
 DTSTART:20261128T110000Z
 SUMMARY:Allievi - OUTDOOR  - Girone E / Giornata 6 - ASD I CICLOPI - SSD UNIME ARL
-UID:6c2b319a-9fb7-475a-a9a2-0beee4e53fb5@6c2b.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Allievi - OUTDOOR  - Girone E / Giornata 1\nGara 1005\nOratorio Salesiano - Via S.G.Bosco\, 6 Barcellona Pozzo di Gotto\nPGS DON BOSCO 2000 ASD - ASD I CICLOPI\n\nRisultato: 4-2
-GEO:38.148306;15.217552
-LOCATION:Barcellona Pozzo di Gotto\, Messina\, Sicilia\, 98051\, Italia
-DTSTART:20261017T090000Z
-SUMMARY:Allievi - OUTDOOR  - Girone E / Giornata 1 - PGS DON BOSCO 2000 ASD - ASD I CICLOPI
-UID:230bed2b-ccbc-425a-b860-c54880630272@230b.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Allievi - OUTDOOR  - Girone E / Giornata 5\nGara 1022\nDUSMET - VIA NUOVALUCELLO\, 132 Catania\nPOLISPORTIVA GALATEA ASD - ASD I CICLOPI\n\nRisultato: 21-0
-GEO:37.529426;15.096557
-LOCATION:Via Nuovalucello\, Villaggio Dusmet\, Picanello-Ognina-Barriera-Canalicchio\, Catania\, Sicilia\, 95126\, Italia
-DTSTART:20261122T100000Z
-SUMMARY:Allievi - OUTDOOR  - Girone E / Giornata 5 - POLISPORTIVA GALATEA ASD - ASD I CICLOPI
-UID:57450ee8-84d5-447e-9423-6248d511bd6e@5745.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Allievi - OUTDOOR  - Girone E / Giornata 8\nGara 1073\ncentro sportivo le siepi - VIA BADIA\, 259 PALERMO\nASD I CICLOPI - PGS DON BOSCO 2000 ASD
-GEO:38.139762;13.316437
-LOCATION:Via Badia\, Cruillas\, Inserra\, VI Circoscrizione\, Palermo\, Sicilia\, 90145\, Italia
-DTSTART:20270314T100000Z
-SUMMARY:Allievi - OUTDOOR  - Girone E / Giornata 8 - ASD I CICLOPI - PGS DON BOSCO 2000 ASD
-UID:6e0f48f2-5bac-4e37-9460-b34ba7dc8976@6e0f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Allievi - OUTDOOR  - Girone E / Giornata 3\nGara 1016\ncentro sportivo le siepi - VIA BADIA\, 259 PALERMO\nASD I CICLOPI - ASD SAN PIETRO CLARENZA\n\nRisultato: 7-3
-GEO:38.139762;13.316437
-LOCATION:Via Badia\, Cruillas\, Inserra\, VI Circoscrizione\, Palermo\, Sicilia\, 90145\, Italia
-DTSTART:20261107T110000Z
-SUMMARY:Allievi - OUTDOOR  - Girone E / Giornata 3 - ASD I CICLOPI - ASD SAN PIETRO CLARENZA
-UID:1f416732-cc11-4a7c-8d35-c6c4f267a74a@1f41.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Allievi - OUTDOOR  - Girone E / Giornata 9\nGara 1076\ncentro sportivo le siepi - VIA BADIA\, 259 PALERMO\nASD I CICLOPI - POLISPORTIVA GALATEA ASD
-GEO:38.139762;13.316437
-LOCATION:Via Badia\, Cruillas\, Inserra\, VI Circoscrizione\, Palermo\, Sicilia\, 90145\, Italia
-DTSTART:20270321T100000Z
-SUMMARY:Allievi - OUTDOOR  - Girone E / Giornata 9 - ASD I CICLOPI - POLISPORTIVA GALATEA ASD
-UID:2f1f5856-0910-4e34-a560-8c0f3ac0d01e@2f1f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Allievi - OUTDOOR  - Girone E / Giornata 4\nGara 1020\ncentro sportivo le siepi - VIA BADIA\, 259 PALERMO\nASD I CICLOPI - VALVERDE HOCKEY 2018\n\nRisultato: 1-11
-GEO:38.139762;13.316437
-LOCATION:Via Badia\, Cruillas\, Inserra\, VI Circoscrizione\, Palermo\, Sicilia\, 90145\, Italia
-DTSTART:20261114T130000Z
-SUMMARY:Allievi - OUTDOOR  - Girone E / Giornata 4 - ASD I CICLOPI - VALVERDE HOCKEY 2018
-UID:ac8dfd63-22c1-4fd5-a5f1-0238df1452e8@ac8d.org
+UID:ac1a9861-aa38-409a-a39b-671df2b2e371@ac1a.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allievi - OUTDOOR  - Girone E / Giornata 10\nGara 1077\nCittadella Universitaria - Viale Annunziata\, snc Messina\nSSD UNIME ARL - ASD I CICLOPI
@@ -71,7 +31,47 @@ GEO:38.225545;15.553272
 LOCATION:Viale Giovanni Palatucci\, Contrada Battaglia\, V Circoscrizione\, Messina\, Sicilia\, 98168\, Italia
 DTSTART:20270403T133000Z
 SUMMARY:Allievi - OUTDOOR  - Girone E / Giornata 10 - SSD UNIME ARL - ASD I CICLOPI
-UID:17019899-3117-409d-8e0e-b2e5a26a4fa1@1701.org
+UID:01543554-20ce-4bad-bfb2-f8d354a32aab@0154.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Allievi - OUTDOOR  - Girone E / Giornata 8\nGara 1073\ncentro sportivo le siepi - VIA BADIA\, 259 PALERMO\nASD I CICLOPI - PGS DON BOSCO 2000 ASD
+GEO:38.139762;13.316437
+LOCATION:Via Badia\, Cruillas\, Inserra\, VI Circoscrizione\, Palermo\, Sicilia\, 90145\, Italia
+DTSTART:20270314T100000Z
+SUMMARY:Allievi - OUTDOOR  - Girone E / Giornata 8 - ASD I CICLOPI - PGS DON BOSCO 2000 ASD
+UID:6b0bcad8-d4af-438a-8191-e8554b2be6eb@6b0b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Allievi - OUTDOOR  - Girone E / Giornata 4\nGara 1020\ncentro sportivo le siepi - VIA BADIA\, 259 PALERMO\nASD I CICLOPI - VALVERDE HOCKEY 2018\n\nRisultato: 1-11
+GEO:38.139762;13.316437
+LOCATION:Via Badia\, Cruillas\, Inserra\, VI Circoscrizione\, Palermo\, Sicilia\, 90145\, Italia
+DTSTART:20261114T130000Z
+SUMMARY:Allievi - OUTDOOR  - Girone E / Giornata 4 - ASD I CICLOPI - VALVERDE HOCKEY 2018
+UID:fd5ae5ba-53f6-49ac-a272-e60a87a4f1ec@fd5a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Allievi - OUTDOOR  - Girone E / Giornata 9\nGara 1076\ncentro sportivo le siepi - VIA BADIA\, 259 PALERMO\nASD I CICLOPI - POLISPORTIVA GALATEA ASD
+GEO:38.139762;13.316437
+LOCATION:Via Badia\, Cruillas\, Inserra\, VI Circoscrizione\, Palermo\, Sicilia\, 90145\, Italia
+DTSTART:20270321T100000Z
+SUMMARY:Allievi - OUTDOOR  - Girone E / Giornata 9 - ASD I CICLOPI - POLISPORTIVA GALATEA ASD
+UID:39d2df48-9b22-46f0-ba52-e796a59620dc@39d2.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Allievi - OUTDOOR  - Girone E / Giornata 1\nGara 1005\nOratorio Salesiano - Via S.G.Bosco\, 6 Barcellona Pozzo di Gotto\nPGS DON BOSCO 2000 ASD - ASD I CICLOPI\n\nRisultato: 4-2
+GEO:38.148306;15.217552
+LOCATION:Barcellona Pozzo di Gotto\, Messina\, Sicilia\, 98051\, Italia
+DTSTART:20261017T090000Z
+SUMMARY:Allievi - OUTDOOR  - Girone E / Giornata 1 - PGS DON BOSCO 2000 ASD - ASD I CICLOPI
+UID:4e976591-9602-47bf-96aa-fdb6c2bd9235@4e97.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Allievi - OUTDOOR  - Girone E / Giornata 5\nGara 1022\nDUSMET - VIA NUOVALUCELLO\, 132 Catania\nPOLISPORTIVA GALATEA ASD - ASD I CICLOPI\n\nRisultato: 21-0
+GEO:37.529426;15.096557
+LOCATION:Via Nuovalucello\, Villaggio Dusmet\, Picanello-Ognina-Barriera-Canalicchio\, Catania\, Sicilia\, 95126\, Italia
+DTSTART:20261122T100000Z
+SUMMARY:Allievi - OUTDOOR  - Girone E / Giornata 5 - POLISPORTIVA GALATEA ASD - ASD I CICLOPI
+UID:973d05f5-ad18-464e-a37c-afe05cf2c5cb@973d.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allievi - OUTDOOR  - Girone E / Giornata 12\nGara 1083\nComunale Valverde - Via Seminara\, 28 Valverde\nVALVERDE HOCKEY 2018 - ASD I CICLOPI
@@ -79,6 +79,6 @@ GEO:37.573746;15.121129
 LOCATION:Via Seminara\, Portiere\, Fontana-Casalrosato\, Maugeri\, Valverde\, Catania\, Sicilia\, 95028\, Italia
 DTSTART:20270425T090000Z
 SUMMARY:Allievi - OUTDOOR  - Girone E / Giornata 12 - VALVERDE HOCKEY 2018 - ASD I CICLOPI
-UID:0c74192a-17d5-40e0-8d91-4b530a67df32@0c74.org
+UID:625df65b-62c3-4271-b814-f82d61297b69@625d.org
 END:VEVENT
 END:VCALENDAR

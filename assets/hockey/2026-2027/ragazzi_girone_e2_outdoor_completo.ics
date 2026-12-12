@@ -2,20 +2,20 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Ragazzi - OUTDOOR  - Girone E2 / Giornata 1\nGara 568\nEUROMA STADIUM - Via Bilbao\, 12 Roma\nTEVERE EUR HOCKEY ASD - AZ HOCKEY TEAM\n\nRisultato: 3-1
-GEO:41.820485;12.456269
-LOCATION:12\, Via Bilbao\, Torrino\, Municipio Roma IX\, Roma\, Roma Capitale\, Lazio\, 00144\, Italia
-DTSTART:20261107T150000Z
-SUMMARY:Ragazzi - OUTDOOR  - Girone E2 / Giornata 1 - TEVERE EUR HOCKEY ASD - AZ HOCKEY TEAM
-UID:c1de775e-8965-4ace-8e2b-9699d0fb56a2@c1de.org
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Ragazzi - OUTDOOR  - Girone E2 / Giornata 2\nGara 569\nCOMPL.SPORT.TRE FONTANE ESEDRA SINISTRA - VIA TRE FONTANE\, 25 ROMA\nLAZIO HOCKEY - TEVERE EUR HOCKEY ASD\n\nRisultato: 1-1
 GEO:41.838527;12.476376
 LOCATION:Via delle Tre Fontane\, E.U.R.\, Municipio Roma IX\, Roma\, Roma Capitale\, Lazio\, 00142\, Italia
 DTSTART:20261018T100000Z
 SUMMARY:Ragazzi - OUTDOOR  - Girone E2 / Giornata 2 - LAZIO HOCKEY - TEVERE EUR HOCKEY ASD
-UID:682ac6e2-fa80-453f-82fe-2c0216ca41a8@682a.org
+UID:5af58cab-3727-4a74-95a0-bd37fae48574@5af5.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Ragazzi - OUTDOOR  - Girone E2 / Giornata 1\nGara 568\nEUROMA STADIUM - Via Bilbao\, 12 Roma\nTEVERE EUR HOCKEY ASD - AZ HOCKEY TEAM\n\nRisultato: 3-1
+GEO:41.820485;12.456269
+LOCATION:12\, Via Bilbao\, Torrino\, Municipio Roma IX\, Roma\, Roma Capitale\, Lazio\, 00144\, Italia
+DTSTART:20261107T150000Z
+SUMMARY:Ragazzi - OUTDOOR  - Girone E2 / Giornata 1 - TEVERE EUR HOCKEY ASD - AZ HOCKEY TEAM
+UID:40bf1576-d0e9-40e0-96c9-99b1bd98a6ea@40bf.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Ragazzi - OUTDOOR  - Girone E2 / Giornata 6\nGara 573\nCampo Sportivo Comunale Hockey Loc. Cretara - Via dei Gladioli\, snc Avezzano\nAZ HOCKEY TEAM - LAZIO HOCKEY
@@ -23,15 +23,7 @@ GEO:42.043231;13.437583
 LOCATION:Via dei Gladioli\, Avezzano\, L'Aquila\, 67051\, Italia
 DTSTART:20270411T100000Z
 SUMMARY:Ragazzi - OUTDOOR  - Girone E2 / Giornata 6 - AZ HOCKEY TEAM - LAZIO HOCKEY
-UID:e32e1df8-5b39-40dc-b5c1-ce9346651d77@e32e.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Ragazzi - OUTDOOR  - Girone E2 / Giornata 5\nGara 572\nEUROMA STADIUM - Via Bilbao\, 12 Roma\nTEVERE EUR HOCKEY ASD - LAZIO HOCKEY
-GEO:41.820485;12.456269
-LOCATION:12\, Via Bilbao\, Torrino\, Municipio Roma IX\, Roma\, Roma Capitale\, Lazio\, 00144\, Italia
-DTSTART:20270321T110000Z
-SUMMARY:Ragazzi - OUTDOOR  - Girone E2 / Giornata 5 - TEVERE EUR HOCKEY ASD - LAZIO HOCKEY
-UID:bbbe1403-4fef-4bfd-af42-8ddb3c47da5c@bbbe.org
+UID:91d39be2-3fc8-4c47-856b-25f27e779f8b@91d3.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Ragazzi - OUTDOOR  - Girone E2 / Giornata 4\nGara 571\nCampo Sportivo Comunale Hockey Loc. Cretara - Via dei Gladioli\, snc Avezzano\nAZ HOCKEY TEAM - TEVERE EUR HOCKEY ASD
@@ -39,7 +31,15 @@ GEO:42.043231;13.437583
 LOCATION:Via dei Gladioli\, Avezzano\, L'Aquila\, 67051\, Italia
 DTSTART:20270307T130000Z
 SUMMARY:Ragazzi - OUTDOOR  - Girone E2 / Giornata 4 - AZ HOCKEY TEAM - TEVERE EUR HOCKEY ASD
-UID:55299645-c425-473c-8af5-c0c4bf6c73e9@5529.org
+UID:c91288eb-17a1-4756-8b58-b444f8bad861@c912.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Ragazzi - OUTDOOR  - Girone E2 / Giornata 5\nGara 572\nEUROMA STADIUM - Via Bilbao\, 12 Roma\nTEVERE EUR HOCKEY ASD - LAZIO HOCKEY
+GEO:41.820485;12.456269
+LOCATION:12\, Via Bilbao\, Torrino\, Municipio Roma IX\, Roma\, Roma Capitale\, Lazio\, 00144\, Italia
+DTSTART:20270321T110000Z
+SUMMARY:Ragazzi - OUTDOOR  - Girone E2 / Giornata 5 - TEVERE EUR HOCKEY ASD - LAZIO HOCKEY
+UID:b8aef299-ac6a-4013-92d3-41d3d7ba678b@b8ae.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Ragazzi - OUTDOOR  - Girone E2 / Giornata 3\nGara 570\nCOMPL.SPORT.TRE FONTANE ESEDRA SINISTRA - VIA TRE FONTANE\, 25 ROMA\nLAZIO HOCKEY - AZ HOCKEY TEAM\n\nRisultato: 6-0
@@ -47,6 +47,6 @@ GEO:41.838527;12.476376
 LOCATION:Via delle Tre Fontane\, E.U.R.\, Municipio Roma IX\, Roma\, Roma Capitale\, Lazio\, 00142\, Italia
 DTSTART:20261115T110000Z
 SUMMARY:Ragazzi - OUTDOOR  - Girone E2 / Giornata 3 - LAZIO HOCKEY - AZ HOCKEY TEAM
-UID:e442dfae-6f34-465e-8b9a-d3563a5bb757@e442.org
+UID:08351e5d-569c-428e-9681-6e7ac13540a3@0835.org
 END:VEVENT
 END:VCALENDAR

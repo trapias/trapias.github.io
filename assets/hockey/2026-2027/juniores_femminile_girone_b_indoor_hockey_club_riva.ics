@@ -2,12 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Juniores Femminile  - Girone B / Giornata 1\nGara 410\nComunale Mori - Via Lomba\, 23 Mori\nASD ADIGE UHC - HOCKEY CLUB RIVA\n\nRisultato: 0-4
-GEO:45.851210;10.986574
-LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
-DTSTART:20261206T100000Z
-SUMMARY:Juniores Femminile  - Girone B / Giornata 1 - ASD ADIGE UHC - HOCKEY CLUB RIVA
-UID:647cdecd-0b80-4f4f-b7b5-61f9f22a03a6@647c.org
+DESCRIPTION:Juniores Femminile  - Girone B / Giornata 2\nGara 416\npalacus - via circonvallazione est idroscalo 11 segrate\nHOCKEY CLUB RIVA - CUS BOLOGNA
+GEO:45.468790;9.292811
+LOCATION:Centro Universitario Sportivo Milano\, 11\, Via Arnoldo Mondadori\, Tregarezzo\, San Felice\, Segrate\, Milano\, Lombardia\, 20054\, Italia
+DTSTART:20261213T153000Z
+SUMMARY:Juniores Femminile  - Girone B / Giornata 2 - HOCKEY CLUB RIVA - CUS BOLOGNA
+UID:41507fee-10fb-4dfc-bd11-7bfebc53f02a@4150.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Juniores Femminile  - Girone B / Giornata 3\nGara 420\nPALARECORD CUS - via pilastro 8 BOLOGNA\nHOCKEY CLUB RIVA - MILANO HP
@@ -15,23 +15,7 @@ GEO:44.513155;11.397006
 LOCATION:8\, Via Ada Negri\, Pilastro\, San Donato-San Vitale\, San Sisto\, Bologna\, Emilia-Romagna\, 40127\, Italia
 DTSTART:20270106T130000Z
 SUMMARY:Juniores Femminile  - Girone B / Giornata 3 - HOCKEY CLUB RIVA - MILANO HP
-UID:e52a32c4-239b-4df3-b3da-66fc18d80009@e52a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Juniores Femminile  - Girone B / Giornata 2\nGara 414\npalacus - via circonvallazione est idroscalo 11 segrate\nMILANO HP - HOCKEY CLUB RIVA
-GEO:45.468790;9.292811
-LOCATION:Centro Universitario Sportivo Milano\, 11\, Via Arnoldo Mondadori\, Tregarezzo\, San Felice\, Segrate\, Milano\, Lombardia\, 20054\, Italia
-DTSTART:20261213T130000Z
-SUMMARY:Juniores Femminile  - Girone B / Giornata 2 - MILANO HP - HOCKEY CLUB RIVA
-UID:74dc1c0d-de1f-4579-aa9b-327d0c4959b7@74dc.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Juniores Femminile  - Girone B / Giornata 2\nGara 416\npalacus - via circonvallazione est idroscalo 11 segrate\nHOCKEY CLUB RIVA - CUS BOLOGNA
-GEO:45.468790;9.292811
-LOCATION:Centro Universitario Sportivo Milano\, 11\, Via Arnoldo Mondadori\, Tregarezzo\, San Felice\, Segrate\, Milano\, Lombardia\, 20054\, Italia
-DTSTART:20261213T153000Z
-SUMMARY:Juniores Femminile  - Girone B / Giornata 2 - HOCKEY CLUB RIVA - CUS BOLOGNA
-UID:307edf74-5d5e-4b30-a721-fa255876a03b@307e.org
+UID:30b2d9b7-ddd8-46ff-bf26-cc73213aebb3@30b2.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Juniores Femminile  - Girone B / Giornata 3\nGara 419\nPALARECORD CUS - via pilastro 8 BOLOGNA\nHOCKEY CLUB RIVA - ASD ADIGE UHC
@@ -39,7 +23,15 @@ GEO:44.513155;11.397006
 LOCATION:8\, Via Ada Negri\, Pilastro\, San Donato-San Vitale\, San Sisto\, Bologna\, Emilia-Romagna\, 40127\, Italia
 DTSTART:20270106T110000Z
 SUMMARY:Juniores Femminile  - Girone B / Giornata 3 - HOCKEY CLUB RIVA - ASD ADIGE UHC
-UID:9ce2bead-fac9-4a97-99a3-14fd0c8e7a62@9ce2.org
+UID:785ece30-fa1a-4d43-a543-a27e3a4b5cd7@785e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Juniores Femminile  - Girone B / Giornata 1\nGara 410\nComunale Mori - Via Lomba\, 23 Mori\nASD ADIGE UHC - HOCKEY CLUB RIVA\n\nRisultato: 0-4
+GEO:45.851210;10.986574
+LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
+DTSTART:20261206T100000Z
+SUMMARY:Juniores Femminile  - Girone B / Giornata 1 - ASD ADIGE UHC - HOCKEY CLUB RIVA
+UID:a0790675-efbf-4990-9a95-84a25448301c@a079.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Juniores Femminile  - Girone B / Giornata 1\nGara 413\nComunale Mori - Via Lomba\, 23 Mori\nCUS BOLOGNA - HOCKEY CLUB RIVA\n\nRisultato: 4-1
@@ -47,6 +39,14 @@ GEO:45.851210;10.986574
 LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
 DTSTART:20261206T140000Z
 SUMMARY:Juniores Femminile  - Girone B / Giornata 1 - CUS BOLOGNA - HOCKEY CLUB RIVA
-UID:4c1146aa-744c-4ef4-9859-04ca5a6e9dd8@4c11.org
+UID:6938ba9b-2a8c-4c55-bce9-163d8c1f82ad@6938.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Juniores Femminile  - Girone B / Giornata 2\nGara 414\npalacus - via circonvallazione est idroscalo 11 segrate\nMILANO HP - HOCKEY CLUB RIVA
+GEO:45.468790;9.292811
+LOCATION:Centro Universitario Sportivo Milano\, 11\, Via Arnoldo Mondadori\, Tregarezzo\, San Felice\, Segrate\, Milano\, Lombardia\, 20054\, Italia
+DTSTART:20261213T130000Z
+SUMMARY:Juniores Femminile  - Girone B / Giornata 2 - MILANO HP - HOCKEY CLUB RIVA
+UID:ee4b72ba-a699-4285-8161-8e84f8476028@ee4b.org
 END:VEVENT
 END:VCALENDAR
