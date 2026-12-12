@@ -74,6 +74,8 @@ Geo: Geo(latitude=45.2404163, longitude=8.6981976)
 
 <strong>CUS PISA ASD - HOCKEY SU PRATO VALCHISONE</strong>
 
+**Risultato: 0-6**
+
 Gara: 5
 
 Campo: CENTRO S. COMUNALE 

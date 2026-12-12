@@ -407,8 +407,24 @@
                     </thead>
                     <tbody>
 
-                        <tr class="">
+                        <tr class="valchisone-row">
                             <td class="pos">1</td>
+                            <td class="squadra">
+                                HOCKEY SU PRATO VALCHISONE
+                                <span class="valchisone-badge">⭐</span>
+                            </td>
+                            <td><strong>6</strong></td>
+                            <td>2</td>
+                            <td>2</td>
+                            <td>0</td>
+                            <td>0</td>
+                            <td>13</td>
+                            <td>2</td>
+                            <td class="diff-positiva">+11</td>
+                        </tr>
+
+                        <tr class="">
+                            <td class="pos">2</td>
                             <td class="squadra">
                                 HOCKEY CLUB BRA
                                 
@@ -423,40 +439,8 @@
                             <td class="diff-positiva">+8</td>
                         </tr>
 
-                        <tr class="valchisone-row">
-                            <td class="pos">2</td>
-                            <td class="squadra">
-                                HOCKEY SU PRATO VALCHISONE
-                                <span class="valchisone-badge">⭐</span>
-                            </td>
-                            <td><strong>3</strong></td>
-                            <td>1</td>
-                            <td>1</td>
-                            <td>0</td>
-                            <td>0</td>
-                            <td>7</td>
-                            <td>2</td>
-                            <td class="diff-positiva">+5</td>
-                        </tr>
-
                         <tr class="">
                             <td class="pos">3</td>
-                            <td class="squadra">
-                                CUS PISA ASD
-                                
-                            </td>
-                            <td><strong>1</strong></td>
-                            <td>1</td>
-                            <td>0</td>
-                            <td>1</td>
-                            <td>0</td>
-                            <td>3</td>
-                            <td>3</td>
-                            <td class="">0</td>
-                        </tr>
-
-                        <tr class="">
-                            <td class="pos">4</td>
                             <td class="squadra">
                                 A.S.D. S.H. PAOLO BONOMI
                                 
@@ -469,6 +453,22 @@
                             <td>5</td>
                             <td>8</td>
                             <td class="diff-negativa">-3</td>
+                        </tr>
+
+                        <tr class="">
+                            <td class="pos">4</td>
+                            <td class="squadra">
+                                CUS PISA ASD
+                                
+                            </td>
+                            <td><strong>1</strong></td>
+                            <td>2</td>
+                            <td>0</td>
+                            <td>1</td>
+                            <td>1</td>
+                            <td>3</td>
+                            <td>9</td>
+                            <td class="diff-negativa">-6</td>
                         </tr>
 
                         <tr class="">
@@ -574,13 +574,13 @@
                     </div>
                 </div>
 
-                <div class="partita-card valchisone da-giocare"
+                <div class="partita-card valchisone "
                      data-valchisone="true"
-                     data-giocata="false">
+                     data-giocata="true">
                     <div class="casa">
                         <div class="squadra-nome">CUS PISA ASD</div>
                     </div>
-                    <div class="punteggio ">vs</div>
+                    <div class="punteggio ">0-6</div>
                     <div class="trasferta">
                         <div class="squadra-nome">HOCKEY SU PRATO VALCHISONE</div>
                     </div>
@@ -830,6 +830,13 @@
         const squadreData = [
 
             {
+                nome: "HOCKEY SU PRATO VALCHISONE",
+                gol_fatti: 13,
+                gol_subiti: 2,
+                differenza: 11
+            },
+
+            {
                 nome: "HOCKEY CLUB BRA",
                 gol_fatti: 11,
                 gol_subiti: 3,
@@ -837,24 +844,17 @@
             },
 
             {
-                nome: "HOCKEY SU PRATO VALCHISONE",
-                gol_fatti: 7,
-                gol_subiti: 2,
-                differenza: 5
+                nome: "A.S.D. S.H. PAOLO BONOMI",
+                gol_fatti: 5,
+                gol_subiti: 8,
+                differenza: -3
             },
 
             {
                 nome: "CUS PISA ASD",
                 gol_fatti: 3,
-                gol_subiti: 3,
-                differenza: 0
-            },
-
-            {
-                nome: "A.S.D. S.H. PAOLO BONOMI",
-                gol_fatti: 5,
-                gol_subiti: 8,
-                differenza: -3
+                gol_subiti: 9,
+                differenza: -6
             },
 
             {
