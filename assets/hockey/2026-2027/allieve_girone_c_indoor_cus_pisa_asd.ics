@@ -2,20 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Allieve  - Girone C / Giornata 2\nGara 285\nCENTRO S. COMUNALE - Castello D'Agogna - VIA MILANO\, 65 Castello d'Agogna\nCUS PISA ASD - HC GENOVA RAINBOW
-GEO:45.240416;8.698198
-LOCATION:Via Milano\, Castello d'Agogna\, Pavia\, Lombardia\, 27036\, Italia
-DTSTART:20270131T100000Z
-SUMMARY:Allieve  - Girone C / Giornata 2 - CUS PISA ASD - HC GENOVA RAINBOW
-UID:a91ac276-b9f5-42b8-9793-4f1416018b1f@a91a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Allieve  - Girone C / Giornata 2\nGara 286\nCENTRO S. COMUNALE - Castello D'Agogna - VIA MILANO\, 65 Castello d'Agogna\nHF GENOVA 1980 - CUS PISA ASD
-GEO:45.240416;8.698198
-LOCATION:Via Milano\, Castello d'Agogna\, Pavia\, Lombardia\, 27036\, Italia
-DTSTART:20270131T120000Z
-SUMMARY:Allieve  - Girone C / Giornata 2 - HF GENOVA 1980 - CUS PISA ASD
-UID:860f35d6-598f-4917-9054-cead5dcfa937@860f.org
+DESCRIPTION:Allieve  - Girone C / Giornata 1\nGara 280\nPISTA DI PATTINAGGIO E PALESTRA FORNACI  - VIA DEL FORNACIONE\, 78 PISTOIA\nCUS PISA ASD - HF GENOVA 1980
+GEO:43.944387;10.929450
+LOCATION:Via del Fornacione\, Le Fornaci\, Candeglia\, Pistoia\, Toscana\, 51100\, Italia
+DTSTART:20270117T080000Z
+SUMMARY:Allieve  - Girone C / Giornata 1 - CUS PISA ASD - HF GENOVA 1980
+UID:4c917b14-7592-4f2a-adc5-b28120aa038b@4c91.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allieve  - Girone C / Giornata 3\nGara 289\nPalazinola - Via Antonio Brilla\, snc Savona\nHC RAINBOW SAMPIERDARENA - CUS PISA ASD
@@ -23,7 +15,23 @@ GEO:44.282710;8.445407
 LOCATION:Via Antonio Brilla\, Zinola\, Savona\, Liguria\, 17047\, Italia
 DTSTART:20270207T110000Z
 SUMMARY:Allieve  - Girone C / Giornata 3 - HC RAINBOW SAMPIERDARENA - CUS PISA ASD
-UID:51fbcd50-b650-4f91-a907-8482e8ca7a40@51fb.org
+UID:8614578c-c231-4c69-8fcf-43c5ac84507a@8614.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Allieve  - Girone C / Giornata 2\nGara 286\nCENTRO S. COMUNALE - Castello D'Agogna - VIA MILANO\, 65 Castello d'Agogna\nHF GENOVA 1980 - CUS PISA ASD
+GEO:45.240416;8.698198
+LOCATION:Via Milano\, Castello d'Agogna\, Pavia\, Lombardia\, 27036\, Italia
+DTSTART:20270131T120000Z
+SUMMARY:Allieve  - Girone C / Giornata 2 - HF GENOVA 1980 - CUS PISA ASD
+UID:60d2bf2a-5d34-416a-a97d-db91063ff7a3@60d2.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Allieve  - Girone C / Giornata 2\nGara 285\nCENTRO S. COMUNALE - Castello D'Agogna - VIA MILANO\, 65 Castello d'Agogna\nCUS PISA ASD - HC GENOVA RAINBOW
+GEO:45.240416;8.698198
+LOCATION:Via Milano\, Castello d'Agogna\, Pavia\, Lombardia\, 27036\, Italia
+DTSTART:20270131T100000Z
+SUMMARY:Allieve  - Girone C / Giornata 2 - CUS PISA ASD - HC GENOVA RAINBOW
+UID:fdc44eab-8026-452f-a80a-693ea8661a34@fdc4.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allieve  - Girone C / Giornata 3\nGara 291\nPalazinola - Via Antonio Brilla\, snc Savona\nHC GENOVA RAINBOW - CUS PISA ASD
@@ -31,7 +39,7 @@ GEO:44.282710;8.445407
 LOCATION:Via Antonio Brilla\, Zinola\, Savona\, Liguria\, 17047\, Italia
 DTSTART:20270207T150000Z
 SUMMARY:Allieve  - Girone C / Giornata 3 - HC GENOVA RAINBOW - CUS PISA ASD
-UID:a646e6ba-eacd-4b79-8811-a990bb7be8e8@a646.org
+UID:b92ab865-718d-4f80-a03e-cad3756b8e83@b92a.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allieve  - Girone C / Giornata 1\nGara 283\nPISTA DI PATTINAGGIO E PALESTRA FORNACI  - VIA DEL FORNACIONE\, 78 PISTOIA\nCUS PISA ASD - HC RAINBOW SAMPIERDARENA
@@ -39,14 +47,6 @@ GEO:43.944387;10.929450
 LOCATION:Via del Fornacione\, Le Fornaci\, Candeglia\, Pistoia\, Toscana\, 51100\, Italia
 DTSTART:20270117T130000Z
 SUMMARY:Allieve  - Girone C / Giornata 1 - CUS PISA ASD - HC RAINBOW SAMPIERDARENA
-UID:e74f4dfc-fabb-4af0-8355-50a58aa7adcb@e74f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Allieve  - Girone C / Giornata 1\nGara 280\nPISTA DI PATTINAGGIO E PALESTRA FORNACI  - VIA DEL FORNACIONE\, 78 PISTOIA\nCUS PISA ASD - HF GENOVA 1980
-GEO:43.944387;10.929450
-LOCATION:Via del Fornacione\, Le Fornaci\, Candeglia\, Pistoia\, Toscana\, 51100\, Italia
-DTSTART:20270117T080000Z
-SUMMARY:Allieve  - Girone C / Giornata 1 - CUS PISA ASD - HF GENOVA 1980
-UID:5c4730bf-8396-4726-855e-c063b007fe6a@5c47.org
+UID:8c5e8409-82bd-4463-9fc1-d2aaa6ae0e56@8c5e.org
 END:VEVENT
 END:VCALENDAR

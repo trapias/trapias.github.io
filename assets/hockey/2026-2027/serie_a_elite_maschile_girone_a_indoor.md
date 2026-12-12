@@ -6,6 +6,8 @@
 
 <strong>HOCKEY CLUB BRA - A.S.D. S.H. PAOLO BONOMI</strong>
 
+**Risultato: 5-2**
+
 Gara: 1
 
 Campo: CENTRO S. COMUNALE 
@@ -20,6 +22,8 @@ Geo: Geo(latitude=45.2404163, longitude=8.6981976)
 ## Sab 12/12/2026 15.30 ⭐
 
 <strong>HOCKEY SU PRATO VALCHISONE - LAZIO HOCKEY</strong>
+
+**Risultato: 7-2**
 
 Gara: 2
 

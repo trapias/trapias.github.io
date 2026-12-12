@@ -105,6 +105,8 @@ Geo: Geo(latitude=45.2404163, longitude=8.6981976)
 
 <strong>HCU RASSEMBLEMENT TORINO - UTOR HOCKEY CLUB ROMA</strong>
 
+**Risultato: 9-3**
+
 Gara: 77
 
 Campo: PALESTRA TORRAZZA 
@@ -119,6 +121,8 @@ Geo: Geo(latitude=45.0165862, longitude=7.6565345)
 
 <strong>HC SAVONA - ASD ADIGE UHC</strong>
 
+**Risultato: 1-5**
+
 Gara: 78
 
 Campo: PALESTRA TORRAZZA 
@@ -132,6 +136,8 @@ Geo: Geo(latitude=45.0165862, longitude=7.6565345)
 ## Sab 12/12/2026 16.00
 
 <strong>GENOVA HOCKEY 1980 - ASD SUPERBA HC</strong>
+
+**Risultato: 5-4**
 
 Gara: 79
 

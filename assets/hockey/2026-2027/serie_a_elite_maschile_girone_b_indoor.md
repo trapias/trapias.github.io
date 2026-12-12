@@ -6,6 +6,8 @@
 
 <strong>HOCKEY CLUB BONDENO - HOCKEY CLUB RIVA</strong>
 
+**Risultato: 7-4**
+
 Gara: 51
 
 Campo: Palestra Adriano Bonini 
@@ -19,6 +21,8 @@ Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 ## Sab 12/12/2026 15.30
 
 <strong>POLISPORTIVA UNIVERSITARIA MESSINA - CSP SAN GIORGIO</strong>
+
+**Risultato: 6-5**
 
 Gara: 52
 

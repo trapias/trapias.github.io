@@ -2,12 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Juniores Maschile - OUTDOOR  - Girone C / Giornata 6\nGara 881\nCAMPO G.ARNALDI - VIA BARTOLOMEO BIANCO\, 2B Genova\nBAD LAKE - H.C. GENOVA
+DESCRIPTION:Juniores Maschile - OUTDOOR  - Girone C / Giornata 4\nGara 876\nCAMPO G.ARNALDI - VIA BARTOLOMEO BIANCO\, 2B Genova\nBAD LAKE - GENOVA HOCKEY 1980
 GEO:44.427741;8.919744
 LOCATION:2b\, Via Bartolomeo Bianco\, Lagaccio\, Centro Est\, Genova\, Liguria\, 16134\, Italia
-DTSTART:20270411T070000Z
-SUMMARY:Juniores Maschile - OUTDOOR  - Girone C / Giornata 6 - BAD LAKE - H.C. GENOVA
-UID:8db31374-7a02-4a3b-8a3c-03c925158e19@8db3.org
+DTSTART:20270307T090000Z
+SUMMARY:Juniores Maschile - OUTDOOR  - Girone C / Giornata 4 - BAD LAKE - GENOVA HOCKEY 1980
+UID:7bcbd437-3037-4ff7-b50c-3be07f8b6240@7bcb.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Juniores Maschile - OUTDOOR  - Girone C / Giornata 3\nGara 875\nCAMPO G.ARNALDI - VIA BARTOLOMEO BIANCO\, 2B Genova\nH.C. GENOVA - BAD LAKE\n\nRisultato: 1-1
@@ -15,7 +15,15 @@ GEO:44.427741;8.919744
 LOCATION:2b\, Via Bartolomeo Bianco\, Lagaccio\, Centro Est\, Genova\, Liguria\, 16134\, Italia
 DTSTART:20261121T100000Z
 SUMMARY:Juniores Maschile - OUTDOOR  - Girone C / Giornata 3 - H.C. GENOVA - BAD LAKE
-UID:7f988a47-9abb-4622-95ef-1ea52c5c7917@7f98.org
+UID:967d3e8f-73e4-4f1d-ae9a-920beabad751@967d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Juniores Maschile - OUTDOOR  - Girone C / Giornata 6\nGara 881\nCAMPO G.ARNALDI - VIA BARTOLOMEO BIANCO\, 2B Genova\nBAD LAKE - H.C. GENOVA
+GEO:44.427741;8.919744
+LOCATION:2b\, Via Bartolomeo Bianco\, Lagaccio\, Centro Est\, Genova\, Liguria\, 16134\, Italia
+DTSTART:20270411T070000Z
+SUMMARY:Juniores Maschile - OUTDOOR  - Girone C / Giornata 6 - BAD LAKE - H.C. GENOVA
+UID:01c10614-3459-4789-815e-d2a48b5a68d5@01c1.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Juniores Maschile - OUTDOOR  - Girone C / Giornata 1\nGara 870\nCAMPO G.ARNALDI - VIA BARTOLOMEO BIANCO\, 2B Genova\nGENOVA HOCKEY 1980 - BAD LAKE\n\nRisultato: 1-1
@@ -23,7 +31,7 @@ GEO:44.427741;8.919744
 LOCATION:2b\, Via Bartolomeo Bianco\, Lagaccio\, Centro Est\, Genova\, Liguria\, 16134\, Italia
 DTSTART:20261011T070000Z
 SUMMARY:Juniores Maschile - OUTDOOR  - Girone C / Giornata 1 - GENOVA HOCKEY 1980 - BAD LAKE
-UID:fd17478a-ddec-4539-81ab-0083ff875c35@fd17.org
+UID:21c6ac81-3b05-4a81-910b-c8923734a6ac@21c6.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Juniores Maschile - OUTDOOR  - Girone C / Giornata 2\nGara 873\nCAMPO G.ARNALDI - VIA BARTOLOMEO BIANCO\, 2B Genova\nBAD LAKE - CUS PISA ASD\n\nRisultato: 6-1
@@ -31,15 +39,7 @@ GEO:44.427741;8.919744
 LOCATION:2b\, Via Bartolomeo Bianco\, Lagaccio\, Centro Est\, Genova\, Liguria\, 16134\, Italia
 DTSTART:20261025T160000Z
 SUMMARY:Juniores Maschile - OUTDOOR  - Girone C / Giornata 2 - BAD LAKE - CUS PISA ASD
-UID:8be3aa89-2555-43eb-a6e2-8f94ae1b7a61@8be3.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Juniores Maschile - OUTDOOR  - Girone C / Giornata 4\nGara 876\nCAMPO G.ARNALDI - VIA BARTOLOMEO BIANCO\, 2B Genova\nBAD LAKE - GENOVA HOCKEY 1980
-GEO:44.427741;8.919744
-LOCATION:2b\, Via Bartolomeo Bianco\, Lagaccio\, Centro Est\, Genova\, Liguria\, 16134\, Italia
-DTSTART:20270307T090000Z
-SUMMARY:Juniores Maschile - OUTDOOR  - Girone C / Giornata 4 - BAD LAKE - GENOVA HOCKEY 1980
-UID:515c6ba1-7fa1-42a3-9b78-6af4879e9a64@515c.org
+UID:fd5dbe17-c5d5-4acc-8851-7f0d6434fac1@fd5d.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Juniores Maschile - OUTDOOR  - Girone C / Giornata 5\nGara 879\nHOCKEY STADIUM ANDREA BRUSCHI - VIA PER MONTAGNANA\, 330 MONTAGNANA (pT)\nCUS PISA ASD - BAD LAKE
@@ -47,6 +47,6 @@ GEO:43.950983;10.829288
 LOCATION:Via per Montagnana\, Montagnana\, Marliana\, Pistoia\, Toscana\, 51130\, Italia
 DTSTART:20270314T150000Z
 SUMMARY:Juniores Maschile - OUTDOOR  - Girone C / Giornata 5 - CUS PISA ASD - BAD LAKE
-UID:51b83ee1-cb41-4ab9-8ab3-f0090e68a1b2@51b8.org
+UID:5c02d9d5-61d5-485e-8397-08c482547b3d@5c02.org
 END:VEVENT
 END:VCALENDAR
