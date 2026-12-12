@@ -41,6 +41,8 @@ Geo: Geo(latitude=45.2404163, longitude=8.6981976)
 
 <strong>A.S.D. S.H. PAOLO BONOMI - CUS PISA ASD</strong>
 
+**Risultato: 3-3**
+
 Gara: 3
 
 Campo: CENTRO S. COMUNALE 
@@ -54,6 +56,8 @@ Geo: Geo(latitude=45.2404163, longitude=8.6981976)
 ## Sab 12/12/2026 17.30
 
 <strong>LAZIO HOCKEY - HOCKEY CLUB BRA</strong>
+
+**Risultato: 1-6**
 
 Gara: 4
 

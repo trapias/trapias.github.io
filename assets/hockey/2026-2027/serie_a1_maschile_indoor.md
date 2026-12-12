@@ -153,6 +153,8 @@ Geo: Geo(latitude=45.0165862, longitude=7.6565345)
 
 <strong>ASD ADIGE UHC - HCU RASSEMBLEMENT TORINO</strong>
 
+**Risultato: 4-7**
+
 Gara: 80
 
 Campo: PALESTRA TORRAZZA 
@@ -166,6 +168,8 @@ Geo: Geo(latitude=45.0165862, longitude=7.6565345)
 ## Sab 12/12/2026 18.00
 
 <strong>UTOR HOCKEY CLUB ROMA - ASD SUPERBA HC</strong>
+
+**Risultato: 4-2**
 
 Gara: 81
 
