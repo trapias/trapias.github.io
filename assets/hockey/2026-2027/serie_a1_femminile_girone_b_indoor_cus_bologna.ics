@@ -2,20 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 2\nGara 453\nPALARECORD CUS - via pilastro 8 BOLOGNA\nCUS BOLOGNA - A.R.FINCANTIERI A.S.D.
-GEO:44.513155;11.397006
-LOCATION:8\, Via Ada Negri\, Pilastro\, San Donato-San Vitale\, San Sisto\, Bologna\, Emilia-Romagna\, 40127\, Italia
-DTSTART:20261220T150000Z
-SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 2 - CUS BOLOGNA - A.R.FINCANTIERI A.S.D.
-UID:53e5ecf0-722d-4c02-b10a-2d7c6b45441f@53e5.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 2\nGara 450\nPALARECORD CUS - via pilastro 8 BOLOGNA\nCUS BOLOGNA - ASD ADIGE UHC
-GEO:44.513155;11.397006
-LOCATION:8\, Via Ada Negri\, Pilastro\, San Donato-San Vitale\, San Sisto\, Bologna\, Emilia-Romagna\, 40127\, Italia
-DTSTART:20261220T110000Z
-SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 2 - CUS BOLOGNA - ASD ADIGE UHC
-UID:ed35606c-5e59-4306-b653-27b5b4bc5ef0@ed35.org
+DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 1\nGara 448\nComunale Mori - Via Lomba\, 23 Mori\nHOCKEY TEAM FEMMINILE BOLOGNA - CUS BOLOGNA\n\nRisultato: 4-2
+GEO:45.851210;10.986574
+LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
+DTSTART:20261208T140000Z
+SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 1 - HOCKEY TEAM FEMMINILE BOLOGNA - CUS BOLOGNA
+UID:f4c91652-dbdd-4a4d-8aef-332c83ef368c@f4c9.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 3\nGara 457\npalestra macoratti - PIAZZALE ATLETI AZZURRI D'ITALIA GRADISCA D'ISONZO\nCUS BOLOGNA - HOCKEY TEAM FEMMINILE BOLOGNA
@@ -23,15 +15,23 @@ GEO:45.896716;13.491104
 LOCATION:Piazzale Atleti Azzurri d'Italia\, Gradisca d'Isonzo / Gardiscje\, Gorizia / Gurize / Gorica\, Friuli-Venezia Giulia\, 34072\, Italia
 DTSTART:20270110T150000Z
 SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 3 - CUS BOLOGNA - HOCKEY TEAM FEMMINILE BOLOGNA
-UID:d7d1ed61-320a-4cd7-b174-8a1d6baecc62@d7d1.org
+UID:c395ccec-00f9-4156-bd87-96f37191ffee@c395.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 1\nGara 448\nComunale Mori - Via Lomba\, 23 Mori\nHOCKEY TEAM FEMMINILE BOLOGNA - CUS BOLOGNA\n\nRisultato: 4-2
-GEO:45.851210;10.986574
-LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
-DTSTART:20261208T140000Z
-SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 1 - HOCKEY TEAM FEMMINILE BOLOGNA - CUS BOLOGNA
-UID:c11dd471-0b6e-44a7-b802-9ad8a2b2dff5@c11d.org
+DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 2\nGara 450\nPALARECORD CUS - via pilastro 8 BOLOGNA\nCUS BOLOGNA - ASD ADIGE UHC
+GEO:44.513155;11.397006
+LOCATION:8\, Via Ada Negri\, Pilastro\, San Donato-San Vitale\, San Sisto\, Bologna\, Emilia-Romagna\, 40127\, Italia
+DTSTART:20261220T110000Z
+SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 2 - CUS BOLOGNA - ASD ADIGE UHC
+UID:146083cc-2a66-4278-904f-446602e72a82@1460.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 2\nGara 453\nPALARECORD CUS - via pilastro 8 BOLOGNA\nCUS BOLOGNA - A.R.FINCANTIERI A.S.D.
+GEO:44.513155;11.397006
+LOCATION:8\, Via Ada Negri\, Pilastro\, San Donato-San Vitale\, San Sisto\, Bologna\, Emilia-Romagna\, 40127\, Italia
+DTSTART:20261220T150000Z
+SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 2 - CUS BOLOGNA - A.R.FINCANTIERI A.S.D.
+UID:ccb5c7ca-4605-4426-9942-e6c120440c9a@ccb5.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 3\nGara 455\npalestra macoratti - PIAZZALE ATLETI AZZURRI D'ITALIA GRADISCA D'ISONZO\nCUS BOLOGNA - ASD ADIGE UHC
@@ -39,7 +39,7 @@ GEO:45.896716;13.491104
 LOCATION:Piazzale Atleti Azzurri d'Italia\, Gradisca d'Isonzo / Gardiscje\, Gorizia / Gurize / Gorica\, Friuli-Venezia Giulia\, 34072\, Italia
 DTSTART:20270110T120000Z
 SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 3 - CUS BOLOGNA - ASD ADIGE UHC
-UID:7e4d0fb4-94b9-470d-b0f4-422e6c8ead0f@7e4d.org
+UID:28c44002-706b-425c-b1ba-a64d7b1a14a6@28c4.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 1\nGara 447\nComunale Mori - Via Lomba\, 23 Mori\nCUS BOLOGNA - A.R.FINCANTIERI A.S.D.\n\nRisultato: 24-0
@@ -47,6 +47,6 @@ GEO:45.851210;10.986574
 LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
 DTSTART:20261208T120000Z
 SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 1 - CUS BOLOGNA - A.R.FINCANTIERI A.S.D.
-UID:739ff32d-12e2-49a2-86ec-c9f65a434a0e@739f.org
+UID:aa5f97f0-33bf-42a9-9ad3-27a5b8b61199@aa5f.org
 END:VEVENT
 END:VCALENDAR

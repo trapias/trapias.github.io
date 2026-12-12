@@ -2,28 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 1\nGara 447\nComunale Mori - Via Lomba\, 23 Mori\nCUS BOLOGNA - A.R.FINCANTIERI A.S.D.\n\nRisultato: 24-0
-GEO:45.851210;10.986574
-LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
-DTSTART:20261208T120000Z
-SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 1 - CUS BOLOGNA - A.R.FINCANTIERI A.S.D.
-UID:e145e5fa-5b51-46ba-ac51-6cc715f0e54e@e145.org
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 2\nGara 453\nPALARECORD CUS - via pilastro 8 BOLOGNA\nCUS BOLOGNA - A.R.FINCANTIERI A.S.D.
 GEO:44.513155;11.397006
 LOCATION:8\, Via Ada Negri\, Pilastro\, San Donato-San Vitale\, San Sisto\, Bologna\, Emilia-Romagna\, 40127\, Italia
 DTSTART:20261220T150000Z
 SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 2 - CUS BOLOGNA - A.R.FINCANTIERI A.S.D.
-UID:0233e1cb-e615-485f-8953-1fdfd9198b38@0233.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 3\nGara 456\npalestra macoratti - PIAZZALE ATLETI AZZURRI D'ITALIA GRADISCA D'ISONZO\nA.R.FINCANTIERI A.S.D. - ASD ADIGE UHC
-GEO:45.896716;13.491104
-LOCATION:Piazzale Atleti Azzurri d'Italia\, Gradisca d'Isonzo / Gardiscje\, Gorizia / Gurize / Gorica\, Friuli-Venezia Giulia\, 34072\, Italia
-DTSTART:20270110T140000Z
-SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 3 - A.R.FINCANTIERI A.S.D. - ASD ADIGE UHC
-UID:98215fc1-08a7-4cba-94d3-217bad831315@9821.org
+UID:e243a571-f0ca-4a9f-974d-08a81e1fea43@e243.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 2\nGara 451\nPALARECORD CUS - via pilastro 8 BOLOGNA\nHOCKEY TEAM FEMMINILE BOLOGNA - A.R.FINCANTIERI A.S.D.
@@ -31,7 +15,23 @@ GEO:44.513155;11.397006
 LOCATION:8\, Via Ada Negri\, Pilastro\, San Donato-San Vitale\, San Sisto\, Bologna\, Emilia-Romagna\, 40127\, Italia
 DTSTART:20261220T120000Z
 SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 2 - HOCKEY TEAM FEMMINILE BOLOGNA - A.R.FINCANTIERI A.S.D.
-UID:c0881666-10ae-4420-9b4d-392176420f74@c088.org
+UID:a37f1653-c2e6-469c-8088-5b3685cb4695@a37f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 1\nGara 447\nComunale Mori - Via Lomba\, 23 Mori\nCUS BOLOGNA - A.R.FINCANTIERI A.S.D.\n\nRisultato: 24-0
+GEO:45.851210;10.986574
+LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
+DTSTART:20261208T120000Z
+SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 1 - CUS BOLOGNA - A.R.FINCANTIERI A.S.D.
+UID:fb5a6e22-8f5a-4c70-b106-228eea885a35@fb5a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 3\nGara 456\npalestra macoratti - PIAZZALE ATLETI AZZURRI D'ITALIA GRADISCA D'ISONZO\nA.R.FINCANTIERI A.S.D. - ASD ADIGE UHC
+GEO:45.896716;13.491104
+LOCATION:Piazzale Atleti Azzurri d'Italia\, Gradisca d'Isonzo / Gardiscje\, Gorizia / Gurize / Gorica\, Friuli-Venezia Giulia\, 34072\, Italia
+DTSTART:20270110T140000Z
+SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 3 - A.R.FINCANTIERI A.S.D. - ASD ADIGE UHC
+UID:d2743026-62f0-488c-98c2-3c2386b24a6c@d274.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 3\nGara 454\npalestra macoratti - PIAZZALE ATLETI AZZURRI D'ITALIA GRADISCA D'ISONZO\nA.R.FINCANTIERI A.S.D. - HOCKEY TEAM FEMMINILE BOLOGNA
@@ -39,7 +39,7 @@ GEO:45.896716;13.491104
 LOCATION:Piazzale Atleti Azzurri d'Italia\, Gradisca d'Isonzo / Gardiscje\, Gorizia / Gurize / Gorica\, Friuli-Venezia Giulia\, 34072\, Italia
 DTSTART:20270110T110000Z
 SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 3 - A.R.FINCANTIERI A.S.D. - HOCKEY TEAM FEMMINILE BOLOGNA
-UID:f8ad9e1a-a855-47eb-a3ab-7521ee335176@f8ad.org
+UID:1d6ee450-9ccf-4cc0-9e19-01fd09bae368@1d6e.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 1\nGara 449\nComunale Mori - Via Lomba\, 23 Mori\nASD ADIGE UHC - A.R.FINCANTIERI A.S.D.\n\nRisultato: 28-0
@@ -47,6 +47,6 @@ GEO:45.851210;10.986574
 LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
 DTSTART:20261208T150000Z
 SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 1 - ASD ADIGE UHC - A.R.FINCANTIERI A.S.D.
-UID:a1cb7aa9-f72b-48e0-b5c9-cbd0ce077d4c@a1cb.org
+UID:d941a8ec-b605-4963-a05c-a2c737491e5a@d941.org
 END:VEVENT
 END:VCALENDAR

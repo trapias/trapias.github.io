@@ -185,6 +185,8 @@ Geo: Geo(latitude=45.0165862, longitude=7.6565345)
 
 <strong>HC SAVONA - GENOVA HOCKEY 1980</strong>
 
+**Risultato: 0-11**
+
 Gara: 82
 
 Campo: PALESTRA TORRAZZA 
