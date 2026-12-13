@@ -2,28 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Allievi  - Girone C / Giornata 2\nGara 297\nCENTRO S. COMUNALE - Castello D'Agogna - VIA MILANO\, 65 Castello d'Agogna\nGENOVA HOCKEY 1980 - CUS PISA ASD
-GEO:45.240416;8.698198
-LOCATION:Via Milano\, Castello d'Agogna\, Pavia\, Lombardia\, 27036\, Italia
-DTSTART:20270131T110000Z
-SUMMARY:Allievi  - Girone C / Giornata 2 - GENOVA HOCKEY 1980 - CUS PISA ASD
-UID:1fdabc4f-35b7-4a37-8409-56e2006f770d@1fda.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Allievi  - Girone C / Giornata 2\nGara 300\nCENTRO S. COMUNALE - Castello D'Agogna - VIA MILANO\, 65 Castello d'Agogna\nBAD LAKE - CUS PISA ASD
-GEO:45.240416;8.698198
-LOCATION:Via Milano\, Castello d'Agogna\, Pavia\, Lombardia\, 27036\, Italia
-DTSTART:20270131T150000Z
-SUMMARY:Allievi  - Girone C / Giornata 2 - BAD LAKE - CUS PISA ASD
-UID:856422c3-5cbc-49ab-989f-de0a8199ec79@8564.org
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Allievi  - Girone C / Giornata 1\nGara 293\nPISTA DI PATTINAGGIO E PALESTRA FORNACI  - VIA DEL FORNACIONE\, 78 PISTOIA\nCUS PISA ASD - BAD LAKE
 GEO:43.944387;10.929450
 LOCATION:Via del Fornacione\, Le Fornaci\, Candeglia\, Pistoia\, Toscana\, 51100\, Italia
 DTSTART:20270117T110000Z
 SUMMARY:Allievi  - Girone C / Giornata 1 - CUS PISA ASD - BAD LAKE
-UID:0008cc3a-3504-44a6-852c-c7f7a431ba9e@0008.org
+UID:667bf9f7-a8e9-4a20-b091-8a4dcd1bb9d2@667b.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allievi  - Girone C / Giornata 3\nGara 303\nPalazinola - Via Antonio Brilla\, snc Savona\nCUS PISA ASD - GENOVA HOCKEY 1980
@@ -31,7 +15,23 @@ GEO:44.282710;8.445407
 LOCATION:Via Antonio Brilla\, Zinola\, Savona\, Liguria\, 17047\, Italia
 DTSTART:20270207T130000Z
 SUMMARY:Allievi  - Girone C / Giornata 3 - CUS PISA ASD - GENOVA HOCKEY 1980
-UID:7610e6a3-00fd-4206-b441-e20bb1798c96@7610.org
+UID:54f516e9-b3c6-4cad-b69f-f34cf3395e54@54f5.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Allievi  - Girone C / Giornata 2\nGara 300\nCENTRO S. COMUNALE - Castello D'Agogna - VIA MILANO\, 65 Castello d'Agogna\nBAD LAKE - CUS PISA ASD
+GEO:45.240416;8.698198
+LOCATION:Via Milano\, Castello d'Agogna\, Pavia\, Lombardia\, 27036\, Italia
+DTSTART:20270131T150000Z
+SUMMARY:Allievi  - Girone C / Giornata 2 - BAD LAKE - CUS PISA ASD
+UID:830b761d-1b15-401d-b598-b2b8fe43b1a9@830b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Allievi  - Girone C / Giornata 2\nGara 297\nCENTRO S. COMUNALE - Castello D'Agogna - VIA MILANO\, 65 Castello d'Agogna\nGENOVA HOCKEY 1980 - CUS PISA ASD
+GEO:45.240416;8.698198
+LOCATION:Via Milano\, Castello d'Agogna\, Pavia\, Lombardia\, 27036\, Italia
+DTSTART:20270131T110000Z
+SUMMARY:Allievi  - Girone C / Giornata 2 - GENOVA HOCKEY 1980 - CUS PISA ASD
+UID:3cd9f1bc-b030-40cd-91dd-6867e73f32a5@3cd9.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allievi  - Girone C / Giornata 3\nGara 301\nPalazinola - Via Antonio Brilla\, snc Savona\nCUS PISA ASD - ASD GENOVA HOCKEY CLUB
@@ -39,7 +39,7 @@ GEO:44.282710;8.445407
 LOCATION:Via Antonio Brilla\, Zinola\, Savona\, Liguria\, 17047\, Italia
 DTSTART:20270207T100000Z
 SUMMARY:Allievi  - Girone C / Giornata 3 - CUS PISA ASD - ASD GENOVA HOCKEY CLUB
-UID:f604e488-feee-4d4e-8e6e-41034ed79fb6@f604.org
+UID:69db8ce4-8ac0-4164-824f-a296a39f7ce9@69db.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allievi  - Girone C / Giornata 1\nGara 294\nPISTA DI PATTINAGGIO E PALESTRA FORNACI  - VIA DEL FORNACIONE\, 78 PISTOIA\nASD GENOVA HOCKEY CLUB - CUS PISA ASD
@@ -47,6 +47,6 @@ GEO:43.944387;10.929450
 LOCATION:Via del Fornacione\, Le Fornaci\, Candeglia\, Pistoia\, Toscana\, 51100\, Italia
 DTSTART:20270117T140000Z
 SUMMARY:Allievi  - Girone C / Giornata 1 - ASD GENOVA HOCKEY CLUB - CUS PISA ASD
-UID:76611623-4bc8-4a2c-80e7-f6440674892c@7661.org
+UID:9c78b64e-4735-4771-a03c-88b9fa74355a@9c78.org
 END:VEVENT
 END:VCALENDAR

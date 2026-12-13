@@ -2,20 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Ragazzi - OUTDOOR  - Girone C / Giornata 3\nGara 392\nCP BARCA - Bologna - VIA SANZIO\, 8\, 2 Bologna\nHOCKEY TEAM BOLOGNA - ASD CITTA' DEL TRICOLORE\n\nRisultato: 20-0
-GEO:44.494706;11.280302
-LOCATION:8\, Via Raffaello Sanzio\, Barca\, Borgo Panigale-Reno\, Casteldebole\, Bologna\, Emilia-Romagna\, 40133\, Italia
-DTSTART:20261108T100000Z
-SUMMARY:Ragazzi - OUTDOOR  - Girone C / Giornata 3 - HOCKEY TEAM BOLOGNA - ASD CITTA' DEL TRICOLORE
-UID:e310154d-0beb-4d33-a901-5ef5b9251efa@e310.org
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Ragazzi - OUTDOOR  - Girone C / Giornata 1\nGara 389\nA. GIATTI - VIA NAPOLEONICA\, 87 BONDENO\nHOCKEY CLUB BONDENO - HOCKEY TEAM BOLOGNA\n\nRisultato: 2-5
 GEO:44.880264;11.425681
 LOCATION:87\, Via Napoleonica\, Schiavona\, Ospitale\, Bondeno\, Unione Alto Ferrarese\, Ferrara\, Emilia-Romagna\, 44012\, Italia
 DTSTART:20261115T100000Z
 SUMMARY:Ragazzi - OUTDOOR  - Girone C / Giornata 1 - HOCKEY CLUB BONDENO - HOCKEY TEAM BOLOGNA
-UID:e122c692-29ad-433c-bf8d-c708c90fd0c1@e122.org
+UID:10e9c0f2-9bd4-4906-b06d-22bc073b9e1b@10e9.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Ragazzi - OUTDOOR  - Girone C / Giornata 2\nGara 391\nCP BARCA - Bologna - VIA SANZIO\, 8\, 2 Bologna\nHOCKEY TEAM BOLOGNA - CUS PISA ASD\n\nRisultato: 7-0
@@ -23,7 +15,7 @@ GEO:44.494706;11.280302
 LOCATION:8\, Via Raffaello Sanzio\, Barca\, Borgo Panigale-Reno\, Casteldebole\, Bologna\, Emilia-Romagna\, 40133\, Italia
 DTSTART:20261011T093000Z
 SUMMARY:Ragazzi - OUTDOOR  - Girone C / Giornata 2 - HOCKEY TEAM BOLOGNA - CUS PISA ASD
-UID:17928fa5-6ea9-4c70-8351-7e60b480a099@1792.org
+UID:8d2a2f0b-a2ed-4926-8db7-d0cecc37d01e@8d2a.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Ragazzi - OUTDOOR  - Girone C / Giornata 6\nGara 398\nSport Arena - Via Avvenire Paterlini\, snc Reggio nell'Emilia\nASD CITTA' DEL TRICOLORE - HOCKEY TEAM BOLOGNA
@@ -31,7 +23,15 @@ GEO:44.708262;10.635422
 LOCATION:Via Avvenire Paterlini\, Tribunale\, San Paolo Tribunale\, Reggio Emilia\, Reggio nell'Emilia\, Emilia-Romagna\, 42121\, Italia
 DTSTART:20270502T090000Z
 SUMMARY:Ragazzi - OUTDOOR  - Girone C / Giornata 6 - ASD CITTA' DEL TRICOLORE - HOCKEY TEAM BOLOGNA
-UID:45b3fce6-fc19-4266-bfc4-d84dd93b423a@45b3.org
+UID:d4eaf780-e2e2-4974-8020-280e177a7e35@d4ea.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Ragazzi - OUTDOOR  - Girone C / Giornata 3\nGara 392\nCP BARCA - Bologna - VIA SANZIO\, 8\, 2 Bologna\nHOCKEY TEAM BOLOGNA - ASD CITTA' DEL TRICOLORE\n\nRisultato: 20-0
+GEO:44.494706;11.280302
+LOCATION:8\, Via Raffaello Sanzio\, Barca\, Borgo Panigale-Reno\, Casteldebole\, Bologna\, Emilia-Romagna\, 40133\, Italia
+DTSTART:20261108T100000Z
+SUMMARY:Ragazzi - OUTDOOR  - Girone C / Giornata 3 - HOCKEY TEAM BOLOGNA - ASD CITTA' DEL TRICOLORE
+UID:c84be26c-a299-49c1-b2fc-eda77760260f@c84b.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Ragazzi - OUTDOOR  - Girone C / Giornata 4\nGara 395\nCP BARCA - Bologna - VIA SANZIO\, 8\, 2 Bologna\nHOCKEY TEAM BOLOGNA - HOCKEY CLUB BONDENO
@@ -39,7 +39,7 @@ GEO:44.494706;11.280302
 LOCATION:8\, Via Raffaello Sanzio\, Barca\, Borgo Panigale-Reno\, Casteldebole\, Bologna\, Emilia-Romagna\, 40133\, Italia
 DTSTART:20270314T100000Z
 SUMMARY:Ragazzi - OUTDOOR  - Girone C / Giornata 4 - HOCKEY TEAM BOLOGNA - HOCKEY CLUB BONDENO
-UID:f7605bc2-af26-4244-a409-881bac4d98c9@f760.org
+UID:43d53ea9-0a82-478f-8136-6bcc31f5988d@43d5.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Ragazzi - OUTDOOR  - Girone C / Giornata 5\nGara 397\nHOCKEY STADIUM ANDREA BRUSCHI - VIA PER MONTAGNANA\, 330 MONTAGNANA (pT)\nCUS PISA ASD - HOCKEY TEAM BOLOGNA
@@ -47,6 +47,6 @@ GEO:43.950983;10.829288
 LOCATION:Via per Montagnana\, Montagnana\, Marliana\, Pistoia\, Toscana\, 51130\, Italia
 DTSTART:20270404T090000Z
 SUMMARY:Ragazzi - OUTDOOR  - Girone C / Giornata 5 - CUS PISA ASD - HOCKEY TEAM BOLOGNA
-UID:8f1a6a00-edd7-42f2-b9ab-3436a490d87d@8f1a.org
+UID:3383b832-b716-4214-9cc4-4d42fd8f4423@3383.org
 END:VEVENT
 END:VCALENDAR
