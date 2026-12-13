@@ -95,6 +95,8 @@ Geo: Geo(latitude=44.6990294, longitude=7.8420903)
 
 <strong>CUS TORINO - HF GENOVA 1980</strong>
 
+**Risultato: 0-4**
+
 Gara: 141
 
 Campo: PALESTRA TORRAZZA 
@@ -109,6 +111,8 @@ Geo: Geo(latitude=45.0165862, longitude=7.6565345)
 
 <strong>HF LORENZONI - ASD GENOVA HOCKEY CLUB</strong>
 
+**Risultato: 2-1**
+
 Gara: 142
 
 Campo: PALESTRA TORRAZZA 
@@ -122,6 +126,8 @@ Geo: Geo(latitude=45.0165862, longitude=7.6565345)
 ## Dom 13/12/2026 17.00
 
 <strong>HF GENOVA 1980 - ASD SUPERBA HC</strong>
+
+**Risultato: 12-0**
 
 Gara: 143
 
@@ -138,6 +144,8 @@ Geo: Geo(latitude=45.0165862, longitude=7.6565345)
 
 <strong>HF LORENZONI - HOCKEY PRATO VALCHISONE FEMMINILE</strong>
 
+**Risultato: 6-3**
+
 Gara: 144
 
 Campo: PALESTRA TORRAZZA 
@@ -153,6 +161,8 @@ Geo: Geo(latitude=45.0165862, longitude=7.6565345)
 ## Dom 13/12/2026 19.00
 
 <strong>ASD SUPERBA HC - CUS TORINO</strong>
+
+**Risultato: 2-6**
 
 Gara: 145
 

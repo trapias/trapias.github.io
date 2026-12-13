@@ -22,6 +22,8 @@ Geo: Geo(latitude=43.3544767, longitude=13.6977743)
 
 <strong>AZ HOCKEY TEAM - HOCKEY POTENZA PICENA</strong>
 
+**Risultato: 2-2**
+
 Gara: 357
 
 Campo: PALAPRINCIPI 

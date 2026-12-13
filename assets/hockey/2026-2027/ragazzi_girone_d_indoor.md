@@ -70,6 +70,8 @@ Geo: Geo(latitude=41.7756166, longitude=12.5459376)
 
 <strong>HOCKEY POTENZA PICENA - AZ HOCKEY TEAM</strong>
 
+**Risultato: 3-3**
+
 Gara: 364
 
 Campo: TENSOSTRUTTURA C/O PARROCCHIA SACRA FAMIGLIA DEL DIVINO AMORE 

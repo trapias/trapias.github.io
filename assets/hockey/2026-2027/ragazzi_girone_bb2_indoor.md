@@ -169,6 +169,8 @@ Geo: Geo(latitude=44.7082622, longitude=10.6354218)
 
 <strong>HOCKEY TEAM BOLOGNA - HOCKEY CLUB BONDENO</strong>
 
+**Risultato: 3-4**
+
 Gara: 444
 
 Campo: Sport Arena 

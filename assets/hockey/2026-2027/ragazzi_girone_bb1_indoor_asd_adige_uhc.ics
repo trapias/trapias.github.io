@@ -2,12 +2,20 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Ragazzi  - Girone BB1 / Giornata 2\nGara 429\npalestra tresto di ospedaletto euganeo - via filippi nuova\, 1 Ospedaletto Euganeo\nHOCKEY CLUB RIVA - ASD ADIGE UHC
-GEO:45.215044;11.606644
-LOCATION:Via Filippi Nuova\, Tresto\, Ospedaletto Euganeo\, Padova\, Veneto\, 35045\, Italia
-DTSTART:20270106T100000Z
-SUMMARY:Ragazzi  - Girone BB1 / Giornata 2 - HOCKEY CLUB RIVA - ASD ADIGE UHC
-UID:23ba1a03-2abf-4419-8647-5962b8320985@23ba.org
+DESCRIPTION:Ragazzi  - Girone BB1 / Giornata 1\nGara 424\nComunale Mori - Via Lomba\, 23 Mori\nASD ADIGE UHC - POLISPORTIVA CAMELOT\n\nRisultato: 3-5
+GEO:45.851210;10.986574
+LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
+DTSTART:20261213T113000Z
+SUMMARY:Ragazzi  - Girone BB1 / Giornata 1 - ASD ADIGE UHC - POLISPORTIVA CAMELOT
+UID:db1d141a-e5b6-49fe-928d-fbc11bd12e93@db1d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Ragazzi  - Girone BB1 / Giornata 1\nGara 427\nComunale Mori - Via Lomba\, 23 Mori\nASD ADIGE UHC - CSP SAN GIORGIO\n\nRisultato: 1-8
+GEO:45.851210;10.986574
+LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
+DTSTART:20261213T150000Z
+SUMMARY:Ragazzi  - Girone BB1 / Giornata 1 - ASD ADIGE UHC - CSP SAN GIORGIO
+UID:cbb1918c-edf5-4fea-8beb-419078d7dc52@cbb1.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Ragazzi  - Girone BB1 / Giornata 1\nGara 422\nComunale Mori - Via Lomba\, 23 Mori\nASD ADIGE UHC - HOCKEY CLUB RIVA\n\nRisultato: 1-10
@@ -15,23 +23,15 @@ GEO:45.851210;10.986574
 LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
 DTSTART:20261213T090000Z
 SUMMARY:Ragazzi  - Girone BB1 / Giornata 1 - ASD ADIGE UHC - HOCKEY CLUB RIVA
-UID:001a0456-ca71-4c04-955a-360b3f75f1f0@001a.org
+UID:6b14c749-3b42-4b2d-9bcd-0c3a32ffbd7a@6b14.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Ragazzi  - Girone BB1 / Giornata 1\nGara 424\nComunale Mori - Via Lomba\, 23 Mori\nASD ADIGE UHC - POLISPORTIVA CAMELOT\n\nRisultato: 3-5
-GEO:45.851210;10.986574
-LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
-DTSTART:20261213T113000Z
-SUMMARY:Ragazzi  - Girone BB1 / Giornata 1 - ASD ADIGE UHC - POLISPORTIVA CAMELOT
-UID:f48090d0-fa68-4d71-89fd-88a470e1d382@f480.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Ragazzi  - Girone BB1 / Giornata 2\nGara 432\npalestra tresto di ospedaletto euganeo - via filippi nuova\, 1 Ospedaletto Euganeo\nCSP SAN GIORGIO - ASD ADIGE UHC
+DESCRIPTION:Ragazzi  - Girone BB1 / Giornata 2\nGara 429\npalestra tresto di ospedaletto euganeo - via filippi nuova\, 1 Ospedaletto Euganeo\nHOCKEY CLUB RIVA - ASD ADIGE UHC
 GEO:45.215044;11.606644
 LOCATION:Via Filippi Nuova\, Tresto\, Ospedaletto Euganeo\, Padova\, Veneto\, 35045\, Italia
-DTSTART:20270106T140000Z
-SUMMARY:Ragazzi  - Girone BB1 / Giornata 2 - CSP SAN GIORGIO - ASD ADIGE UHC
-UID:ede58b20-9315-4d09-8914-0d5ee0af431c@ede5.org
+DTSTART:20270106T100000Z
+SUMMARY:Ragazzi  - Girone BB1 / Giornata 2 - HOCKEY CLUB RIVA - ASD ADIGE UHC
+UID:33e9402f-0d77-4a28-b23e-bcaf2b876486@33e9.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Ragazzi  - Girone BB1 / Giornata 2\nGara 430\npalestra tresto di ospedaletto euganeo - via filippi nuova\, 1 Ospedaletto Euganeo\nPOLISPORTIVA CAMELOT - ASD ADIGE UHC
@@ -39,14 +39,14 @@ GEO:45.215044;11.606644
 LOCATION:Via Filippi Nuova\, Tresto\, Ospedaletto Euganeo\, Padova\, Veneto\, 35045\, Italia
 DTSTART:20270106T113000Z
 SUMMARY:Ragazzi  - Girone BB1 / Giornata 2 - POLISPORTIVA CAMELOT - ASD ADIGE UHC
-UID:f5ebce21-ed7e-4a54-bd13-ee5364156c04@f5eb.org
+UID:9625b279-651f-46ff-8223-dc654d13aae2@9625.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Ragazzi  - Girone BB1 / Giornata 1\nGara 427\nComunale Mori - Via Lomba\, 23 Mori\nASD ADIGE UHC - CSP SAN GIORGIO
-GEO:45.851210;10.986574
-LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
-DTSTART:20261213T150000Z
-SUMMARY:Ragazzi  - Girone BB1 / Giornata 1 - ASD ADIGE UHC - CSP SAN GIORGIO
-UID:4ac618f4-8201-4971-828c-d165fd371663@4ac6.org
+DESCRIPTION:Ragazzi  - Girone BB1 / Giornata 2\nGara 432\npalestra tresto di ospedaletto euganeo - via filippi nuova\, 1 Ospedaletto Euganeo\nCSP SAN GIORGIO - ASD ADIGE UHC
+GEO:45.215044;11.606644
+LOCATION:Via Filippi Nuova\, Tresto\, Ospedaletto Euganeo\, Padova\, Veneto\, 35045\, Italia
+DTSTART:20270106T140000Z
+SUMMARY:Ragazzi  - Girone BB1 / Giornata 2 - CSP SAN GIORGIO - ASD ADIGE UHC
+UID:b0c30e9c-0288-4adb-b959-edc9d35e4673@b0c3.org
 END:VEVENT
 END:VCALENDAR

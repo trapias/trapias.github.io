@@ -73,6 +73,8 @@ Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 
 <strong>MILANO HP - HOCKEY CLUB RIVA</strong>
 
+**Risultato: 2-5**
+
 Gara: 414
 
 Campo: palacus 
@@ -86,6 +88,8 @@ Geo: Geo(latitude=45.4687897, longitude=9.292811)
 ## Dom 13/12/2026 15.00
 
 <strong>CUS BOLOGNA - ASD ADIGE UHC</strong>
+
+**Risultato: 5-4**
 
 Gara: 415
 
@@ -101,6 +105,8 @@ Geo: Geo(latitude=45.4687897, longitude=9.292811)
 
 <strong>HOCKEY CLUB RIVA - CUS BOLOGNA</strong>
 
+**Risultato: 1-4**
+
 Gara: 416
 
 Campo: palacus 
@@ -114,6 +120,8 @@ Geo: Geo(latitude=45.4687897, longitude=9.292811)
 ## Dom 13/12/2026 17.30
 
 <strong>ASD ADIGE UHC - MILANO HP</strong>
+
+**Risultato: 6-3**
 
 Gara: 417
 

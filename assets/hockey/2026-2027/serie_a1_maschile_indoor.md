@@ -281,6 +281,8 @@ Geo: Geo(latitude=45.0165862, longitude=7.6565345)
 
 <strong>GENOVA HOCKEY 1980 - ASD ADIGE UHC</strong>
 
+**Risultato: 6-3**
+
 Gara: 88
 
 Campo: PALESTRA TORRAZZA 

@@ -2,20 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Juniores Femminile - OUTDOOR  - Girone C / Giornata 10\nGara 611\nCOMPL.SPORT.TRE FONTANE ESEDRA SINISTRA - VIA TRE FONTANE\, 25 ROMA\nLAZIO HOCKEY - H.POTENZA PICENA
-GEO:41.838527;12.476376
-LOCATION:Via delle Tre Fontane\, E.U.R.\, Municipio Roma IX\, Roma\, Roma Capitale\, Lazio\, 00142\, Italia
-DTSTART:20270508T150000Z
-SUMMARY:Juniores Femminile - OUTDOOR  - Girone C / Giornata 10 - LAZIO HOCKEY - H.POTENZA PICENA
-UID:0a0d6937-a947-4b33-a05a-1b8b33b2ca97@0a0d.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Juniores Femminile - OUTDOOR  - Girone C / Giornata 9\nGara 608\nEUROMA STADIUM - Via Bilbao\, 12 Roma\nHOCKEY CLUB TIBERINA A.S.D. - LAZIO HOCKEY
-GEO:41.820485;12.456269
-LOCATION:12\, Via Bilbao\, Torrino\, Municipio Roma IX\, Roma\, Roma Capitale\, Lazio\, 00144\, Italia
-DTSTART:20270502T100000Z
-SUMMARY:Juniores Femminile - OUTDOOR  - Girone C / Giornata 9 - HOCKEY CLUB TIBERINA A.S.D. - LAZIO HOCKEY
-UID:d7055712-0158-4544-b4b4-a6f93a314303@d705.org
+DESCRIPTION:Juniores Femminile - OUTDOOR  - Girone C / Giornata 3\nGara 596\nCENTRO GIULIO ONESTI - VIA DEI CAMPI SPORTIVI\, 48 Roma\nBUTTERFLY ROMA H.C.C. - LAZIO HOCKEY\n\nRisultato: 1-2
+GEO:41.932122;12.486847
+LOCATION:Via dei Campi Sportivi\, Parioli\, Municipio Roma II\, Roma\, Roma Capitale\, Lazio\, 00197\, Italia
+DTSTART:20261031T160000Z
+SUMMARY:Juniores Femminile - OUTDOOR  - Girone C / Giornata 3 - BUTTERFLY ROMA H.C.C. - LAZIO HOCKEY
+UID:d592246d-8f70-4da1-9bea-974d427a47d6@d592.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Juniores Femminile - OUTDOOR  - Girone C / Giornata 4\nGara 598\nCOMPL.SPORT.TRE FONTANE ESEDRA SINISTRA - VIA TRE FONTANE\, 25 ROMA\nLAZIO HOCKEY - HOCKEY CLUB TIBERINA A.S.D.\n\nRisultato: 4-0
@@ -23,15 +15,23 @@ GEO:41.838527;12.476376
 LOCATION:Via delle Tre Fontane\, E.U.R.\, Municipio Roma IX\, Roma\, Roma Capitale\, Lazio\, 00142\, Italia
 DTSTART:20261125T173000Z
 SUMMARY:Juniores Femminile - OUTDOOR  - Girone C / Giornata 4 - LAZIO HOCKEY - HOCKEY CLUB TIBERINA A.S.D.
-UID:98dc67f5-ff16-4b14-821e-dcee642d2c25@98dc.org
+UID:04ea753e-f3c8-41a8-b5d2-c356342010bb@04ea.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Juniores Femminile - OUTDOOR  - Girone C / Giornata 5\nGara 601\nSTADIO HOCKEY POTENZA PICENA - CONTRADA SAN GIRIO\, SNC Potenza Picena\nH.POTENZA PICENA - LAZIO HOCKEY\n\nRisultato: 0-3
-GEO:43.386400;13.654670
-LOCATION:Contrada San Girio\, San Girio\, Potenza Picena\, Macerata\, Italia
-DTSTART:20261121T140000Z
-SUMMARY:Juniores Femminile - OUTDOOR  - Girone C / Giornata 5 - H.POTENZA PICENA - LAZIO HOCKEY
-UID:9afa7efe-b085-48d3-bd93-1daef4477d78@9afa.org
+DESCRIPTION:Juniores Femminile - OUTDOOR  - Girone C / Giornata 9\nGara 608\nEUROMA STADIUM - Via Bilbao\, 12 Roma\nHOCKEY CLUB TIBERINA A.S.D. - LAZIO HOCKEY
+GEO:41.820485;12.456269
+LOCATION:12\, Via Bilbao\, Torrino\, Municipio Roma IX\, Roma\, Roma Capitale\, Lazio\, 00144\, Italia
+DTSTART:20270502T100000Z
+SUMMARY:Juniores Femminile - OUTDOOR  - Girone C / Giornata 9 - HOCKEY CLUB TIBERINA A.S.D. - LAZIO HOCKEY
+UID:fc8c6295-69b6-4a85-b00e-4f7f4e222122@fc8c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Juniores Femminile - OUTDOOR  - Girone C / Giornata 10\nGara 611\nCOMPL.SPORT.TRE FONTANE ESEDRA SINISTRA - VIA TRE FONTANE\, 25 ROMA\nLAZIO HOCKEY - H.POTENZA PICENA
+GEO:41.838527;12.476376
+LOCATION:Via delle Tre Fontane\, E.U.R.\, Municipio Roma IX\, Roma\, Roma Capitale\, Lazio\, 00142\, Italia
+DTSTART:20270508T150000Z
+SUMMARY:Juniores Femminile - OUTDOOR  - Girone C / Giornata 10 - LAZIO HOCKEY - H.POTENZA PICENA
+UID:79d2b323-f943-4ee5-a4af-a968c8f73a47@79d2.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Juniores Femminile - OUTDOOR  - Girone C / Giornata 1\nGara 593\nCOMPL.SPORT.TRE FONTANE ESEDRA SINISTRA - VIA TRE FONTANE\, 25 ROMA\nLAZIO HOCKEY - AZ HOCKEY TEAM\n\nRisultato: 10-0
@@ -39,7 +39,7 @@ GEO:41.838527;12.476376
 LOCATION:Via delle Tre Fontane\, E.U.R.\, Municipio Roma IX\, Roma\, Roma Capitale\, Lazio\, 00142\, Italia
 DTSTART:20261003T150000Z
 SUMMARY:Juniores Femminile - OUTDOOR  - Girone C / Giornata 1 - LAZIO HOCKEY - AZ HOCKEY TEAM
-UID:c4282190-846f-4a66-bfa6-bb5245cc7165@c428.org
+UID:cea74201-30b4-4d91-9f8f-90ea07104e7c@cea7.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Juniores Femminile - OUTDOOR  - Girone C / Giornata 8\nGara 606\nCOMPL.SPORT.TRE FONTANE ESEDRA SINISTRA - VIA TRE FONTANE\, 25 ROMA\nLAZIO HOCKEY - BUTTERFLY ROMA H.C.C.
@@ -47,15 +47,15 @@ GEO:41.838527;12.476376
 LOCATION:Via delle Tre Fontane\, E.U.R.\, Municipio Roma IX\, Roma\, Roma Capitale\, Lazio\, 00142\, Italia
 DTSTART:20270417T150000Z
 SUMMARY:Juniores Femminile - OUTDOOR  - Girone C / Giornata 8 - LAZIO HOCKEY - BUTTERFLY ROMA H.C.C.
-UID:82d199c3-3cee-4bfd-8731-6aba4b75adc8@82d1.org
+UID:df8e295c-7124-420a-8dd0-fd71380c0eed@df8e.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Juniores Femminile - OUTDOOR  - Girone C / Giornata 3\nGara 596\nCENTRO GIULIO ONESTI - VIA DEI CAMPI SPORTIVI\, 48 Roma\nBUTTERFLY ROMA H.C.C. - LAZIO HOCKEY\n\nRisultato: 1-2
-GEO:41.932122;12.486847
-LOCATION:Via dei Campi Sportivi\, Parioli\, Municipio Roma II\, Roma\, Roma Capitale\, Lazio\, 00197\, Italia
-DTSTART:20261031T160000Z
-SUMMARY:Juniores Femminile - OUTDOOR  - Girone C / Giornata 3 - BUTTERFLY ROMA H.C.C. - LAZIO HOCKEY
-UID:769bedbd-d892-485e-816c-81eb6310c971@769b.org
+DESCRIPTION:Juniores Femminile - OUTDOOR  - Girone C / Giornata 5\nGara 601\nSTADIO HOCKEY POTENZA PICENA - CONTRADA SAN GIRIO\, SNC Potenza Picena\nH.POTENZA PICENA - LAZIO HOCKEY\n\nRisultato: 0-3
+GEO:43.386400;13.654670
+LOCATION:Contrada San Girio\, San Girio\, Potenza Picena\, Macerata\, Italia
+DTSTART:20261121T140000Z
+SUMMARY:Juniores Femminile - OUTDOOR  - Girone C / Giornata 5 - H.POTENZA PICENA - LAZIO HOCKEY
+UID:ec80ce49-5ef0-48b9-8dc3-dc6fcb04a617@ec80.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Juniores Femminile - OUTDOOR  - Girone C / Giornata 6\nGara 603\nCampo Sportivo Comunale Hockey Loc. Cretara - Via dei Gladioli\, snc Avezzano\nAZ HOCKEY TEAM - LAZIO HOCKEY
@@ -63,6 +63,6 @@ GEO:42.043231;13.437583
 LOCATION:Via dei Gladioli\, Avezzano\, L'Aquila\, 67051\, Italia
 DTSTART:20270306T160000Z
 SUMMARY:Juniores Femminile - OUTDOOR  - Girone C / Giornata 6 - AZ HOCKEY TEAM - LAZIO HOCKEY
-UID:d125e4ad-583d-4f88-a1af-2e26d26da03f@d125.org
+UID:d9ce354b-eadb-40f2-a75d-dfb405b2feac@d9ce.org
 END:VEVENT
 END:VCALENDAR

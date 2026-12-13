@@ -2,20 +2,20 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 3\nGara 454\npalestra macoratti - PIAZZALE ATLETI AZZURRI D'ITALIA GRADISCA D'ISONZO\nA.R.FINCANTIERI A.S.D. - HOCKEY TEAM FEMMINILE BOLOGNA
+GEO:45.896716;13.491104
+LOCATION:Piazzale Atleti Azzurri d'Italia\, Gradisca d'Isonzo / Gardiscje\, Gorizia / Gurize / Gorica\, Friuli-Venezia Giulia\, 34072\, Italia
+DTSTART:20270110T110000Z
+SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 3 - A.R.FINCANTIERI A.S.D. - HOCKEY TEAM FEMMINILE BOLOGNA
+UID:5fd9f409-0e8b-4877-be0d-e42822c48b5c@5fd9.org
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 3\nGara 457\npalestra macoratti - PIAZZALE ATLETI AZZURRI D'ITALIA GRADISCA D'ISONZO\nCUS BOLOGNA - HOCKEY TEAM FEMMINILE BOLOGNA
 GEO:45.896716;13.491104
 LOCATION:Piazzale Atleti Azzurri d'Italia\, Gradisca d'Isonzo / Gardiscje\, Gorizia / Gurize / Gorica\, Friuli-Venezia Giulia\, 34072\, Italia
 DTSTART:20270110T150000Z
 SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 3 - CUS BOLOGNA - HOCKEY TEAM FEMMINILE BOLOGNA
-UID:1ee67d21-e381-4de0-a7f1-16f5ae6a806a@1ee6.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 1\nGara 448\nComunale Mori - Via Lomba\, 23 Mori\nHOCKEY TEAM FEMMINILE BOLOGNA - CUS BOLOGNA\n\nRisultato: 4-2
-GEO:45.851210;10.986574
-LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
-DTSTART:20261208T140000Z
-SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 1 - HOCKEY TEAM FEMMINILE BOLOGNA - CUS BOLOGNA
-UID:ab3fbf34-995a-40d6-b99a-d5afef9c7eab@ab3f.org
+UID:f8016c45-0b46-418c-bd48-8c859ec4231c@f801.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 1\nGara 446\nComunale Mori - Via Lomba\, 23 Mori\nASD ADIGE UHC - HOCKEY TEAM FEMMINILE BOLOGNA\n\nRisultato: 4-2
@@ -23,7 +23,7 @@ GEO:45.851210;10.986574
 LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
 DTSTART:20261208T110000Z
 SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 1 - ASD ADIGE UHC - HOCKEY TEAM FEMMINILE BOLOGNA
-UID:19f15ed9-5a4b-4689-8c77-bbdaa8e4a364@19f1.org
+UID:6fc66264-1e8d-47c7-9218-e7d7639b4e97@6fc6.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 2\nGara 452\nPALARECORD CUS - via pilastro 8 BOLOGNA\nHOCKEY TEAM FEMMINILE BOLOGNA - ASD ADIGE UHC
@@ -31,7 +31,15 @@ GEO:44.513155;11.397006
 LOCATION:8\, Via Ada Negri\, Pilastro\, San Donato-San Vitale\, San Sisto\, Bologna\, Emilia-Romagna\, 40127\, Italia
 DTSTART:20261220T140000Z
 SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 2 - HOCKEY TEAM FEMMINILE BOLOGNA - ASD ADIGE UHC
-UID:2cd06422-514a-442c-be11-7d386a434708@2cd0.org
+UID:bcd0c636-62e7-4ad5-89df-4f111a2f6a63@bcd0.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 1\nGara 448\nComunale Mori - Via Lomba\, 23 Mori\nHOCKEY TEAM FEMMINILE BOLOGNA - CUS BOLOGNA\n\nRisultato: 4-2
+GEO:45.851210;10.986574
+LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
+DTSTART:20261208T140000Z
+SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 1 - HOCKEY TEAM FEMMINILE BOLOGNA - CUS BOLOGNA
+UID:33a429e2-2f9b-41f1-baad-b1479816f90c@33a4.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 2\nGara 451\nPALARECORD CUS - via pilastro 8 BOLOGNA\nHOCKEY TEAM FEMMINILE BOLOGNA - A.R.FINCANTIERI A.S.D.
@@ -39,14 +47,6 @@ GEO:44.513155;11.397006
 LOCATION:8\, Via Ada Negri\, Pilastro\, San Donato-San Vitale\, San Sisto\, Bologna\, Emilia-Romagna\, 40127\, Italia
 DTSTART:20261220T120000Z
 SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 2 - HOCKEY TEAM FEMMINILE BOLOGNA - A.R.FINCANTIERI A.S.D.
-UID:ab7a8391-9119-4d2f-bf40-f62916c278cc@ab7a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 3\nGara 454\npalestra macoratti - PIAZZALE ATLETI AZZURRI D'ITALIA GRADISCA D'ISONZO\nA.R.FINCANTIERI A.S.D. - HOCKEY TEAM FEMMINILE BOLOGNA
-GEO:45.896716;13.491104
-LOCATION:Piazzale Atleti Azzurri d'Italia\, Gradisca d'Isonzo / Gardiscje\, Gorizia / Gurize / Gorica\, Friuli-Venezia Giulia\, 34072\, Italia
-DTSTART:20270110T110000Z
-SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 3 - A.R.FINCANTIERI A.S.D. - HOCKEY TEAM FEMMINILE BOLOGNA
-UID:8b5d01f5-4478-4f7e-bc88-08736e1a32d6@8b5d.org
+UID:4cf4aeef-a088-456a-83d6-56fc6d7b6bd2@4cf4.org
 END:VEVENT
 END:VCALENDAR

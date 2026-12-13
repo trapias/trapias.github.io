@@ -22,6 +22,8 @@ Geo: Geo(latitude=43.3544767, longitude=13.6977743)
 
 <strong>ASD HOCKEY CLUB MOGLIANO - AZ HOCKEY TEAM</strong>
 
+**Risultato: 10-2**
+
 Gara: 341
 
 Campo: PALAPRINCIPI 
@@ -35,6 +37,8 @@ Geo: Geo(latitude=43.3544767, longitude=13.6977743)
 ## Dom 13/12/2026 16.00
 
 <strong>AZ HOCKEY TEAM - HOCKEY POTENZA PICENA</strong>
+
+**Risultato: 0-15**
 
 Gara: 342
 
