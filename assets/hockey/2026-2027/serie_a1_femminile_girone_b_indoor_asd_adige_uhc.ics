@@ -2,12 +2,20 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 1\nGara 446\nComunale Mori - Via Lomba\, 23 Mori\nASD ADIGE UHC - HOCKEY TEAM FEMMINILE BOLOGNA\n\nRisultato: 4-2
+GEO:45.851210;10.986574
+LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
+DTSTART:20261208T110000Z
+SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 1 - ASD ADIGE UHC - HOCKEY TEAM FEMMINILE BOLOGNA
+UID:60ae9054-e292-48de-9e7b-5d7e231f2578@60ae.org
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 2\nGara 450\nPALARECORD CUS - via pilastro 8 BOLOGNA\nCUS BOLOGNA - ASD ADIGE UHC
 GEO:44.513155;11.397006
 LOCATION:8\, Via Ada Negri\, Pilastro\, San Donato-San Vitale\, San Sisto\, Bologna\, Emilia-Romagna\, 40127\, Italia
 DTSTART:20261220T110000Z
 SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 2 - CUS BOLOGNA - ASD ADIGE UHC
-UID:13875545-f013-4385-8440-709fe399c2cc@1387.org
+UID:6e24e911-a631-4f30-ac66-f77c56b08c53@6e24.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 3\nGara 456\npalestra macoratti - PIAZZALE ATLETI AZZURRI D'ITALIA GRADISCA D'ISONZO\nA.R.FINCANTIERI A.S.D. - ASD ADIGE UHC
@@ -15,15 +23,7 @@ GEO:45.896716;13.491104
 LOCATION:Piazzale Atleti Azzurri d'Italia\, Gradisca d'Isonzo / Gardiscje\, Gorizia / Gurize / Gorica\, Friuli-Venezia Giulia\, 34072\, Italia
 DTSTART:20270110T140000Z
 SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 3 - A.R.FINCANTIERI A.S.D. - ASD ADIGE UHC
-UID:d2fb1777-2a32-48d9-80a9-bc1d2cc4b986@d2fb.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 2\nGara 452\nPALARECORD CUS - via pilastro 8 BOLOGNA\nHOCKEY TEAM FEMMINILE BOLOGNA - ASD ADIGE UHC
-GEO:44.513155;11.397006
-LOCATION:8\, Via Ada Negri\, Pilastro\, San Donato-San Vitale\, San Sisto\, Bologna\, Emilia-Romagna\, 40127\, Italia
-DTSTART:20261220T140000Z
-SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 2 - HOCKEY TEAM FEMMINILE BOLOGNA - ASD ADIGE UHC
-UID:483a5fae-9a70-4412-aeb9-905d6e4c14eb@483a.org
+UID:ab74c5fb-4f44-4b91-b86e-00ebcba4638c@ab74.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 3\nGara 455\npalestra macoratti - PIAZZALE ATLETI AZZURRI D'ITALIA GRADISCA D'ISONZO\nCUS BOLOGNA - ASD ADIGE UHC
@@ -31,7 +31,15 @@ GEO:45.896716;13.491104
 LOCATION:Piazzale Atleti Azzurri d'Italia\, Gradisca d'Isonzo / Gardiscje\, Gorizia / Gurize / Gorica\, Friuli-Venezia Giulia\, 34072\, Italia
 DTSTART:20270110T120000Z
 SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 3 - CUS BOLOGNA - ASD ADIGE UHC
-UID:1372169f-6f3d-491d-bd6d-55e2dd0da7b2@1372.org
+UID:3aa31f25-e9d1-4a91-b34d-a6d7fd4efba6@3aa3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 2\nGara 452\nPALARECORD CUS - via pilastro 8 BOLOGNA\nHOCKEY TEAM FEMMINILE BOLOGNA - ASD ADIGE UHC
+GEO:44.513155;11.397006
+LOCATION:8\, Via Ada Negri\, Pilastro\, San Donato-San Vitale\, San Sisto\, Bologna\, Emilia-Romagna\, 40127\, Italia
+DTSTART:20261220T140000Z
+SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 2 - HOCKEY TEAM FEMMINILE BOLOGNA - ASD ADIGE UHC
+UID:28835c39-12ab-46e9-9ef7-055aeab5d5c1@2883.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 1\nGara 449\nComunale Mori - Via Lomba\, 23 Mori\nASD ADIGE UHC - A.R.FINCANTIERI A.S.D.\n\nRisultato: 28-0
@@ -39,14 +47,6 @@ GEO:45.851210;10.986574
 LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
 DTSTART:20261208T150000Z
 SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 1 - ASD ADIGE UHC - A.R.FINCANTIERI A.S.D.
-UID:70cea014-cd9f-4c8c-8ce5-b01e31c82a61@70ce.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 1\nGara 446\nComunale Mori - Via Lomba\, 23 Mori\nASD ADIGE UHC - HOCKEY TEAM FEMMINILE BOLOGNA\n\nRisultato: 4-2
-GEO:45.851210;10.986574
-LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
-DTSTART:20261208T110000Z
-SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 1 - ASD ADIGE UHC - HOCKEY TEAM FEMMINILE BOLOGNA
-UID:1abff49c-1c82-4588-bae8-329218cd0aca@1abf.org
+UID:0423fbee-22c7-47f3-8257-862589df0d44@0423.org
 END:VEVENT
 END:VCALENDAR

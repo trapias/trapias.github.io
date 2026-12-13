@@ -86,6 +86,8 @@ Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 
 <strong>CSP SAN GIORGIO - HOCKEY CLUB RIVA</strong>
 
+**Risultato: 5-6**
+
 Gara: 56
 
 Campo: Palestra Adriano Bonini 
@@ -99,6 +101,8 @@ Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 ## Dom 13/12/2026 10.00
 
 <strong>POLISPORTIVA UNIVERSITARIA MESSINA - HOCKEY CLUB BONDENO</strong>
+
+**Risultato: 2-5**
 
 Gara: 57
 

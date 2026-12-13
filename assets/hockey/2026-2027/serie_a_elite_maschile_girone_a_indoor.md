@@ -92,6 +92,8 @@ Geo: Geo(latitude=45.2404163, longitude=8.6981976)
 
 <strong>LAZIO HOCKEY - A.S.D. S.H. PAOLO BONOMI</strong>
 
+**Risultato: 2-2**
+
 Gara: 6
 
 Campo: CENTRO S. COMUNALE 
@@ -106,6 +108,8 @@ Geo: Geo(latitude=45.2404163, longitude=8.6981976)
 ## Dom 13/12/2026 10.00 ⭐
 
 <strong>HOCKEY SU PRATO VALCHISONE - HOCKEY CLUB BRA</strong>
+
+**Risultato: 4-4**
 
 Gara: 7
 

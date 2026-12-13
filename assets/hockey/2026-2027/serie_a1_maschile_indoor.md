@@ -201,6 +201,8 @@ Geo: Geo(latitude=45.0165862, longitude=7.6565345)
 
 <strong>HCU RASSEMBLEMENT TORINO - HC SAVONA</strong>
 
+**Risultato: 7-3**
+
 Gara: 83
 
 Campo: PALESTRA TORRAZZA 
@@ -214,6 +216,8 @@ Geo: Geo(latitude=45.0165862, longitude=7.6565345)
 ## Dom 13/12/2026 10.00
 
 <strong>ASD SUPERBA HC - ASD ADIGE UHC</strong>
+
+**Risultato: 3-4**
 
 Gara: 84
 
