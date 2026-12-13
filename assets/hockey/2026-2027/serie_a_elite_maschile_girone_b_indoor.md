@@ -118,6 +118,8 @@ Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 
 <strong>BUTTERFLY ROMA H.C.C. - CSP SAN GIORGIO</strong>
 
+**Risultato: 7-2**
+
 Gara: 58
 
 Campo: Palestra Adriano Bonini 
@@ -132,6 +134,8 @@ Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 
 <strong>HOCKEY CLUB RIVA - POLISPORTIVA UNIVERSITARIA MESSINA</strong>
 
+**Risultato: 4-4**
+
 Gara: 59
 
 Campo: Palestra Adriano Bonini 
@@ -145,6 +149,8 @@ Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 ## Dom 13/12/2026 13.00
 
 <strong>HOCKEY CLUB BONDENO - BUTTERFLY ROMA H.C.C.</strong>
+
+**Risultato: 8-4**
 
 Gara: 60
 

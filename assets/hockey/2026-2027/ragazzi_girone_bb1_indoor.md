@@ -6,6 +6,8 @@
 
 <strong>ASD ADIGE UHC - HOCKEY CLUB RIVA</strong>
 
+**Risultato: 1-10**
+
 Gara: 422
 
 Campo: Comunale Mori 
@@ -19,6 +21,8 @@ Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 ## Dom 13/12/2026 11.00
 
 <strong>CSP SAN GIORGIO - POLISPORTIVA CAMELOT</strong>
+
+**Risultato: 3-1**
 
 Gara: 423
 
@@ -34,6 +38,8 @@ Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 
 <strong>ASD ADIGE UHC - POLISPORTIVA CAMELOT</strong>
 
+**Risultato: 3-5**
+
 Gara: 424
 
 Campo: Comunale Mori 
@@ -47,6 +53,8 @@ Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 ## Dom 13/12/2026 13.30
 
 <strong>CSP SAN GIORGIO - HOCKEY CLUB RIVA</strong>
+
+**Risultato: 3-3**
 
 Gara: 425
 

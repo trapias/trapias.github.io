@@ -6,6 +6,8 @@
 
 <strong>BUTTERFLY ROMA H.C.C. - ASD HOCKEY CLUB ROMA</strong>
 
+**Risultato: 0-0**
+
 Gara: 360
 
 Campo: TENSOSTRUTTURA C/O PARROCCHIA SACRA FAMIGLIA DEL DIVINO AMORE 
@@ -19,6 +21,8 @@ Geo: Geo(latitude=41.7756166, longitude=12.5459376)
 ## Dom 13/12/2026 12.00
 
 <strong>AZ HOCKEY TEAM - H. AVEZZANO</strong>
+
+**Risultato: 5-0**
 
 Gara: 361
 
@@ -34,6 +38,8 @@ Geo: Geo(latitude=41.7756166, longitude=12.5459376)
 
 <strong>ASD HOCKEY CLUB ROMA - HOCKEY POTENZA PICENA</strong>
 
+**Risultato: 3-2**
+
 Gara: 362
 
 Campo: TENSOSTRUTTURA C/O PARROCCHIA SACRA FAMIGLIA DEL DIVINO AMORE 
@@ -47,6 +53,8 @@ Geo: Geo(latitude=41.7756166, longitude=12.5459376)
 ## Dom 13/12/2026 14.00
 
 <strong>H. AVEZZANO - BUTTERFLY ROMA H.C.C.</strong>
+
+**Risultato: 0-8**
 
 Gara: 363
 

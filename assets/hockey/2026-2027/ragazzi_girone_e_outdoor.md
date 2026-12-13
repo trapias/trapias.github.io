@@ -6,6 +6,8 @@
 
 <strong>PGS DON BOSCO 2000 ASD - VALVERDE HOCKEY 2018</strong>
 
+**Risultato: 13-0**
+
 Gara: 1002
 
 Campo: Cittadella Universitaria 

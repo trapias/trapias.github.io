@@ -6,6 +6,8 @@
 
 <strong>HOCKEY POTENZA PICENA - AZ HOCKEY TEAM</strong>
 
+**Risultato: 4-1**
+
 Gara: 356
 
 Campo: PALAPRINCIPI 

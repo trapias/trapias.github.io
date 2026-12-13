@@ -105,6 +105,8 @@ Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 
 <strong>ASD CITTA' DEL TRICOLORE - HOCKEY TEAM BOLOGNA</strong>
 
+**Risultato: 1-24**
+
 Gara: 440
 
 Campo: Sport Arena 
@@ -118,6 +120,8 @@ Geo: Geo(latitude=44.7082622, longitude=10.6354218)
 ## Dom 13/12/2026 11.00
 
 <strong>HOCKEY CLUB BONDENO 2.0 - HOCKEY CLUB BONDENO</strong>
+
+**Risultato: 0-5**
 
 Gara: 441
 
@@ -133,6 +137,8 @@ Geo: Geo(latitude=44.7082622, longitude=10.6354218)
 
 <strong>ASD CITTA' DEL TRICOLORE - HOCKEY CLUB BONDENO</strong>
 
+**Risultato: 0-28**
+
 Gara: 442
 
 Campo: Sport Arena 
@@ -146,6 +152,8 @@ Geo: Geo(latitude=44.7082622, longitude=10.6354218)
 ## Dom 13/12/2026 14.00
 
 <strong>HOCKEY TEAM BOLOGNA - HOCKEY CLUB BONDENO 2.0</strong>
+
+**Risultato: 12-0**
 
 Gara: 443
 

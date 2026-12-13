@@ -6,6 +6,8 @@
 
 <strong>HOCKEY POTENZA PICENA - ASD HOCKEY CLUB MOGLIANO</strong>
 
+**Risultato: 7-1**
+
 Gara: 340
 
 Campo: PALAPRINCIPI 
