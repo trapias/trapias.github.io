@@ -2,20 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Allievi  - Girone C / Giornata 3\nGara 299\nPalazinola - Via Antonio Brilla\, snc Savona\nBAD LAKE - GENOVA HOCKEY 1980
-GEO:44.282710;8.445407
-LOCATION:Via Antonio Brilla\, Zinola\, Savona\, Liguria\, 17047\, Italia
-DTSTART:20270207T090000Z
-SUMMARY:Allievi  - Girone C / Giornata 3 - BAD LAKE - GENOVA HOCKEY 1980
-UID:afaabc6f-ed5b-4dcf-aa58-bace13c98cb3@afaa.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Allievi  - Girone C / Giornata 1\nGara 295\nPISTA DI PATTINAGGIO E PALESTRA FORNACI  - VIA DEL FORNACIONE\, 78 PISTOIA\nGENOVA HOCKEY 1980 - BAD LAKE
-GEO:43.944387;10.929450
-LOCATION:Via del Fornacione\, Le Fornaci\, Candeglia\, Pistoia\, Toscana\, 51100\, Italia
-DTSTART:20270117T150000Z
-SUMMARY:Allievi  - Girone C / Giornata 1 - GENOVA HOCKEY 1980 - BAD LAKE
-UID:f5039c17-4982-44e7-8dc8-f031399a20cf@f503.org
+DESCRIPTION:Allievi  - Girone C / Giornata 2\nGara 296\nCENTRO S. COMUNALE - Castello D'Agogna - VIA MILANO\, 65 Castello d'Agogna\nASD GENOVA HOCKEY CLUB - BAD LAKE
+GEO:45.240416;8.698198
+LOCATION:Via Milano\, Castello d'Agogna\, Pavia\, Lombardia\, 27036\, Italia
+DTSTART:20270131T080000Z
+SUMMARY:Allievi  - Girone C / Giornata 2 - ASD GENOVA HOCKEY CLUB - BAD LAKE
+UID:8a625693-f238-4bee-8e06-7d6b3d1ecfe8@8a62.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allievi  - Girone C / Giornata 3\nGara 302\nPalazinola - Via Antonio Brilla\, snc Savona\nBAD LAKE - ASD GENOVA HOCKEY CLUB
@@ -23,15 +15,7 @@ GEO:44.282710;8.445407
 LOCATION:Via Antonio Brilla\, Zinola\, Savona\, Liguria\, 17047\, Italia
 DTSTART:20270207T120000Z
 SUMMARY:Allievi  - Girone C / Giornata 3 - BAD LAKE - ASD GENOVA HOCKEY CLUB
-UID:5713a281-a7c0-4c94-bf3f-738387d1b6b5@5713.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Allievi  - Girone C / Giornata 2\nGara 296\nCENTRO S. COMUNALE - Castello D'Agogna - VIA MILANO\, 65 Castello d'Agogna\nASD GENOVA HOCKEY CLUB - BAD LAKE
-GEO:45.240416;8.698198
-LOCATION:Via Milano\, Castello d'Agogna\, Pavia\, Lombardia\, 27036\, Italia
-DTSTART:20270131T080000Z
-SUMMARY:Allievi  - Girone C / Giornata 2 - ASD GENOVA HOCKEY CLUB - BAD LAKE
-UID:fb36f823-2018-4922-95bb-286ace521f7c@fb36.org
+UID:b984f750-2b42-41e4-8133-01729f04da08@b984.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allievi  - Girone C / Giornata 2\nGara 300\nCENTRO S. COMUNALE - Castello D'Agogna - VIA MILANO\, 65 Castello d'Agogna\nBAD LAKE - CUS PISA ASD
@@ -39,7 +23,23 @@ GEO:45.240416;8.698198
 LOCATION:Via Milano\, Castello d'Agogna\, Pavia\, Lombardia\, 27036\, Italia
 DTSTART:20270131T150000Z
 SUMMARY:Allievi  - Girone C / Giornata 2 - BAD LAKE - CUS PISA ASD
-UID:493f0223-378b-40d4-81ce-deeb48e376c6@493f.org
+UID:a3785188-d0f9-4932-9a34-b8391d7afb93@a378.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Allievi  - Girone C / Giornata 1\nGara 295\nPISTA DI PATTINAGGIO E PALESTRA FORNACI  - VIA DEL FORNACIONE\, 78 PISTOIA\nGENOVA HOCKEY 1980 - BAD LAKE
+GEO:43.944387;10.929450
+LOCATION:Via del Fornacione\, Le Fornaci\, Candeglia\, Pistoia\, Toscana\, 51100\, Italia
+DTSTART:20270117T150000Z
+SUMMARY:Allievi  - Girone C / Giornata 1 - GENOVA HOCKEY 1980 - BAD LAKE
+UID:d26093b3-06a2-43ab-b903-1bd1385cdac5@d260.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Allievi  - Girone C / Giornata 3\nGara 299\nPalazinola - Via Antonio Brilla\, snc Savona\nBAD LAKE - GENOVA HOCKEY 1980
+GEO:44.282710;8.445407
+LOCATION:Via Antonio Brilla\, Zinola\, Savona\, Liguria\, 17047\, Italia
+DTSTART:20270207T090000Z
+SUMMARY:Allievi  - Girone C / Giornata 3 - BAD LAKE - GENOVA HOCKEY 1980
+UID:a6affb33-1213-4c72-aa7e-9d0de6628b6e@a6af.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allievi  - Girone C / Giornata 1\nGara 293\nPISTA DI PATTINAGGIO E PALESTRA FORNACI  - VIA DEL FORNACIONE\, 78 PISTOIA\nCUS PISA ASD - BAD LAKE
@@ -47,6 +47,6 @@ GEO:43.944387;10.929450
 LOCATION:Via del Fornacione\, Le Fornaci\, Candeglia\, Pistoia\, Toscana\, 51100\, Italia
 DTSTART:20270117T110000Z
 SUMMARY:Allievi  - Girone C / Giornata 1 - CUS PISA ASD - BAD LAKE
-UID:9ed9807b-2c66-4620-a1d2-af5091ae5564@9ed9.org
+UID:59463815-c7c9-4629-b324-b11be19da8f0@5946.org
 END:VEVENT
 END:VCALENDAR
