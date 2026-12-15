@@ -193,12 +193,12 @@ Geo: Geo(latitude=39.2036883, longitude=9.1344264)
 
 Gara: 34
 
-Campo: AMSICORA 
+Campo: IMPIANTO SPORTIVO POLIVALENTE PALESTRA A 
 
-Indirizzo Campo:  VIA DEI SALINIERI, 1, 23 - CAGLIARI
+Indirizzo Campo:  VIA DEGLI SPORT - CAGLIARI
 
-Location: 1, Via dei Salinieri, Monte Mixi, Casteddu/Cagliari, Sardigna/Sardegna, 09126, Italia
-Geo: Geo(latitude=39.204954, longitude=9.1401682)
+Location: Via degli Sport, Monte Mixi, Casteddu/Cagliari, Sardigna/Sardegna, 09126, Italia
+Geo: Geo(latitude=39.2036883, longitude=9.1344264)
 
 
 ## Dom 10/01/2027 12.00
@@ -207,12 +207,12 @@ Geo: Geo(latitude=39.204954, longitude=9.1401682)
 
 Gara: 35
 
-Campo: AMSICORA 
+Campo: IMPIANTO SPORTIVO POLIVALENTE PALESTRA A 
 
-Indirizzo Campo:  VIA DEI SALINIERI, 1, 23 - CAGLIARI
+Indirizzo Campo:  VIA DEGLI SPORT - CAGLIARI
 
-Location: 1, Via dei Salinieri, Monte Mixi, Casteddu/Cagliari, Sardigna/Sardegna, 09126, Italia
-Geo: Geo(latitude=39.204954, longitude=9.1401682)
+Location: Via degli Sport, Monte Mixi, Casteddu/Cagliari, Sardigna/Sardegna, 09126, Italia
+Geo: Geo(latitude=39.2036883, longitude=9.1344264)
 
 
 ## Dom 10/01/2027 13.00

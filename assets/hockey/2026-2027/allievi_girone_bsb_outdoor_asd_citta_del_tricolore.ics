@@ -2,20 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Allievi - OUTDOOR  - Girone B2 / Giornata 3\nGara 417\nHOCKEY STADIUM ANDREA BRUSCHI - VIA PER MONTAGNANA\, 330 MONTAGNANA (pT)\nGRUPPO EGS H. PISTOIA - ASD CITTA' DEL TRICOLORE
-GEO:43.950983;10.829288
-LOCATION:Via per Montagnana\, Montagnana\, Marliana\, Pistoia\, Toscana\, 51130\, Italia
-DTSTART:20261101T100000Z
-SUMMARY:Allievi - OUTDOOR  - Girone B2 / Giornata 3 - GRUPPO EGS H. PISTOIA - ASD CITTA' DEL TRICOLORE
-UID:c933affe-fd5c-4d36-8ec9-beaf5d3588e7@c933.org
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Allievi - OUTDOOR  - Girone B2 / Giornata 4\nGara 419\nA. GIATTI - VIA NAPOLEONICA\, 87 BONDENO\nHOCKEY CLUB BONDENO - ASD CITTA' DEL TRICOLORE
 GEO:44.880264;11.425681
 LOCATION:87\, Via Napoleonica\, Schiavona\, Ospitale\, Bondeno\, Unione Alto Ferrarese\, Ferrara\, Emilia-Romagna\, 44012\, Italia
 DTSTART:20270321T120000Z
 SUMMARY:Allievi - OUTDOOR  - Girone B2 / Giornata 4 - HOCKEY CLUB BONDENO - ASD CITTA' DEL TRICOLORE
-UID:d0c15ac2-40b4-4f89-b8bb-6da1642f4cea@d0c1.org
+UID:4a4ac273-3592-4113-a1e1-6ad4bad0dde0@4a4a.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allievi - OUTDOOR  - Girone B2 / Giornata 5\nGara 420\ncampo hockey s. farinazzo - VIA CAMPOLONGO\, 17 CASALE DI SCODOSIA\nCSP SAN GIORGIO - ASD CITTA' DEL TRICOLORE
@@ -23,7 +15,7 @@ GEO:45.190295;11.468640
 LOCATION:Via Campolongo\, Casale di Scodosia\, Padova\, Veneto\, 35040\, Italia
 DTSTART:20270411T090000Z
 SUMMARY:Allievi - OUTDOOR  - Girone B2 / Giornata 5 - CSP SAN GIORGIO - ASD CITTA' DEL TRICOLORE
-UID:dfc01e85-ed55-4c14-b0b8-5a144ff8fe6c@dfc0.org
+UID:ebf21605-62bd-4013-b2ee-fc5de88b1745@ebf2.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allievi - OUTDOOR  - Girone B2 / Giornata 2\nGara 414\nSport Arena - Via Avvenire Paterlini\, snc Reggio nell'Emilia\nASD CITTA' DEL TRICOLORE - CSP SAN GIORGIO\n\nRisultato: 5-2
@@ -31,7 +23,7 @@ GEO:44.708262;10.635422
 LOCATION:Via Avvenire Paterlini\, Tribunale\, San Paolo Tribunale\, Reggio Emilia\, Reggio nell'Emilia\, Emilia-Romagna\, 42121\, Italia
 DTSTART:20261025T100000Z
 SUMMARY:Allievi - OUTDOOR  - Girone B2 / Giornata 2 - ASD CITTA' DEL TRICOLORE - CSP SAN GIORGIO
-UID:6dd7e0dd-25f3-4c2d-81f3-a9e37d681307@6dd7.org
+UID:0699a249-ffec-4aac-9195-855b0c6b0d63@0699.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allievi - OUTDOOR  - Girone B2 / Giornata 6\nGara 423\nBalestri e Gambini - Via Avvenire Paterlini\, 2 Reggio nell'Emilia\nASD CITTA' DEL TRICOLORE - GRUPPO EGS H. PISTOIA
@@ -39,7 +31,15 @@ GEO:44.708258;10.636489
 LOCATION:2a\, Via Avvenire Paterlini\, Tribunale\, San Paolo Tribunale\, Reggio Emilia\, Reggio nell'Emilia\, Emilia-Romagna\, 42121\, Italia
 DTSTART:20270425T110000Z
 SUMMARY:Allievi - OUTDOOR  - Girone B2 / Giornata 6 - ASD CITTA' DEL TRICOLORE - GRUPPO EGS H. PISTOIA
-UID:96c5fa8a-ae68-4932-91ce-c12160e8b17f@96c5.org
+UID:d97f5d0e-0b21-4188-8122-a6a38171f24f@d97f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Allievi - OUTDOOR  - Girone B2 / Giornata 3\nGara 417\nHOCKEY STADIUM ANDREA BRUSCHI - VIA PER MONTAGNANA\, 330 MONTAGNANA (pT)\nGRUPPO EGS H. PISTOIA - ASD CITTA' DEL TRICOLORE
+GEO:43.950983;10.829288
+LOCATION:Via per Montagnana\, Montagnana\, Marliana\, Pistoia\, Toscana\, 51130\, Italia
+DTSTART:20261101T100000Z
+SUMMARY:Allievi - OUTDOOR  - Girone B2 / Giornata 3 - GRUPPO EGS H. PISTOIA - ASD CITTA' DEL TRICOLORE
+UID:24b10f2d-99a4-47df-b6b5-1d217f44d9dc@24b1.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allievi - OUTDOOR  - Girone B2 / Giornata 1\nGara 413\nCP BARCA - Bologna - VIA SANZIO\, 8\, 2 Bologna\nASD CITTA' DEL TRICOLORE - HOCKEY CLUB BONDENO\n\nRisultato: 0-25
@@ -47,6 +47,6 @@ GEO:44.494706;11.280302
 LOCATION:8\, Via Raffaello Sanzio\, Barca\, Borgo Panigale-Reno\, Casteldebole\, Bologna\, Emilia-Romagna\, 40133\, Italia
 DTSTART:20261018T133000Z
 SUMMARY:Allievi - OUTDOOR  - Girone B2 / Giornata 1 - ASD CITTA' DEL TRICOLORE - HOCKEY CLUB BONDENO
-UID:1f3dacd4-5a15-470e-aa55-f1f8536be90b@1f3d.org
+UID:e3f4568e-ce10-4e96-a322-6a07be001d1a@e3f4.org
 END:VEVENT
 END:VCALENDAR
