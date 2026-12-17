@@ -44,6 +44,8 @@ Geo: Geo(latitude=39.2351856, longitude=9.1394085)
 
 <strong>A.S.D. POLISPORTIVA  JUVENILIA - S.G. AMSICORA ASD</strong>
 
+**Risultato: 12-1**
+
 Gara: 1057
 
 Campo: Comunale Uras 

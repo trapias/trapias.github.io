@@ -228,6 +228,20 @@ Geo: Geo(latitude=42.0432315, longitude=13.437583)
 
 ## Dom 13/06/2027 11.00
 
+<strong>CSP SAN GIORGIO - SQUADRA JOLLY</strong>
+
+Gara: 1203
+
+Campo: campo hockey s. farinazzo 
+
+Indirizzo Campo:  VIA CAMPOLONGO, 17 - CASALE DI SCODOSIA
+
+Location: Via Campolongo, Casale di Scodosia, Padova, Veneto, 35040, Italia
+Geo: Geo(latitude=45.1902954, longitude=11.4686403)
+
+
+## Dom 13/06/2027 11.00
+
 <strong>ASD ADIGE UHC - SQUADRA JOLLY</strong>
 
 Gara: 11200
@@ -266,20 +280,6 @@ Indirizzo Campo:  Viale dello sport, 7 - Grantorto
 
 Location: Viale dello Sport, Grantorto, Padova, Veneto, 35010, Italia
 Geo: Geo(latitude=45.6015809, longitude=11.7339885)
-
-
-## Dom 13/06/2027 11.00
-
-<strong>CSP SAN GIORGIO - SQUADRA JOLLY</strong>
-
-Gara: 11203
-
-Campo: campo hockey s. farinazzo 
-
-Indirizzo Campo:  VIA CAMPOLONGO, 17 - CASALE DI SCODOSIA
-
-Location: Via Campolongo, Casale di Scodosia, Padova, Veneto, 35040, Italia
-Geo: Geo(latitude=45.1902954, longitude=11.4686403)
 
 
 ## Dom 13/06/2027 11.00
