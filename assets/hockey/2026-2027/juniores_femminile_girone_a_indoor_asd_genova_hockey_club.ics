@@ -2,20 +2,20 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Juniores Femminile  - Girone A / Giornata 2\nGara 142\nPALESTRA TORRAZZA - VIA TORRAZZA PIEMONTE\, 14 TORINO\nHF LORENZONI - ASD GENOVA HOCKEY CLUB\n\nRisultato: 2-1
-GEO:45.016586;7.656535
-LOCATION:14\, Via Torrazza Piemonte\, Basse di Mirafiori\, Circoscrizione 2\, Torino\, Piemonte\, 10127\, Italia
-DTSTART:20261213T150000Z
-SUMMARY:Juniores Femminile  - Girone A / Giornata 2 - HF LORENZONI - ASD GENOVA HOCKEY CLUB
-UID:4c2ab4e6-b940-4fe8-8151-14ba9f1e6c9a@4c2a.org
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Juniores Femminile  - Girone A / Giornata 3\nGara 150\nPALESTRA TORRAZZA - VIA TORRAZZA PIEMONTE\, 14 TORINO\nASD GENOVA HOCKEY CLUB - ASD SUPERBA HC
 GEO:45.016586;7.656535
 LOCATION:14\, Via Torrazza Piemonte\, Basse di Mirafiori\, Circoscrizione 2\, Torino\, Piemonte\, 10127\, Italia
 DTSTART:20270117T130000Z
 SUMMARY:Juniores Femminile  - Girone A / Giornata 3 - ASD GENOVA HOCKEY CLUB - ASD SUPERBA HC
-UID:ef40f8dc-d799-4db7-9945-c9b07737ca55@ef40.org
+UID:81fec1f4-7b17-497e-9a46-e9a9e881f33b@81fe.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Juniores Femminile  - Girone A / Giornata 2\nGara 142\nPALESTRA TORRAZZA - VIA TORRAZZA PIEMONTE\, 14 TORINO\nHF LORENZONI - ASD GENOVA HOCKEY CLUB\n\nRisultato: 2-1
+GEO:45.016586;7.656535
+LOCATION:14\, Via Torrazza Piemonte\, Basse di Mirafiori\, Circoscrizione 2\, Torino\, Piemonte\, 10127\, Italia
+DTSTART:20261213T150000Z
+SUMMARY:Juniores Femminile  - Girone A / Giornata 2 - HF LORENZONI - ASD GENOVA HOCKEY CLUB
+UID:91552919-b2e3-4993-b596-32f2aa8ee075@9155.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Juniores Femminile  - Girone A / Giornata 1\nGara 139\nPALAZZETTO DELL SPORT - Viale Risorgimento\, 31 BRA\nASD GENOVA HOCKEY CLUB - HF GENOVA 1980\n\nRisultato: 3-3
@@ -23,15 +23,7 @@ GEO:44.699029;7.842090
 LOCATION:Viale Risorgimento\, Bescurone\, Bra\, Cuneo\, Piemonte\, 12042\, Italia
 DTSTART:20261206T130000Z
 SUMMARY:Juniores Femminile  - Girone A / Giornata 1 - ASD GENOVA HOCKEY CLUB - HF GENOVA 1980
-UID:7eece9a3-a767-4dc5-a0c9-a2447645f66e@7eec.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Juniores Femminile  - Girone A / Giornata 1\nGara 137\nPALAZZETTO DELL SPORT - Viale Risorgimento\, 31 BRA\nHOCKEY PRATO VALCHISONE FEMMINILE - ASD GENOVA HOCKEY CLUB\n\nRisultato: 1-4
-GEO:44.699029;7.842090
-LOCATION:Viale Risorgimento\, Bescurone\, Bra\, Cuneo\, Piemonte\, 12042\, Italia
-DTSTART:20261206T090000Z
-SUMMARY:Juniores Femminile  - Girone A / Giornata 1 - HOCKEY PRATO VALCHISONE FEMMINILE - ASD GENOVA HOCKEY CLUB
-UID:a1bdc9f4-b4e0-48d0-9ad4-5dcfda0a4161@a1bd.org
+UID:5e00a840-02dd-4a57-bdb4-66e55a3dfaff@5e00.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Juniores Femminile  - Girone A / Giornata 3\nGara 148\nPALESTRA TORRAZZA - VIA TORRAZZA PIEMONTE\, 14 TORINO\nCUS TORINO - ASD GENOVA HOCKEY CLUB
@@ -39,6 +31,14 @@ GEO:45.016586;7.656535
 LOCATION:14\, Via Torrazza Piemonte\, Basse di Mirafiori\, Circoscrizione 2\, Torino\, Piemonte\, 10127\, Italia
 DTSTART:20270117T110000Z
 SUMMARY:Juniores Femminile  - Girone A / Giornata 3 - CUS TORINO - ASD GENOVA HOCKEY CLUB
-UID:00ab710e-bbf4-4186-9781-c2e1d5afcf4d@00ab.org
+UID:1e97d05e-6807-473f-b9c4-aed371758a8e@1e97.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Juniores Femminile  - Girone A / Giornata 1\nGara 137\nPALAZZETTO DELL SPORT - Viale Risorgimento\, 31 BRA\nHOCKEY PRATO VALCHISONE FEMMINILE - ASD GENOVA HOCKEY CLUB\n\nRisultato: 1-4
+GEO:44.699029;7.842090
+LOCATION:Viale Risorgimento\, Bescurone\, Bra\, Cuneo\, Piemonte\, 12042\, Italia
+DTSTART:20261206T090000Z
+SUMMARY:Juniores Femminile  - Girone A / Giornata 1 - HOCKEY PRATO VALCHISONE FEMMINILE - ASD GENOVA HOCKEY CLUB
+UID:7f2c8dac-9c7d-4b43-bef3-0f63212b42f8@7f2c.org
 END:VEVENT
 END:VCALENDAR

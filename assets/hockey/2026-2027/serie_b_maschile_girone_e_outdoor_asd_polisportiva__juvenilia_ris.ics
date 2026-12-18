@@ -2,28 +2,20 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Serie B Maschile - OUTDOOR - Girone E / Giornata 1\nGara 1040\nComunale Uras - VIA S. EMILIANO\, snc Uras\nA.S.D. POLISPORTIVA  JUVENILIA RIS. - MENHIR H.C.\n\nRisultato: 2-4
-GEO:39.694117;8.702129
-LOCATION:Via San Emiliano\, Uras\, Aristanis/Oristano\, Sardigna/Sardegna\, 09099\, Italia
-DTSTART:20261115T100000Z
-SUMMARY:Serie B Maschile - OUTDOOR - Girone E / Giornata 1 - A.S.D. POLISPORTIVA  JUVENILIA RIS. - MENHIR H.C.
-UID:bb3af194-792c-45ce-abf1-c75b418e80f7@bb3a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Serie B Maschile - OUTDOOR - Girone E / Giornata 2\nGara 1043\nComunale Uras - VIA S. EMILIANO\, snc Uras\nA.S.D. POLISPORTIVA  JUVENILIA RIS. - S.G. AMSICORA ASD
-GEO:39.694117;8.702129
-LOCATION:Via San Emiliano\, Uras\, Aristanis/Oristano\, Sardigna/Sardegna\, 09099\, Italia
-DTSTART:20270221T100000Z
-SUMMARY:Serie B Maschile - OUTDOOR - Girone E / Giornata 2 - A.S.D. POLISPORTIVA  JUVENILIA RIS. - S.G. AMSICORA ASD
-UID:3238aa19-e64a-4de2-9d42-facea340dc65@3238.org
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Serie B Maschile - OUTDOOR - Girone E / Giornata 5\nGara 1052\nComunale Uras - VIA S. EMILIANO\, snc Uras\nCUS CAGLIARI - A.S.D. POLISPORTIVA  JUVENILIA RIS.
 GEO:39.694117;8.702129
 LOCATION:Via San Emiliano\, Uras\, Aristanis/Oristano\, Sardigna/Sardegna\, 09099\, Italia
 DTSTART:20270131T100000Z
 SUMMARY:Serie B Maschile - OUTDOOR - Girone E / Giornata 5 - CUS CAGLIARI - A.S.D. POLISPORTIVA  JUVENILIA RIS.
-UID:9d83e66a-714c-4851-8116-c746cc612c88@9d83.org
+UID:98cb6e1e-762f-40db-b1b3-a9765243179d@98cb.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Serie B Maschile - OUTDOOR - Girone E / Giornata 1\nGara 1040\nComunale Uras - VIA S. EMILIANO\, snc Uras\nA.S.D. POLISPORTIVA  JUVENILIA RIS. - MENHIR H.C.\n\nRisultato: 2-4
+GEO:39.694117;8.702129
+LOCATION:Via San Emiliano\, Uras\, Aristanis/Oristano\, Sardigna/Sardegna\, 09099\, Italia
+DTSTART:20261115T100000Z
+SUMMARY:Serie B Maschile - OUTDOOR - Girone E / Giornata 1 - A.S.D. POLISPORTIVA  JUVENILIA RIS. - MENHIR H.C.
+UID:a09e64b9-e391-4ad7-9453-6425938b6bdd@a09e.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Serie B Maschile - OUTDOOR - Girone E / Giornata 3\nGara 1046\nA. Maxia - VIALE MARCONI\, KM 5.400 Cagliari\nPOLISPORTIVA FERRINI CAGLIARI - A.S.D. POLISPORTIVA  JUVENILIA RIS.
@@ -31,7 +23,15 @@ GEO:39.235186;9.139409
 LOCATION:Via Guglielmo Marconi\, Terramàini - Is Bingias\, Genneruxi\, Casteddu/Cagliari\, Sardigna/Sardegna\, 09131\, Italia
 DTSTART:20270110T100000Z
 SUMMARY:Serie B Maschile - OUTDOOR - Girone E / Giornata 3 - POLISPORTIVA FERRINI CAGLIARI - A.S.D. POLISPORTIVA  JUVENILIA RIS.
-UID:be15a634-dacf-4450-8586-ecdff3d069e9@be15.org
+UID:74fd0e2f-e06d-4220-b164-764f0a4fdce6@74fd.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Serie B Maschile - OUTDOOR - Girone E / Giornata 2\nGara 1043\nComunale Uras - VIA S. EMILIANO\, snc Uras\nA.S.D. POLISPORTIVA  JUVENILIA RIS. - S.G. AMSICORA ASD
+GEO:39.694117;8.702129
+LOCATION:Via San Emiliano\, Uras\, Aristanis/Oristano\, Sardigna/Sardegna\, 09099\, Italia
+DTSTART:20270221T100000Z
+SUMMARY:Serie B Maschile - OUTDOOR - Girone E / Giornata 2 - A.S.D. POLISPORTIVA  JUVENILIA RIS. - S.G. AMSICORA ASD
+UID:686b87c5-2981-41df-9956-a5adacef2249@686b.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Serie B Maschile - OUTDOOR - Girone E / Giornata 4\nGara 1049\nAMSICORA - VIA DEI SALINIERI\, 1\, 23 CAGLIARI\nASS ASD AMATORI HOCKEY - A.S.D. POLISPORTIVA  JUVENILIA RIS.
@@ -39,6 +39,6 @@ GEO:39.204954;9.140168
 LOCATION:1\, Via dei Salinieri\, Monte Mixi\, Casteddu/Cagliari\, Sardigna/Sardegna\, 09126\, Italia
 DTSTART:20270307T100000Z
 SUMMARY:Serie B Maschile - OUTDOOR - Girone E / Giornata 4 - ASS ASD AMATORI HOCKEY - A.S.D. POLISPORTIVA  JUVENILIA RIS.
-UID:57fec352-472c-45c5-af7b-20e3a4312cd9@57fe.org
+UID:314a3802-3c7d-43e6-b3e9-3689b0b3a804@314a.org
 END:VEVENT
 END:VCALENDAR

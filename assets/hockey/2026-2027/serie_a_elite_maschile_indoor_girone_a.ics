@@ -2,28 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Serie A Elite Maschile - Indoor  - Girone A / Giornata 1\nGara 9\nCENTRO S. COMUNALE - Castello D'Agogna - VIA MILANO\, 65 Castello d'Agogna\nA.S.D. S.H. PAOLO BONOMI - HOCKEY SU PRATO VALCHISONE\n\nRisultato: 2-5
+DESCRIPTION:Serie A Elite Maschile - Indoor  - Girone A / Giornata 1\nGara 2\nCENTRO S. COMUNALE - Castello D'Agogna - VIA MILANO\, 65 Castello d'Agogna\nHOCKEY SU PRATO VALCHISONE - LAZIO HOCKEY\n\nRisultato: 7-2
 GEO:45.240416;8.698198
 LOCATION:Via Milano\, Castello d'Agogna\, Pavia\, Lombardia\, 27036\, Italia
-DTSTART:20261213T110000Z
-SUMMARY:Serie A Elite Maschile - Indoor  - Girone A / Giornata 1 - A.S.D. S.H. PAOLO BONOMI - HOCKEY SU PRATO VALCHISONE
-UID:faa97ee6-34cf-4438-9c2c-427e61772089@faa9.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Serie A Elite Maschile - Indoor  - Girone A / Giornata 2\nGara 19\nCENTRO S. COMUNALE - Castello D'Agogna - VIA MILANO\, 65 Castello d'Agogna\nHOCKEY SU PRATO VALCHISONE - A.S.D. S.H. PAOLO BONOMI
-GEO:45.240416;8.698198
-LOCATION:Via Milano\, Castello d'Agogna\, Pavia\, Lombardia\, 27036\, Italia
-DTSTART:20270117T110000Z
-SUMMARY:Serie A Elite Maschile - Indoor  - Girone A / Giornata 2 - HOCKEY SU PRATO VALCHISONE - A.S.D. S.H. PAOLO BONOMI
-UID:0cc08933-09dc-4ca6-9a9c-db8a4907f07c@0cc0.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Serie A Elite Maschile - Indoor  - Girone A / Giornata 2\nGara 17\nCENTRO S. COMUNALE - Castello D'Agogna - VIA MILANO\, 65 Castello d'Agogna\nHOCKEY CLUB BRA - HOCKEY SU PRATO VALCHISONE
-GEO:45.240416;8.698198
-LOCATION:Via Milano\, Castello d'Agogna\, Pavia\, Lombardia\, 27036\, Italia
-DTSTART:20270117T090000Z
-SUMMARY:Serie A Elite Maschile - Indoor  - Girone A / Giornata 2 - HOCKEY CLUB BRA - HOCKEY SU PRATO VALCHISONE
-UID:05189425-1e48-4b49-acdd-4929124b7226@0518.org
+DTSTART:20261212T143000Z
+SUMMARY:Serie A Elite Maschile - Indoor  - Girone A / Giornata 1 - HOCKEY SU PRATO VALCHISONE - LAZIO HOCKEY
+UID:6be7a329-944b-437d-86d1-e795f8161260@6be7.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Serie A Elite Maschile - Indoor  - Girone A / Giornata 1\nGara 7\nCENTRO S. COMUNALE - Castello D'Agogna - VIA MILANO\, 65 Castello d'Agogna\nHOCKEY SU PRATO VALCHISONE - HOCKEY CLUB BRA\n\nRisultato: 4-4
@@ -31,7 +15,23 @@ GEO:45.240416;8.698198
 LOCATION:Via Milano\, Castello d'Agogna\, Pavia\, Lombardia\, 27036\, Italia
 DTSTART:20261213T090000Z
 SUMMARY:Serie A Elite Maschile - Indoor  - Girone A / Giornata 1 - HOCKEY SU PRATO VALCHISONE - HOCKEY CLUB BRA
-UID:733f8190-7c38-4a5c-8af0-d06c475f9f95@733f.org
+UID:059427fe-767c-4087-bf85-79b7a8053a66@0594.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Serie A Elite Maschile - Indoor  - Girone A / Giornata 2\nGara 19\nCENTRO S. COMUNALE - Castello D'Agogna - VIA MILANO\, 65 Castello d'Agogna\nHOCKEY SU PRATO VALCHISONE - A.S.D. S.H. PAOLO BONOMI
+GEO:45.240416;8.698198
+LOCATION:Via Milano\, Castello d'Agogna\, Pavia\, Lombardia\, 27036\, Italia
+DTSTART:20270117T110000Z
+SUMMARY:Serie A Elite Maschile - Indoor  - Girone A / Giornata 2 - HOCKEY SU PRATO VALCHISONE - A.S.D. S.H. PAOLO BONOMI
+UID:8c433d92-6597-44bf-9321-233cd89bb381@8c43.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Serie A Elite Maschile - Indoor  - Girone A / Giornata 1\nGara 9\nCENTRO S. COMUNALE - Castello D'Agogna - VIA MILANO\, 65 Castello d'Agogna\nA.S.D. S.H. PAOLO BONOMI - HOCKEY SU PRATO VALCHISONE\n\nRisultato: 2-5
+GEO:45.240416;8.698198
+LOCATION:Via Milano\, Castello d'Agogna\, Pavia\, Lombardia\, 27036\, Italia
+DTSTART:20261213T110000Z
+SUMMARY:Serie A Elite Maschile - Indoor  - Girone A / Giornata 1 - A.S.D. S.H. PAOLO BONOMI - HOCKEY SU PRATO VALCHISONE
+UID:0928208b-2795-4eac-acc0-564f3555782a@0928.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Serie A Elite Maschile - Indoor  - Girone A / Giornata 2\nGara 12\nCENTRO S. COMUNALE - Castello D'Agogna - VIA MILANO\, 65 Castello d'Agogna\nLAZIO HOCKEY - HOCKEY SU PRATO VALCHISONE
@@ -39,7 +39,7 @@ GEO:45.240416;8.698198
 LOCATION:Via Milano\, Castello d'Agogna\, Pavia\, Lombardia\, 27036\, Italia
 DTSTART:20270116T143000Z
 SUMMARY:Serie A Elite Maschile - Indoor  - Girone A / Giornata 2 - LAZIO HOCKEY - HOCKEY SU PRATO VALCHISONE
-UID:4100def4-9cb8-4754-960b-aafe7ac443e9@4100.org
+UID:8a65569a-777b-40f8-9d75-41c0c53ca05e@8a65.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Serie A Elite Maschile - Indoor  - Girone A / Giornata 2\nGara 15\nCENTRO S. COMUNALE - Castello D'Agogna - VIA MILANO\, 65 Castello d'Agogna\nHOCKEY SU PRATO VALCHISONE - CUS PISA ASD
@@ -47,7 +47,7 @@ GEO:45.240416;8.698198
 LOCATION:Via Milano\, Castello d'Agogna\, Pavia\, Lombardia\, 27036\, Italia
 DTSTART:20270116T173000Z
 SUMMARY:Serie A Elite Maschile - Indoor  - Girone A / Giornata 2 - HOCKEY SU PRATO VALCHISONE - CUS PISA ASD
-UID:1db9bacb-a8ae-4380-8c54-42c04dbbc01e@1db9.org
+UID:286f3b57-87e6-4654-9fc4-ebabaa9891ee@286f.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Serie A Elite Maschile - Indoor  - Girone A / Giornata 1\nGara 5\nCENTRO S. COMUNALE - Castello D'Agogna - VIA MILANO\, 65 Castello d'Agogna\nCUS PISA ASD - HOCKEY SU PRATO VALCHISONE\n\nRisultato: 0-6
@@ -55,14 +55,14 @@ GEO:45.240416;8.698198
 LOCATION:Via Milano\, Castello d'Agogna\, Pavia\, Lombardia\, 27036\, Italia
 DTSTART:20261212T173000Z
 SUMMARY:Serie A Elite Maschile - Indoor  - Girone A / Giornata 1 - CUS PISA ASD - HOCKEY SU PRATO VALCHISONE
-UID:c94bc4c2-c9ba-492d-a25b-c0fd88cba1f2@c94b.org
+UID:a9a9748d-2df5-4f27-89e9-fa970b84dde0@a9a9.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Serie A Elite Maschile - Indoor  - Girone A / Giornata 1\nGara 2\nCENTRO S. COMUNALE - Castello D'Agogna - VIA MILANO\, 65 Castello d'Agogna\nHOCKEY SU PRATO VALCHISONE - LAZIO HOCKEY\n\nRisultato: 7-2
+DESCRIPTION:Serie A Elite Maschile - Indoor  - Girone A / Giornata 2\nGara 17\nCENTRO S. COMUNALE - Castello D'Agogna - VIA MILANO\, 65 Castello d'Agogna\nHOCKEY CLUB BRA - HOCKEY SU PRATO VALCHISONE
 GEO:45.240416;8.698198
 LOCATION:Via Milano\, Castello d'Agogna\, Pavia\, Lombardia\, 27036\, Italia
-DTSTART:20261212T143000Z
-SUMMARY:Serie A Elite Maschile - Indoor  - Girone A / Giornata 1 - HOCKEY SU PRATO VALCHISONE - LAZIO HOCKEY
-UID:e3fecddd-f8d7-4755-b902-afcc221f6b88@e3fe.org
+DTSTART:20270117T090000Z
+SUMMARY:Serie A Elite Maschile - Indoor  - Girone A / Giornata 2 - HOCKEY CLUB BRA - HOCKEY SU PRATO VALCHISONE
+UID:9ac0138e-1e6e-4abb-81a2-9cc21b34cb6e@9ac0.org
 END:VEVENT
 END:VCALENDAR
