@@ -6,6 +6,8 @@
 
 <strong>A.S.D. H.C. NOVARA OLD BLACK - ASD CERNUSCO FIELD HOCKEY</strong>
 
+**Risultato: 1-4**
+
 Gara: 304
 
 Campo: CENTRO S. COMUNALE 
@@ -19,6 +21,8 @@ Geo: Geo(latitude=45.2404163, longitude=8.6981976)
 ## Sab 19/12/2026 10.30
 
 <strong>H. TORINO - SCUOLA HOCKEY SILVANA UGHETTO</strong>
+
+**Risultato: 4-3**
 
 Gara: 305
 
@@ -34,6 +38,8 @@ Geo: Geo(latitude=45.2404163, longitude=8.6981976)
 
 <strong>A.S.D. H.C. NOVARA OLD BLACK - H. TORINO</strong>
 
+**Risultato: 3-5**
+
 Gara: 306
 
 Campo: CENTRO S. COMUNALE 
@@ -47,6 +53,8 @@ Geo: Geo(latitude=45.2404163, longitude=8.6981976)
 ## Sab 19/12/2026 12.50
 
 <strong>SCUOLA HOCKEY SILVANA UGHETTO - ASD CERNUSCO FIELD HOCKEY</strong>
+
+**Risultato: 0-9**
 
 Gara: 307
 

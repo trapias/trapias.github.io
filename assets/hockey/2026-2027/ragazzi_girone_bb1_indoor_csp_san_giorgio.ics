@@ -2,20 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Ragazzi  - Girone BB1 / Giornata 1\nGara 423\nComunale Mori - Via Lomba\, 23 Mori\nCSP SAN GIORGIO - POLISPORTIVA CAMELOT\n\nRisultato: 3-1
-GEO:45.851210;10.986574
-LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
-DTSTART:20261213T100000Z
-SUMMARY:Ragazzi  - Girone BB1 / Giornata 1 - CSP SAN GIORGIO - POLISPORTIVA CAMELOT
-UID:febbecec-825f-4211-9e4e-4fbe1221d7e1@febb.org
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Ragazzi  - Girone BB1 / Giornata 2\nGara 431\npalestra tresto di ospedaletto euganeo - via filippi nuova\, 1 Ospedaletto Euganeo\nCSP SAN GIORGIO - HOCKEY CLUB RIVA
 GEO:45.215044;11.606644
 LOCATION:Via Filippi Nuova\, Tresto\, Ospedaletto Euganeo\, Padova\, Veneto\, 35045\, Italia
 DTSTART:20270106T123000Z
 SUMMARY:Ragazzi  - Girone BB1 / Giornata 2 - CSP SAN GIORGIO - HOCKEY CLUB RIVA
-UID:7bb3c095-4574-4174-afa2-9f1bcfe2be4d@7bb3.org
+UID:8be066f2-7198-41c4-b4a6-f6643ce9c707@8be0.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Ragazzi  - Girone BB1 / Giornata 1\nGara 427\nComunale Mori - Via Lomba\, 23 Mori\nASD ADIGE UHC - CSP SAN GIORGIO\n\nRisultato: 1-8
@@ -23,15 +15,15 @@ GEO:45.851210;10.986574
 LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
 DTSTART:20261213T150000Z
 SUMMARY:Ragazzi  - Girone BB1 / Giornata 1 - ASD ADIGE UHC - CSP SAN GIORGIO
-UID:ff2a332f-53b0-40a9-8af8-0e64473e4933@ff2a.org
+UID:c4944068-069b-4d5a-b6e4-db9f3299f030@c494.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Ragazzi  - Girone BB1 / Giornata 1\nGara 425\nComunale Mori - Via Lomba\, 23 Mori\nCSP SAN GIORGIO - HOCKEY CLUB RIVA\n\nRisultato: 3-3
+DESCRIPTION:Ragazzi  - Girone BB1 / Giornata 1\nGara 423\nComunale Mori - Via Lomba\, 23 Mori\nCSP SAN GIORGIO - POLISPORTIVA CAMELOT\n\nRisultato: 3-1
 GEO:45.851210;10.986574
 LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
-DTSTART:20261213T123000Z
-SUMMARY:Ragazzi  - Girone BB1 / Giornata 1 - CSP SAN GIORGIO - HOCKEY CLUB RIVA
-UID:fc4496f3-b38a-491e-86c4-abf66c48b981@fc44.org
+DTSTART:20261213T100000Z
+SUMMARY:Ragazzi  - Girone BB1 / Giornata 1 - CSP SAN GIORGIO - POLISPORTIVA CAMELOT
+UID:c59e9790-ae11-4624-b9af-1f3b50d26c71@c59e.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Ragazzi  - Girone BB1 / Giornata 2\nGara 432\npalestra tresto di ospedaletto euganeo - via filippi nuova\, 1 Ospedaletto Euganeo\nCSP SAN GIORGIO - ASD ADIGE UHC
@@ -39,7 +31,15 @@ GEO:45.215044;11.606644
 LOCATION:Via Filippi Nuova\, Tresto\, Ospedaletto Euganeo\, Padova\, Veneto\, 35045\, Italia
 DTSTART:20270106T140000Z
 SUMMARY:Ragazzi  - Girone BB1 / Giornata 2 - CSP SAN GIORGIO - ASD ADIGE UHC
-UID:b40d28b4-ad1c-49d9-9424-22856a759114@b40d.org
+UID:67b205ff-879d-4c3c-97b1-2546ca40dd06@67b2.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Ragazzi  - Girone BB1 / Giornata 1\nGara 425\nComunale Mori - Via Lomba\, 23 Mori\nCSP SAN GIORGIO - HOCKEY CLUB RIVA\n\nRisultato: 3-3
+GEO:45.851210;10.986574
+LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
+DTSTART:20261213T123000Z
+SUMMARY:Ragazzi  - Girone BB1 / Giornata 1 - CSP SAN GIORGIO - HOCKEY CLUB RIVA
+UID:dfa8375a-d0e2-46c0-afa3-f9534ddc6c5c@dfa8.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Ragazzi  - Girone BB1 / Giornata 2\nGara 428\npalestra tresto di ospedaletto euganeo - via filippi nuova\, 1 Ospedaletto Euganeo\nCSP SAN GIORGIO - POLISPORTIVA CAMELOT
@@ -47,6 +47,6 @@ GEO:45.215044;11.606644
 LOCATION:Via Filippi Nuova\, Tresto\, Ospedaletto Euganeo\, Padova\, Veneto\, 35045\, Italia
 DTSTART:20270106T090000Z
 SUMMARY:Ragazzi  - Girone BB1 / Giornata 2 - CSP SAN GIORGIO - POLISPORTIVA CAMELOT
-UID:710a4c9e-c852-4a94-bcc6-4b76acba2063@710a.org
+UID:752f3005-55c2-45f8-b468-e879702daa91@752f.org
 END:VEVENT
 END:VCALENDAR

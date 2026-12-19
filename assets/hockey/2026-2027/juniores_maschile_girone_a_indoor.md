@@ -80,6 +80,8 @@ Geo: Geo(latitude=44.6990294, longitude=7.8420903)
 
 <strong>HOCKEY SU PRATO VALCHISONE - SCUOLA HOCKEY INDER SINGH</strong>
 
+**Risultato: 4-2**
+
 Gara: 217
 
 Campo: PALESTRA TORRAZZA 
@@ -96,6 +98,8 @@ Geo: Geo(latitude=45.0165862, longitude=7.6565345)
 
 <strong>HCU RASSEMBLEMENT TORINO - USD MONCALVESE HOCKEY</strong>
 
+**Risultato: 3-1**
+
 Gara: 218
 
 Campo: PALESTRA TORRAZZA 
@@ -109,6 +113,8 @@ Geo: Geo(latitude=45.0165862, longitude=7.6565345)
 ## Sab 19/12/2026 16.00
 
 <strong>HCU RASSEMBLEMENT TORINO - SCUOLA HOCKEY INDER SINGH</strong>
+
+**Risultato: 3-0**
 
 Gara: 219
 
@@ -124,6 +130,8 @@ Geo: Geo(latitude=45.0165862, longitude=7.6565345)
 ## Sab 19/12/2026 17.00 ⭐
 
 <strong>USD MONCALVESE HOCKEY - HOCKEY SU PRATO VALCHISONE</strong>
+
+**Risultato: 4-3**
 
 Gara: 220
 

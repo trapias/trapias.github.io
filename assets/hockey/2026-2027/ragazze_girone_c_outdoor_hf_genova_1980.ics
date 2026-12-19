@@ -2,28 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Ragazze - OUTDOOR  - Girone C / Giornata 3\nGara 935\nCAMPO G.ARNALDI - VIA BARTOLOMEO BIANCO\, 2B Genova\nHF GENOVA 1980 - CUS PISA ASD\n\nRisultato: 0-6
-GEO:44.427741;8.919744
-LOCATION:2b\, Via Bartolomeo Bianco\, Lagaccio\, Centro Est\, Genova\, Liguria\, 16134\, Italia
-DTSTART:20261108T130000Z
-SUMMARY:Ragazze - OUTDOOR  - Girone C / Giornata 3 - HF GENOVA 1980 - CUS PISA ASD
-UID:c170d7eb-6f43-42a3-a5ed-fcf3b3b09a5c@c170.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Ragazze - OUTDOOR  - Girone C / Giornata 4\nGara 937\nCAMPO G.ARNALDI - VIA BARTOLOMEO BIANCO\, 2B Genova\nH.C. GENOVA - HF GENOVA 1980
-GEO:44.427741;8.919744
-LOCATION:2b\, Via Bartolomeo Bianco\, Lagaccio\, Centro Est\, Genova\, Liguria\, 16134\, Italia
-DTSTART:20270320T090000Z
-SUMMARY:Ragazze - OUTDOOR  - Girone C / Giornata 4 - H.C. GENOVA - HF GENOVA 1980
-UID:5ebea251-d3e8-4385-ad00-edd1cf3293e0@5ebe.org
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Ragazze - OUTDOOR  - Girone C / Giornata 2\nGara 932\nCAMPO G.ARNALDI - VIA BARTOLOMEO BIANCO\, 2B Genova\nHF GENOVA 1980 - SUPERBA\n\nRisultato: 1-7
 GEO:44.427741;8.919744
 LOCATION:2b\, Via Bartolomeo Bianco\, Lagaccio\, Centro Est\, Genova\, Liguria\, 16134\, Italia
 DTSTART:20261017T150000Z
 SUMMARY:Ragazze - OUTDOOR  - Girone C / Giornata 2 - HF GENOVA 1980 - SUPERBA
-UID:1613879b-3a75-4fab-858c-3bf9912803be@1613.org
+UID:9473b89d-5a0d-49bb-bf97-de3dc3d9cb6b@9473.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Ragazze - OUTDOOR  - Girone C / Giornata 5\nGara 938\nCAMPO G.ARNALDI - VIA BARTOLOMEO BIANCO\, 2B Genova\nSUPERBA - HF GENOVA 1980
@@ -31,7 +15,15 @@ GEO:44.427741;8.919744
 LOCATION:2b\, Via Bartolomeo Bianco\, Lagaccio\, Centro Est\, Genova\, Liguria\, 16134\, Italia
 DTSTART:20270410T080000Z
 SUMMARY:Ragazze - OUTDOOR  - Girone C / Giornata 5 - SUPERBA - HF GENOVA 1980
-UID:fcd27f7d-a4a3-4a5b-9e6c-38cf817318d3@fcd2.org
+UID:996d8db9-0452-4af1-8ac2-a0fb3463045b@996d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Ragazze - OUTDOOR  - Girone C / Giornata 4\nGara 937\nCAMPO G.ARNALDI - VIA BARTOLOMEO BIANCO\, 2B Genova\nH.C. GENOVA - HF GENOVA 1980
+GEO:44.427741;8.919744
+LOCATION:2b\, Via Bartolomeo Bianco\, Lagaccio\, Centro Est\, Genova\, Liguria\, 16134\, Italia
+DTSTART:20270320T090000Z
+SUMMARY:Ragazze - OUTDOOR  - Girone C / Giornata 4 - H.C. GENOVA - HF GENOVA 1980
+UID:04a21f8c-2077-44df-99fc-37d4ed35dcda@04a2.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Ragazze - OUTDOOR  - Girone C / Giornata 1\nGara 931\nCAMPO G.ARNALDI - VIA BARTOLOMEO BIANCO\, 2B Genova\nHF GENOVA 1980 - H.C. GENOVA\n\nRisultato: 3-1
@@ -39,7 +31,15 @@ GEO:44.427741;8.919744
 LOCATION:2b\, Via Bartolomeo Bianco\, Lagaccio\, Centro Est\, Genova\, Liguria\, 16134\, Italia
 DTSTART:20261031T173000Z
 SUMMARY:Ragazze - OUTDOOR  - Girone C / Giornata 1 - HF GENOVA 1980 - H.C. GENOVA
-UID:99b597cc-c0ad-46dd-a8c9-84cd74e85984@99b5.org
+UID:bf15ad81-260c-49e9-ad48-1e07bf99c7dc@bf15.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Ragazze - OUTDOOR  - Girone C / Giornata 3\nGara 935\nCAMPO G.ARNALDI - VIA BARTOLOMEO BIANCO\, 2B Genova\nHF GENOVA 1980 - CUS PISA ASD\n\nRisultato: 0-6
+GEO:44.427741;8.919744
+LOCATION:2b\, Via Bartolomeo Bianco\, Lagaccio\, Centro Est\, Genova\, Liguria\, 16134\, Italia
+DTSTART:20261108T130000Z
+SUMMARY:Ragazze - OUTDOOR  - Girone C / Giornata 3 - HF GENOVA 1980 - CUS PISA ASD
+UID:d28df0dd-3690-4c1e-80ba-a12a7b827a2d@d28d.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Ragazze - OUTDOOR  - Girone C / Giornata 6\nGara 941\nHOCKEY STADIUM ANDREA BRUSCHI - VIA PER MONTAGNANA\, 330 MONTAGNANA (pT)\nCUS PISA ASD - HF GENOVA 1980
@@ -47,6 +47,6 @@ GEO:43.950983;10.829288
 LOCATION:Via per Montagnana\, Montagnana\, Marliana\, Pistoia\, Toscana\, 51130\, Italia
 DTSTART:20270424T140000Z
 SUMMARY:Ragazze - OUTDOOR  - Girone C / Giornata 6 - CUS PISA ASD - HF GENOVA 1980
-UID:cffbf51e-4ed5-4680-b065-87010f337e6c@cffb.org
+UID:46f0e952-94a1-4004-ac93-dc0590aa8c57@46f0.org
 END:VEVENT
 END:VCALENDAR
