@@ -153,7 +153,7 @@ Geo: Geo(latitude=45.2404163, longitude=8.6981976)
 
 <strong>HC SAVONA - ASD GENOVA HOCKEY CLUB</strong>
 
-**Risultato: 6-41**
+**Risultato: 6-4**
 
 Gara: 160
 

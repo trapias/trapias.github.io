@@ -86,6 +86,8 @@ Geo: Geo(latitude=44.6990294, longitude=7.8420903)
 
 <strong>HF LORENZONI - CUS TORINO</strong>
 
+**Risultato: 3-4**
+
 Gara: 26
 
 Campo: PALAZZETTO DELL SPORT 
