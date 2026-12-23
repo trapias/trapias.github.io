@@ -73,6 +73,8 @@ Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 
 <strong>CUS BOLOGNA - ASD ADIGE UHC</strong>
 
+**Risultato: 3-3**
+
 Gara: 450
 
 Campo: PALARECORD CUS 
@@ -86,6 +88,8 @@ Geo: Geo(latitude=44.5131553, longitude=11.3970058)
 ## Dom 20/12/2026 13.00
 
 <strong>HOCKEY TEAM FEMMINILE BOLOGNA - A.R.FINCANTIERI A.S.D.</strong>
+
+**Risultato: 32-0**
 
 Gara: 451
 
@@ -101,6 +105,8 @@ Geo: Geo(latitude=44.5131553, longitude=11.3970058)
 
 <strong>HOCKEY TEAM FEMMINILE BOLOGNA - ASD ADIGE UHC</strong>
 
+**Risultato: 7-3**
+
 Gara: 452
 
 Campo: PALARECORD CUS 
@@ -114,6 +120,8 @@ Geo: Geo(latitude=44.5131553, longitude=11.3970058)
 ## Dom 20/12/2026 16.00
 
 <strong>CUS BOLOGNA - A.R.FINCANTIERI A.S.D.</strong>
+
+**Risultato: 31-0**
 
 Gara: 453
 

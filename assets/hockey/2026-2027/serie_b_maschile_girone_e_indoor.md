@@ -25,6 +25,8 @@ Geo: Geo(latitude=39.2289643, longitude=9.1111611)
 
 <strong>CUS CAGLIARI - MENIR H.C.</strong>
 
+**Risultato: 2-2**
+
 Gara: 499
 
 Campo: CAMPI SPORTIVI 'SA DUCHESSA' 

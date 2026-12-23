@@ -6,6 +6,8 @@
 
 <strong>HF GENOVA 1980 - ASD GENOVA HOCKEY CLUB</strong>
 
+**Risultato: 3-3**
+
 Gara: 101
 
 Campo: Palazinola 
@@ -19,6 +21,8 @@ Geo: Geo(latitude=44.2827104, longitude=8.4454069)
 ## Dom 20/12/2026 11.00
 
 <strong>ASD SUPERBA HC - CUS PISA ASD</strong>
+
+**Risultato: 3-8**
 
 Gara: 102
 
@@ -34,6 +38,8 @@ Geo: Geo(latitude=44.2827104, longitude=8.4454069)
 
 <strong>CUS PISA ASD - HF GENOVA 1980</strong>
 
+**Risultato: 5-2**
+
 Gara: 103
 
 Campo: Palazinola 
@@ -47,6 +53,8 @@ Geo: Geo(latitude=44.2827104, longitude=8.4454069)
 ## Dom 20/12/2026 14.00
 
 <strong>ASD SUPERBA HC - ASD GENOVA HOCKEY CLUB</strong>
+
+**Risultato: 4-4**
 
 Gara: 104
 

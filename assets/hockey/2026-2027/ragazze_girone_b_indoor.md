@@ -6,6 +6,8 @@
 
 <strong>ASD ADIGE UHC - CUS PADOVA ASD</strong>
 
+**Risultato: 7-1**
+
 Gara: 470
 
 Campo: Comunale Mori 
@@ -20,6 +22,8 @@ Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 
 <strong>ASD ADIGE UHC - HOCKEY CLUB BONDENO</strong>
 
+**Risultato: 2-1**
+
 Gara: 471
 
 Campo: Comunale Mori 
@@ -33,6 +37,8 @@ Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 ## Dom 20/12/2026 13.00
 
 <strong>HOCKEY CLUB BONDENO - CUS PADOVA ASD</strong>
+
+**Risultato: 6-1**
 
 Gara: 472
 

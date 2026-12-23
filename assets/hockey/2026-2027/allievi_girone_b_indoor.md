@@ -6,6 +6,8 @@
 
 <strong>HOCKEY CLUB BONDENO - CSP SAN GIORGIO</strong>
 
+**Risultato: 15-0**
+
 Gara: 488
 
 Campo: Palestra Adriano Bonini 
@@ -19,6 +21,8 @@ Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 ## Dom 20/12/2026 12.00
 
 <strong>POLISPORTIVA CAMELOT - HOCKEY CLUB RIVA</strong>
+
+**Risultato: 0-9**
 
 Gara: 489
 
@@ -34,6 +38,8 @@ Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 
 <strong>HOCKEY CLUB BONDENO - ASD CITTA' DEL TRICOLORE</strong>
 
+**Risultato: 17-2**
+
 Gara: 490
 
 Campo: Palestra Adriano Bonini 
@@ -48,6 +54,8 @@ Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 
 <strong>POLISPORTIVA CAMELOT - CSP SAN GIORGIO</strong>
 
+**Risultato: 7-1**
+
 Gara: 491
 
 Campo: Palestra Adriano Bonini 
@@ -61,6 +69,8 @@ Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 ## Dom 20/12/2026 15.00
 
 <strong>ASD CITTA' DEL TRICOLORE - HOCKEY CLUB RIVA</strong>
+
+**Risultato: 1-6**
 
 Gara: 492
 

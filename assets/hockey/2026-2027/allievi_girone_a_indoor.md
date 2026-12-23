@@ -6,6 +6,8 @@
 
 <strong>A.S.D. S.H. PAOLO BONOMI - ASD CERNUSCO FIELD HOCKEY</strong>
 
+**Risultato: 5-2**
+
 Gara: 249
 
 Campo: CENTRO S. COMUNALE 
@@ -20,6 +22,8 @@ Geo: Geo(latitude=45.2404163, longitude=8.6981976)
 ## Dom 20/12/2026 11.00 ⭐
 
 <strong>HOCKEY SU PRATO VALCHISONE - SCUOLA HOCKEY INDER SINGH NEXT GEN</strong>
+
+**Risultato: 3-1**
 
 Gara: 250
 
@@ -37,6 +41,8 @@ Geo: Geo(latitude=45.2404163, longitude=8.6981976)
 
 <strong>SCUOLA HOCKEY INDER SINGH - HCU RASSEMBLEMENT TORINO</strong>
 
+**Risultato: 3-3**
+
 Gara: 251
 
 Campo: CENTRO S. COMUNALE 
@@ -51,6 +57,8 @@ Geo: Geo(latitude=45.2404163, longitude=8.6981976)
 ## Dom 20/12/2026 13.00 ⭐
 
 <strong>A.S.D. S.H. PAOLO BONOMI - HOCKEY SU PRATO VALCHISONE</strong>
+
+**Risultato: 6-6**
 
 Gara: 252
 
@@ -68,6 +76,8 @@ Geo: Geo(latitude=45.2404163, longitude=8.6981976)
 
 <strong>ASD CERNUSCO FIELD HOCKEY - SCUOLA HOCKEY INDER SINGH NEXT GEN</strong>
 
+**Risultato: 5-0**
+
 Gara: 253
 
 Campo: CENTRO S. COMUNALE 
@@ -82,6 +92,8 @@ Geo: Geo(latitude=45.2404163, longitude=8.6981976)
 ## Dom 20/12/2026 15.00 ⭐
 
 <strong>HOCKEY SU PRATO VALCHISONE - SCUOLA HOCKEY INDER SINGH</strong>
+
+**Risultato: 2-2**
 
 Gara: 254
 
@@ -99,6 +111,8 @@ Geo: Geo(latitude=45.2404163, longitude=8.6981976)
 
 <strong>HCU RASSEMBLEMENT TORINO - ASD CERNUSCO FIELD HOCKEY</strong>
 
+**Risultato: 2-7**
+
 Gara: 255
 
 Campo: CENTRO S. COMUNALE 
@@ -112,6 +126,8 @@ Geo: Geo(latitude=45.2404163, longitude=8.6981976)
 ## Dom 20/12/2026 17.00
 
 <strong>A.S.D. S.H. PAOLO BONOMI - SCUOLA HOCKEY INDER SINGH NEXT GEN</strong>
+
+**Risultato: 6-1**
 
 Gara: 256
 

@@ -6,6 +6,8 @@
 
 <strong>CUS PADOVA ASD - HOCKEY TEAM BOLOGNA</strong>
 
+**Risultato: 5-4**
+
 Gara: 458
 
 Campo: PALESTRA CUS PADOVA 
@@ -19,6 +21,8 @@ Geo: Geo(latitude=45.392067, longitude=11.8760409)
 ## Dom 20/12/2026 12.00
 
 <strong>CSP SAN GIORGIO - HOCKEY CLUB RIVA</strong>
+
+**Risultato: 3-4**
 
 Gara: 459
 
@@ -34,6 +38,8 @@ Geo: Geo(latitude=45.392067, longitude=11.8760409)
 
 <strong>HOCKEY TEAM BOLOGNA - CSP SAN GIORGIO</strong>
 
+**Risultato: 7-8**
+
 Gara: 460
 
 Campo: PALESTRA CUS PADOVA 
@@ -47,6 +53,8 @@ Geo: Geo(latitude=45.392067, longitude=11.8760409)
 ## Dom 20/12/2026 15.00
 
 <strong>CUS PADOVA ASD - HOCKEY CLUB RIVA</strong>
+
+**Risultato: 3-4**
 
 Gara: 461
 

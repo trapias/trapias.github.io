@@ -102,6 +102,8 @@ Geo: Geo(latitude=44.6990294, longitude=7.8420903)
 
 <strong>S.G. AMSICORA ASD - HF LORENZONI</strong>
 
+**Risultato: 5-5**
+
 Gara: 27
 
 Campo: PALAZZETTO DELL SPORT 
@@ -115,6 +117,8 @@ Geo: Geo(latitude=44.6990294, longitude=7.8420903)
 ## Dom 20/12/2026 10.00
 
 <strong>MILANO HP - CUS TORINO</strong>
+
+**Risultato: 2-4**
 
 Gara: 28
 
@@ -130,6 +134,8 @@ Geo: Geo(latitude=44.6990294, longitude=7.8420903)
 
 <strong>HOCKEY CLUB RIVA - USD MONCALVESE HOCKEY</strong>
 
+**Risultato: 3-5**
+
 Gara: 29
 
 Campo: PALAZZETTO DELL SPORT 
@@ -143,6 +149,8 @@ Geo: Geo(latitude=44.6990294, longitude=7.8420903)
 ## Dom 20/12/2026 12.00
 
 <strong>CUS TORINO - S.G. AMSICORA ASD</strong>
+
+**Risultato: 5-2**
 
 Gara: 30
 
@@ -158,6 +166,8 @@ Geo: Geo(latitude=44.6990294, longitude=7.8420903)
 
 <strong>MILANO HP - HOCKEY CLUB RIVA</strong>
 
+**Risultato: 4-2**
+
 Gara: 31
 
 Campo: PALAZZETTO DELL SPORT 
@@ -171,6 +181,8 @@ Geo: Geo(latitude=44.6990294, longitude=7.8420903)
 ## Dom 20/12/2026 14.00
 
 <strong>HF LORENZONI - USD MONCALVESE HOCKEY</strong>
+
+**Risultato: 6-4**
 
 Gara: 32
 

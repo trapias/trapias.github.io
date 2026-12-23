@@ -6,6 +6,8 @@
 
 <strong>GENOVA HOCKEY 1980 - ASD GENOVA HOCKEY CLUB</strong>
 
+**Risultato: 6-2**
+
 Gara: 191
 
 Campo: Palazinola 
@@ -19,6 +21,8 @@ Geo: Geo(latitude=44.2827104, longitude=8.4454069)
 ## Dom 20/12/2026 12.00
 
 <strong>BAD LAKE - CUS PISA ASD</strong>
+
+**Risultato: 8-1**
 
 Gara: 192
 
@@ -34,6 +38,8 @@ Geo: Geo(latitude=44.2827104, longitude=8.4454069)
 
 <strong>CUS PISA ASD - ASD GENOVA HOCKEY CLUB</strong>
 
+**Risultato: 3-3**
+
 Gara: 193
 
 Campo: Palazinola 
@@ -47,6 +53,8 @@ Geo: Geo(latitude=44.2827104, longitude=8.4454069)
 ## Dom 20/12/2026 16.00
 
 <strong>GENOVA HOCKEY 1980 - BAD LAKE</strong>
+
+**Risultato: 2-6**
 
 Gara: 194
 

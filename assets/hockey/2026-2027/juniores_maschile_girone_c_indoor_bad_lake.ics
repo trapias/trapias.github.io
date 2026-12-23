@@ -2,28 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Juniores Maschile  - Girone C / Giornata 2\nGara 156\nCENTRO S. COMUNALE - Castello D'Agogna - VIA MILANO\, 65 Castello d'Agogna\nGENOVA HOCKEY 1980 - BAD LAKE\n\nRisultato: 7-3
-GEO:45.240416;8.698198
-LOCATION:Via Milano\, Castello d'Agogna\, Pavia\, Lombardia\, 27036\, Italia
-DTSTART:20261219T130000Z
-SUMMARY:Juniores Maschile  - Girone C / Giornata 2 - GENOVA HOCKEY 1980 - BAD LAKE
-UID:dc69dc71-0a55-41e5-88b3-ecac12f40472@dc69.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Juniores Maschile  - Girone C / Giornata 1\nGara 152\nPalazinola - Via Antonio Brilla\, snc Savona\nBAD LAKE - ASD GENOVA HOCKEY CLUB\n\nRisultato: 7-6
-GEO:44.282710;8.445407
-LOCATION:Via Antonio Brilla\, Zinola\, Savona\, Liguria\, 17047\, Italia
-DTSTART:20261206T110000Z
-SUMMARY:Juniores Maschile  - Girone C / Giornata 1 - BAD LAKE - ASD GENOVA HOCKEY CLUB
-UID:790af2e1-e7c8-4450-bef4-3e3d2deefbe4@790a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Juniores Maschile  - Girone C / Giornata 4\nGara 169\npalazzetto dello sport - piazzale dello sport pisa\nCUS PISA ASD - BAD LAKE
-GEO:43.717270;10.383605
-LOCATION:Piazzale dello Sport\, Porta a Mare\, Pisa\, Toscana\, 56122\, Italia
-DTSTART:20270110T130000Z
-SUMMARY:Juniores Maschile  - Girone C / Giornata 4 - CUS PISA ASD - BAD LAKE
-UID:636b5327-7426-422b-badb-2698fa5022c5@636b.org
+DESCRIPTION:Juniores Maschile  - Girone C / Giornata 3\nGara 164\nPalaRomanzi - viale Gambaro\, 66 Genova\nBAD LAKE - HC SAVONA
+GEO:44.399171;8.969494
+LOCATION:Viale Francesco Gambaro\, Albaro\, Medio Levante\, Genova\, Liguria\, 16146\, Italia
+DTSTART:20270102T130000Z
+SUMMARY:Juniores Maschile  - Girone C / Giornata 3 - BAD LAKE - HC SAVONA
+UID:7f753114-8e7b-4597-a0d7-53c2c4befd16@7f75.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Juniores Maschile  - Girone C / Giornata 4\nGara 166\npalazzetto dello sport - piazzale dello sport pisa\nBAD LAKE - GENOVA HOCKEY 1980
@@ -31,7 +15,23 @@ GEO:43.717270;10.383605
 LOCATION:Piazzale dello Sport\, Porta a Mare\, Pisa\, Toscana\, 56122\, Italia
 DTSTART:20270110T100000Z
 SUMMARY:Juniores Maschile  - Girone C / Giornata 4 - BAD LAKE - GENOVA HOCKEY 1980
-UID:6c28617c-d23b-440f-a218-5bb248d70988@6c28.org
+UID:6fb373b1-4022-4060-bb74-215fee3ba219@6fb3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Juniores Maschile  - Girone C / Giornata 4\nGara 169\npalazzetto dello sport - piazzale dello sport pisa\nCUS PISA ASD - BAD LAKE
+GEO:43.717270;10.383605
+LOCATION:Piazzale dello Sport\, Porta a Mare\, Pisa\, Toscana\, 56122\, Italia
+DTSTART:20270110T130000Z
+SUMMARY:Juniores Maschile  - Girone C / Giornata 4 - CUS PISA ASD - BAD LAKE
+UID:945cbd29-ebc5-49ba-88a0-77540d076475@945c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Juniores Maschile  - Girone C / Giornata 2\nGara 156\nCENTRO S. COMUNALE - Castello D'Agogna - VIA MILANO\, 65 Castello d'Agogna\nGENOVA HOCKEY 1980 - BAD LAKE\n\nRisultato: 7-3
+GEO:45.240416;8.698198
+LOCATION:Via Milano\, Castello d'Agogna\, Pavia\, Lombardia\, 27036\, Italia
+DTSTART:20261219T130000Z
+SUMMARY:Juniores Maschile  - Girone C / Giornata 2 - GENOVA HOCKEY 1980 - BAD LAKE
+UID:49df6fe8-9908-4453-a8c6-7e452f23d0b8@49df.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Juniores Maschile  - Girone C / Giornata 2\nGara 159\nCENTRO S. COMUNALE - Castello D'Agogna - VIA MILANO\, 65 Castello d'Agogna\nBAD LAKE - CUS PISA ASD\n\nRisultato: 6-3
@@ -39,23 +39,7 @@ GEO:45.240416;8.698198
 LOCATION:Via Milano\, Castello d'Agogna\, Pavia\, Lombardia\, 27036\, Italia
 DTSTART:20261219T160000Z
 SUMMARY:Juniores Maschile  - Girone C / Giornata 2 - BAD LAKE - CUS PISA ASD
-UID:6be3898b-8499-42eb-8ec6-d0c4d0cc0dc5@6be3.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Juniores Maschile  - Girone C / Giornata 1\nGara 154\nPalazinola - Via Antonio Brilla\, snc Savona\nHC SAVONA - BAD LAKE\n\nRisultato: 0-6
-GEO:44.282710;8.445407
-LOCATION:Via Antonio Brilla\, Zinola\, Savona\, Liguria\, 17047\, Italia
-DTSTART:20261206T130000Z
-SUMMARY:Juniores Maschile  - Girone C / Giornata 1 - HC SAVONA - BAD LAKE
-UID:594b8eca-fb2a-4fcb-a57e-20cfcb9ff89f@594b.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Juniores Maschile  - Girone C / Giornata 3\nGara 164\nPalaRomanzi - viale Gambaro\, 66 Genova\nBAD LAKE - HC SAVONA
-GEO:44.399171;8.969494
-LOCATION:Viale Francesco Gambaro\, Albaro\, Medio Levante\, Genova\, Liguria\, 16146\, Italia
-DTSTART:20270102T130000Z
-SUMMARY:Juniores Maschile  - Girone C / Giornata 3 - BAD LAKE - HC SAVONA
-UID:c52e6019-ee00-4784-bf55-cae9ba71ac6c@c52e.org
+UID:870f6a56-191b-4ec3-bf05-53faa0a99fa8@870f.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Juniores Maschile  - Girone C / Giornata 3\nGara 162\nPalaRomanzi - viale Gambaro\, 66 Genova\nASD GENOVA HOCKEY CLUB - BAD LAKE
@@ -63,6 +47,22 @@ GEO:44.399171;8.969494
 LOCATION:Viale Francesco Gambaro\, Albaro\, Medio Levante\, Genova\, Liguria\, 16146\, Italia
 DTSTART:20270102T090000Z
 SUMMARY:Juniores Maschile  - Girone C / Giornata 3 - ASD GENOVA HOCKEY CLUB - BAD LAKE
-UID:c441921b-74f4-41d9-8268-ce3aab517d9e@c441.org
+UID:5159b55d-00f0-43e0-9747-c63fa15e8102@5159.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Juniores Maschile  - Girone C / Giornata 1\nGara 152\nPalazinola - Via Antonio Brilla\, snc Savona\nBAD LAKE - ASD GENOVA HOCKEY CLUB\n\nRisultato: 7-6
+GEO:44.282710;8.445407
+LOCATION:Via Antonio Brilla\, Zinola\, Savona\, Liguria\, 17047\, Italia
+DTSTART:20261206T110000Z
+SUMMARY:Juniores Maschile  - Girone C / Giornata 1 - BAD LAKE - ASD GENOVA HOCKEY CLUB
+UID:26b98f00-e48c-4a51-a99c-e7414c327a02@26b9.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Juniores Maschile  - Girone C / Giornata 1\nGara 154\nPalazinola - Via Antonio Brilla\, snc Savona\nHC SAVONA - BAD LAKE\n\nRisultato: 0-6
+GEO:44.282710;8.445407
+LOCATION:Via Antonio Brilla\, Zinola\, Savona\, Liguria\, 17047\, Italia
+DTSTART:20261206T130000Z
+SUMMARY:Juniores Maschile  - Girone C / Giornata 1 - HC SAVONA - BAD LAKE
+UID:8dc84c06-1b89-4c3d-abf9-7bd466379a5e@8dc8.org
 END:VEVENT
 END:VCALENDAR

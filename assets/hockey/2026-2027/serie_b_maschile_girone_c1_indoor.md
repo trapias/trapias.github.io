@@ -2,7 +2,7 @@
 
 # Serie B Maschile - Indoor  - Girone C1 / Giornata 1
 
-## Dom 20/12/2026 12.00
+## Dom 17/01/2027 12.00
 
 <strong>HOCKEY CLUB EUR A.S.D. - ASD HOCKEY CAMPAGNANO</strong>
 
@@ -16,7 +16,7 @@ Location: Strada provinciale 3/e Ardeatina, Divino Amore, Municipio Roma IX, Fal
 Geo: Geo(latitude=41.7756166, longitude=12.5459376)
 
 
-## Dom 20/12/2026 14.00
+## Dom 17/01/2027 14.00
 
 <strong>ASD HOCKEY CAMPAGNANO - H. AVEZZANO</strong>
 
@@ -30,7 +30,7 @@ Location: Strada provinciale 3/e Ardeatina, Divino Amore, Municipio Roma IX, Fal
 Geo: Geo(latitude=41.7756166, longitude=12.5459376)
 
 
-## Dom 20/12/2026 16.00
+## Dom 17/01/2027 16.00
 
 <strong>H. AVEZZANO - HOCKEY CLUB EUR A.S.D.</strong>
 
