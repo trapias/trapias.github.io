@@ -2,20 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 3\nGara 456\npalestra macoratti - PIAZZALE ATLETI AZZURRI D'ITALIA GRADISCA D'ISONZO\nA.R.FINCANTIERI A.S.D. - ASD ADIGE UHC
-GEO:45.896716;13.491104
-LOCATION:Piazzale Atleti Azzurri d'Italia\, Gradisca d'Isonzo / Gardiscje\, Gorizia / Gurize / Gorica\, Friuli-Venezia Giulia\, 34072\, Italia
-DTSTART:20270110T140000Z
-SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 3 - A.R.FINCANTIERI A.S.D. - ASD ADIGE UHC
-UID:c867fe04-4ea2-4265-8405-018220fe9474@c867.org
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 1\nGara 449\nComunale Mori - Via Lomba\, 23 Mori\nASD ADIGE UHC - A.R.FINCANTIERI A.S.D.\n\nRisultato: 28-0
 GEO:45.851210;10.986574
 LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
 DTSTART:20261208T150000Z
 SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 1 - ASD ADIGE UHC - A.R.FINCANTIERI A.S.D.
-UID:abe18617-9352-400e-a9aa-e9b4906b1b03@abe1.org
+UID:f4d26988-399e-47f5-bac2-f0199df64d0f@f4d2.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 1\nGara 446\nComunale Mori - Via Lomba\, 23 Mori\nASD ADIGE UHC - HOCKEY TEAM FEMMINILE BOLOGNA\n\nRisultato: 4-2
@@ -23,7 +15,7 @@ GEO:45.851210;10.986574
 LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
 DTSTART:20261208T110000Z
 SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 1 - ASD ADIGE UHC - HOCKEY TEAM FEMMINILE BOLOGNA
-UID:096a58ee-909f-49ad-8cc3-c0c99d4677c4@096a.org
+UID:68da771e-63d2-4321-9a83-7bfc3ebb66d0@68da.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 2\nGara 452\nPALARECORD CUS - via pilastro 8 BOLOGNA\nHOCKEY TEAM FEMMINILE BOLOGNA - ASD ADIGE UHC\n\nRisultato: 7-3
@@ -31,7 +23,7 @@ GEO:44.513155;11.397006
 LOCATION:8\, Via Ada Negri\, Pilastro\, San Donato-San Vitale\, San Sisto\, Bologna\, Emilia-Romagna\, 40127\, Italia
 DTSTART:20261220T140000Z
 SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 2 - HOCKEY TEAM FEMMINILE BOLOGNA - ASD ADIGE UHC
-UID:813cfe2a-663c-4eaf-a6c2-0bf6958a855c@813c.org
+UID:8fad872a-51e7-4838-b10d-1226e688409d@8fad.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 2\nGara 450\nPALARECORD CUS - via pilastro 8 BOLOGNA\nCUS BOLOGNA - ASD ADIGE UHC\n\nRisultato: 3-3
@@ -39,7 +31,15 @@ GEO:44.513155;11.397006
 LOCATION:8\, Via Ada Negri\, Pilastro\, San Donato-San Vitale\, San Sisto\, Bologna\, Emilia-Romagna\, 40127\, Italia
 DTSTART:20261220T110000Z
 SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 2 - CUS BOLOGNA - ASD ADIGE UHC
-UID:76875d0a-4ee8-41ce-ac34-4e1cea882b43@7687.org
+UID:1b674e38-731f-42b0-b656-b406cb68abc6@1b67.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 3\nGara 456\npalestra macoratti - PIAZZALE ATLETI AZZURRI D'ITALIA GRADISCA D'ISONZO\nA.R.FINCANTIERI A.S.D. - ASD ADIGE UHC
+GEO:45.896716;13.491104
+LOCATION:Piazzale Atleti Azzurri d'Italia\, Gradisca d'Isonzo / Gardiscje\, Gorizia / Gurize / Gorica\, Friuli-Venezia Giulia\, 34072\, Italia
+DTSTART:20270110T140000Z
+SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 3 - A.R.FINCANTIERI A.S.D. - ASD ADIGE UHC
+UID:79c4007d-5cff-4ba0-9e78-cc8753b0d905@79c4.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Serie A1 Femminile - Indoor  - Girone B / Giornata 3\nGara 455\npalestra macoratti - PIAZZALE ATLETI AZZURRI D'ITALIA GRADISCA D'ISONZO\nCUS BOLOGNA - ASD ADIGE UHC
@@ -47,6 +47,6 @@ GEO:45.896716;13.491104
 LOCATION:Piazzale Atleti Azzurri d'Italia\, Gradisca d'Isonzo / Gardiscje\, Gorizia / Gurize / Gorica\, Friuli-Venezia Giulia\, 34072\, Italia
 DTSTART:20270110T120000Z
 SUMMARY:Serie A1 Femminile - Indoor  - Girone B / Giornata 3 - CUS BOLOGNA - ASD ADIGE UHC
-UID:11262f82-164e-4a14-ba32-391d576b334d@1126.org
+UID:220915e7-ee8a-4312-ab30-62a68767a1c3@2209.org
 END:VEVENT
 END:VCALENDAR
