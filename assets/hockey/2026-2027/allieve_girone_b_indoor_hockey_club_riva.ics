@@ -2,12 +2,20 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DESCRIPTION:Allieve  - Girone B / Giornata 1\nGara 479\nPalestra Adriano Bonini - Bondeno - Via Napoleonica\, snc\, snc Bondeno\nASD ADIGE UHC - HOCKEY CLUB RIVA
+GEO:44.880264;11.425681
+LOCATION:87\, Via Napoleonica\, Schiavona\, Ospitale\, Bondeno\, Unione Alto Ferrarese\, Ferrara\, Emilia-Romagna\, 44012\, Italia
+DTSTART:20270106T140000Z
+SUMMARY:Allieve  - Girone B / Giornata 1 - ASD ADIGE UHC - HOCKEY CLUB RIVA
+UID:d3188e18-6e4f-4a0e-a5c0-d6d2799fc53e@d318.org
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Allieve  - Girone B / Giornata 2\nGara 483\nPALESTRA CUS PADOVA - VIA GIORDANO BRUNO\, 27 Padova\nHOCKEY CLUB RIVA - HOCKEY CLUB BONDENO
 GEO:45.392067;11.876041
 LOCATION:Via Giordano Bruno\, Madonna Pellegrina\, Padova\, Veneto\, 35123\, Italia
 DTSTART:20270131T140000Z
 SUMMARY:Allieve  - Girone B / Giornata 2 - HOCKEY CLUB RIVA - HOCKEY CLUB BONDENO
-UID:4670eb74-a328-4fd6-ac77-525ae4f57810@4670.org
+UID:6d624e59-c6dd-450d-8bf7-a859083e2ed3@6d62.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allieve  - Girone B / Giornata 2\nGara 480\nPALESTRA CUS PADOVA - VIA GIORDANO BRUNO\, 27 Padova\nCUS PADOVA ASD - HOCKEY CLUB RIVA
@@ -15,23 +23,7 @@ GEO:45.392067;11.876041
 LOCATION:Via Giordano Bruno\, Madonna Pellegrina\, Padova\, Veneto\, 35123\, Italia
 DTSTART:20270131T100000Z
 SUMMARY:Allieve  - Girone B / Giornata 2 - CUS PADOVA ASD - HOCKEY CLUB RIVA
-UID:a40ba43e-6272-4545-8c24-4c3b61830755@a40b.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Allieve  - Girone B / Giornata 3\nGara 485\nComunale Mori - Via Lomba\, 23 Mori\nHOCKEY CLUB RIVA - HOCKEY CLUB BONDENO
-GEO:45.851210;10.986574
-LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
-DTSTART:20270214T110000Z
-SUMMARY:Allieve  - Girone B / Giornata 3 - HOCKEY CLUB RIVA - HOCKEY CLUB BONDENO
-UID:7f4a5d46-0777-4984-bc72-fd53b7e157da@7f4a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Allieve  - Girone B / Giornata 1\nGara 479\nPalestra Adriano Bonini - Bondeno - Via Napoleonica\, snc\, snc Bondeno\nASD ADIGE UHC - HOCKEY CLUB RIVA
-GEO:44.880264;11.425681
-LOCATION:87\, Via Napoleonica\, Schiavona\, Ospitale\, Bondeno\, Unione Alto Ferrarese\, Ferrara\, Emilia-Romagna\, 44012\, Italia
-DTSTART:20270106T140000Z
-SUMMARY:Allieve  - Girone B / Giornata 1 - ASD ADIGE UHC - HOCKEY CLUB RIVA
-UID:a9f8d91f-8b72-4249-b7a1-46d552890bb5@a9f8.org
+UID:ee7afeb2-b108-4ff4-98de-c9f7879534ad@ee7a.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allieve  - Girone B / Giornata 1\nGara 477\nPalestra Adriano Bonini - Bondeno - Via Napoleonica\, snc\, snc Bondeno\nCUS PADOVA ASD - HOCKEY CLUB RIVA
@@ -39,7 +31,15 @@ GEO:44.880264;11.425681
 LOCATION:87\, Via Napoleonica\, Schiavona\, Ospitale\, Bondeno\, Unione Alto Ferrarese\, Ferrara\, Emilia-Romagna\, 44012\, Italia
 DTSTART:20270106T110000Z
 SUMMARY:Allieve  - Girone B / Giornata 1 - CUS PADOVA ASD - HOCKEY CLUB RIVA
-UID:d358d3e9-6e47-4b49-af79-e4b780d353a2@d358.org
+UID:565ff237-1b89-4ce3-b7e8-acff8b3bb28d@565f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Allieve  - Girone B / Giornata 3\nGara 485\nComunale Mori - Via Lomba\, 23 Mori\nHOCKEY CLUB RIVA - HOCKEY CLUB BONDENO
+GEO:45.851210;10.986574
+LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
+DTSTART:20270214T110000Z
+SUMMARY:Allieve  - Girone B / Giornata 3 - HOCKEY CLUB RIVA - HOCKEY CLUB BONDENO
+UID:4071f50d-9286-4343-a0b0-4a9bff5db52c@4071.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allieve  - Girone B / Giornata 3\nGara 487\nComunale Mori - Via Lomba\, 23 Mori\nHOCKEY CLUB RIVA - CUS PADOVA ASD
@@ -47,6 +47,6 @@ GEO:45.851210;10.986574
 LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
 DTSTART:20270214T140000Z
 SUMMARY:Allieve  - Girone B / Giornata 3 - HOCKEY CLUB RIVA - CUS PADOVA ASD
-UID:258cbcbe-9f1f-42c3-954f-f8204b080e6c@258c.org
+UID:7b6dedf2-1dbd-4102-84f0-ff91f64666cc@7b6d.org
 END:VEVENT
 END:VCALENDAR
