@@ -73,6 +73,8 @@ Geo: Geo(latitude=45.392067, longitude=11.8760409)
 
 <strong>CSP SAN GIORGIO - CUS PADOVA ASD</strong>
 
+**Risultato: 2-8**
+
 Gara: 462
 
 Campo: palestra tresto di ospedaletto euganeo 
@@ -86,6 +88,8 @@ Geo: Geo(latitude=45.2150444, longitude=11.6066439)
 ## Dom 27/12/2026 12.00
 
 <strong>HOCKEY TEAM BOLOGNA - HOCKEY CLUB RIVA</strong>
+
+**Risultato: 4-8**
 
 Gara: 463
 
@@ -101,6 +105,8 @@ Geo: Geo(latitude=45.2150444, longitude=11.6066439)
 
 <strong>HOCKEY TEAM BOLOGNA - CUS PADOVA ASD</strong>
 
+**Risultato: 2-6**
+
 Gara: 464
 
 Campo: palestra tresto di ospedaletto euganeo 
@@ -114,6 +120,8 @@ Geo: Geo(latitude=45.2150444, longitude=11.6066439)
 ## Dom 27/12/2026 15.00
 
 <strong>CSP SAN GIORGIO - HOCKEY CLUB RIVA</strong>
+
+**Risultato: 6-7**
 
 Gara: 465
 

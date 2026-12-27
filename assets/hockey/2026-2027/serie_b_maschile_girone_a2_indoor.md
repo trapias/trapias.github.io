@@ -6,6 +6,8 @@
 
 <strong>CUS GENOVA HOCKEY - GENOVA HOCKEY 1980</strong>
 
+**Risultato: 2-2**
+
 Gara: 316
 
 Campo: PalaRomanzi 
@@ -20,6 +22,8 @@ Geo: Geo(latitude=44.3991712, longitude=8.9694944)
 
 <strong>ASD GENOVA HOCKEY CLUB - GENOVA HOCKEY 1980</strong>
 
+**Risultato: 9-2**
+
 Gara: 317
 
 Campo: PalaRomanzi 
@@ -33,6 +37,8 @@ Geo: Geo(latitude=44.3991712, longitude=8.9694944)
 ## Dom 27/12/2026 13.00
 
 <strong>ASD GENOVA HOCKEY CLUB - CUS GENOVA HOCKEY</strong>
+
+**Risultato: 13-1**
 
 Gara: 318
 

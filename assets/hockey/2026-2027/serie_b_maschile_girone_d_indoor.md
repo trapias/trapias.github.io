@@ -6,6 +6,8 @@
 
 <strong>POLISPORTIVA UNIVERSITARIA MESSINA - PGS DON BOSCO 2000 ASD</strong>
 
+**Risultato: 10-3**
+
 Gara: 500
 
 Campo: PALALBERTI 
@@ -19,6 +21,8 @@ Geo: Geo(latitude=38.1483059, longitude=15.2175523)
 ## Dom 27/12/2026 11.00
 
 <strong>SSD UNIME ARL - GRUPPO SPORTTIVO M SS RACCOMANDATA</strong>
+
+**Risultato: 6-5**
 
 Gara: 501
 
@@ -34,6 +38,8 @@ Geo: Geo(latitude=38.1483059, longitude=15.2175523)
 
 <strong>SSD UNIME RIS. - A S D VALVERDE HOCKEY 2018</strong>
 
+**Risultato: 3-0**
+
 Gara: 502
 
 Campo: PALALBERTI 
@@ -47,6 +53,8 @@ Geo: Geo(latitude=38.1483059, longitude=15.2175523)
 ## Dom 27/12/2026 13.00
 
 <strong>POLISPORTIVA UNIVERSITARIA MESSINA - SSD UNIME ARL</strong>
+
+**Risultato: 10-0**
 
 Gara: 503
 
@@ -62,6 +70,8 @@ Geo: Geo(latitude=38.1483059, longitude=15.2175523)
 
 <strong>GRUPPO SPORTTIVO M SS RACCOMANDATA - A S D VALVERDE HOCKEY 2018</strong>
 
+**Risultato: 3-3**
+
 Gara: 504
 
 Campo: PALALBERTI 
@@ -75,6 +85,8 @@ Geo: Geo(latitude=38.1483059, longitude=15.2175523)
 ## Dom 27/12/2026 15.00
 
 <strong>PGS DON BOSCO 2000 ASD - SSD UNIME RIS.</strong>
+
+**Risultato: 5-7**
 
 Gara: 505
 
