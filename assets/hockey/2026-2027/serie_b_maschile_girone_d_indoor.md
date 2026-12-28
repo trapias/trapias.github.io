@@ -36,7 +36,7 @@ Geo: Geo(latitude=38.1483059, longitude=15.2175523)
 
 ## Dom 27/12/2026 12.00
 
-<strong>SSD UNIME RIS. - A S D VALVERDE HOCKEY 2018</strong>
+<strong>SSD UNIME B - A S D VALVERDE HOCKEY 2018</strong>
 
 **Risultato: 3-0**
 
@@ -84,7 +84,7 @@ Geo: Geo(latitude=38.1483059, longitude=15.2175523)
 
 ## Dom 27/12/2026 15.00
 
-<strong>PGS DON BOSCO 2000 ASD - SSD UNIME RIS.</strong>
+<strong>PGS DON BOSCO 2000 ASD - SSD UNIME B</strong>
 
 **Risultato: 5-7**
 
@@ -103,7 +103,7 @@ Geo: Geo(latitude=38.1483059, longitude=15.2175523)
 
 ## Dom 10/01/2027 10.00
 
-<strong>GRUPPO SPORTTIVO M SS RACCOMANDATA - SSD UNIME RIS.</strong>
+<strong>GRUPPO SPORTTIVO M SS RACCOMANDATA - SSD UNIME B</strong>
 
 Gara: 506
 
@@ -173,7 +173,7 @@ Geo: Geo(latitude=38.224983, longitude=15.5562633)
 
 ## Dom 10/01/2027 15.00
 
-<strong>SSD UNIME ARL - SSD UNIME RIS.</strong>
+<strong>SSD UNIME ARL - SSD UNIME B</strong>
 
 Gara: 511
 
@@ -190,7 +190,7 @@ Geo: Geo(latitude=38.224983, longitude=15.5562633)
 
 ## Dom 24/01/2027 10.00
 
-<strong>SSD UNIME RIS. - POLISPORTIVA UNIVERSITARIA MESSINA</strong>
+<strong>SSD UNIME B - POLISPORTIVA UNIVERSITARIA MESSINA</strong>
 
 Gara: 512
 
