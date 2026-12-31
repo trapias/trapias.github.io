@@ -92,6 +92,8 @@ Geo: Geo(latitude=45.8512102, longitude=10.9865738)
 
 <strong>HOCKEY CLUB BONDENO - CUS PADOVA ASD</strong>
 
+**Risultato: 1-4**
+
 Gara: 887
 
 Campo: A. GIATTI 

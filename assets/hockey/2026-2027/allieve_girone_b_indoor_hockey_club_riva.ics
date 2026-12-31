@@ -2,12 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Allieve  - Girone B / Giornata 1\nGara 479\nPalestra Adriano Bonini - Bondeno - Via Napoleonica\, snc\, snc Bondeno\nASD ADIGE UHC - HOCKEY CLUB RIVA
-GEO:44.880264;11.425681
-LOCATION:87\, Via Napoleonica\, Schiavona\, Ospitale\, Bondeno\, Unione Alto Ferrarese\, Ferrara\, Emilia-Romagna\, 44012\, Italia
-DTSTART:20270106T140000Z
-SUMMARY:Allieve  - Girone B / Giornata 1 - ASD ADIGE UHC - HOCKEY CLUB RIVA
-UID:00388713-0b7d-4c66-93fd-7821f145ef86@0038.org
+DESCRIPTION:Allieve  - Girone B / Giornata 2\nGara 480\nPALESTRA CUS PADOVA - VIA GIORDANO BRUNO\, 27 Padova\nCUS PADOVA ASD - HOCKEY CLUB RIVA
+GEO:45.392067;11.876041
+LOCATION:Via Giordano Bruno\, Madonna Pellegrina\, Padova\, Veneto\, 35123\, Italia
+DTSTART:20270131T100000Z
+SUMMARY:Allieve  - Girone B / Giornata 2 - CUS PADOVA ASD - HOCKEY CLUB RIVA
+UID:1e4b8253-874e-43b3-9202-e12b63b6d945@1e4b.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allieve  - Girone B / Giornata 3\nGara 487\nComunale Mori - Via Lomba\, 23 Mori\nHOCKEY CLUB RIVA - CUS PADOVA ASD
@@ -15,7 +15,7 @@ GEO:45.851210;10.986574
 LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
 DTSTART:20270214T140000Z
 SUMMARY:Allieve  - Girone B / Giornata 3 - HOCKEY CLUB RIVA - CUS PADOVA ASD
-UID:8c410065-cc8f-48c9-9d84-17c7f24a4499@8c41.org
+UID:a80d6d3a-609c-480e-960b-ce8a29c326d2@a80d.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allieve  - Girone B / Giornata 2\nGara 483\nPALESTRA CUS PADOVA - VIA GIORDANO BRUNO\, 27 Padova\nHOCKEY CLUB RIVA - HOCKEY CLUB BONDENO
@@ -23,7 +23,15 @@ GEO:45.392067;11.876041
 LOCATION:Via Giordano Bruno\, Madonna Pellegrina\, Padova\, Veneto\, 35123\, Italia
 DTSTART:20270131T140000Z
 SUMMARY:Allieve  - Girone B / Giornata 2 - HOCKEY CLUB RIVA - HOCKEY CLUB BONDENO
-UID:e85bef1a-a3cf-4bcb-b639-5960a31ef61a@e85b.org
+UID:8b678973-7314-434f-b96f-8a7392ecdb04@8b67.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Allieve  - Girone B / Giornata 1\nGara 479\nPalestra Adriano Bonini - Bondeno - Via Napoleonica\, snc\, snc Bondeno\nASD ADIGE UHC - HOCKEY CLUB RIVA
+GEO:44.880264;11.425681
+LOCATION:87\, Via Napoleonica\, Schiavona\, Ospitale\, Bondeno\, Unione Alto Ferrarese\, Ferrara\, Emilia-Romagna\, 44012\, Italia
+DTSTART:20270106T140000Z
+SUMMARY:Allieve  - Girone B / Giornata 1 - ASD ADIGE UHC - HOCKEY CLUB RIVA
+UID:accc25e9-ac8c-4c13-95cc-016b968a1a15@accc.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allieve  - Girone B / Giornata 1\nGara 477\nPalestra Adriano Bonini - Bondeno - Via Napoleonica\, snc\, snc Bondeno\nCUS PADOVA ASD - HOCKEY CLUB RIVA
@@ -31,15 +39,7 @@ GEO:44.880264;11.425681
 LOCATION:87\, Via Napoleonica\, Schiavona\, Ospitale\, Bondeno\, Unione Alto Ferrarese\, Ferrara\, Emilia-Romagna\, 44012\, Italia
 DTSTART:20270106T110000Z
 SUMMARY:Allieve  - Girone B / Giornata 1 - CUS PADOVA ASD - HOCKEY CLUB RIVA
-UID:7b67e243-fc8c-44ee-a8c1-39e136c811c4@7b67.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Allieve  - Girone B / Giornata 2\nGara 480\nPALESTRA CUS PADOVA - VIA GIORDANO BRUNO\, 27 Padova\nCUS PADOVA ASD - HOCKEY CLUB RIVA
-GEO:45.392067;11.876041
-LOCATION:Via Giordano Bruno\, Madonna Pellegrina\, Padova\, Veneto\, 35123\, Italia
-DTSTART:20270131T100000Z
-SUMMARY:Allieve  - Girone B / Giornata 2 - CUS PADOVA ASD - HOCKEY CLUB RIVA
-UID:df7c07ff-3821-4eb0-aa36-7b8c2859eb13@df7c.org
+UID:a16c029b-6a23-4954-99ba-65e986214cd2@a16c.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Allieve  - Girone B / Giornata 3\nGara 485\nComunale Mori - Via Lomba\, 23 Mori\nHOCKEY CLUB RIVA - HOCKEY CLUB BONDENO
@@ -47,6 +47,6 @@ GEO:45.851210;10.986574
 LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
 DTSTART:20270214T110000Z
 SUMMARY:Allieve  - Girone B / Giornata 3 - HOCKEY CLUB RIVA - HOCKEY CLUB BONDENO
-UID:275f6278-ac00-4b71-9a74-dd9cbb220bd6@275f.org
+UID:2c80f9d2-7da6-4cd3-bfc0-9923bace1ee1@2c80.org
 END:VEVENT
 END:VCALENDAR

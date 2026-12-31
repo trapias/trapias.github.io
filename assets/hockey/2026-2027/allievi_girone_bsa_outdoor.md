@@ -6,6 +6,8 @@
 
 <strong>POLISPORTIVA CAMELOT - HOCKEY CUSCUBE BRESCIA</strong>
 
+**Risultato: 4-4**
+
 Gara: 400
 
 Campo: Impianti L. Merigliano 

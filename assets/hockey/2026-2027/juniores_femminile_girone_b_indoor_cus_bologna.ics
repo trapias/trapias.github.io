@@ -2,20 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Juniores Femminile  - Girone B / Giornata 1\nGara 413\nComunale Mori - Via Lomba\, 23 Mori\nCUS BOLOGNA - HOCKEY CLUB RIVA\n\nRisultato: 4-1
-GEO:45.851210;10.986574
-LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
-DTSTART:20261206T140000Z
-SUMMARY:Juniores Femminile  - Girone B / Giornata 1 - CUS BOLOGNA - HOCKEY CLUB RIVA
-UID:e2793641-77f3-40fa-9fcb-cdd45bf7fa86@e279.org
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Juniores Femminile  - Girone B / Giornata 1\nGara 411\nComunale Mori - Via Lomba\, 23 Mori\nCUS BOLOGNA - MILANO HP\n\nRisultato: 4-2
 GEO:45.851210;10.986574
 LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
 DTSTART:20261206T110000Z
 SUMMARY:Juniores Femminile  - Girone B / Giornata 1 - CUS BOLOGNA - MILANO HP
-UID:672548c1-a1d4-41f9-8123-14dc90ca69b6@6725.org
+UID:f5564ead-0d7c-45da-862d-17d9d611f724@f556.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Juniores Femminile  - Girone B / Giornata 2\nGara 416\npalacus - via circonvallazione est idroscalo 11 segrate\nHOCKEY CLUB RIVA - CUS BOLOGNA\n\nRisultato: 1-4
@@ -23,15 +15,7 @@ GEO:45.468790;9.292811
 LOCATION:Centro Universitario Sportivo Milano\, 11\, Via Arnoldo Mondadori\, Tregarezzo\, San Felice\, Segrate\, Milano\, Lombardia\, 20054\, Italia
 DTSTART:20261213T153000Z
 SUMMARY:Juniores Femminile  - Girone B / Giornata 2 - HOCKEY CLUB RIVA - CUS BOLOGNA
-UID:6a5902fa-4369-4683-971c-c00130208bf7@6a59.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Juniores Femminile  - Girone B / Giornata 3\nGara 421\nPALARECORD CUS - via pilastro 8 BOLOGNA\nASD ADIGE UHC - CUS BOLOGNA
-GEO:44.513155;11.397006
-LOCATION:8\, Via Ada Negri\, Pilastro\, San Donato-San Vitale\, San Sisto\, Bologna\, Emilia-Romagna\, 40127\, Italia
-DTSTART:20270106T140000Z
-SUMMARY:Juniores Femminile  - Girone B / Giornata 3 - ASD ADIGE UHC - CUS BOLOGNA
-UID:079b774c-f01b-4b20-bbba-98fbcb125abb@079b.org
+UID:4b34bc79-6826-4cfa-9d6a-36b2e4497338@4b34.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Juniores Femminile  - Girone B / Giornata 2\nGara 415\npalacus - via circonvallazione est idroscalo 11 segrate\nCUS BOLOGNA - ASD ADIGE UHC\n\nRisultato: 5-4
@@ -39,7 +23,23 @@ GEO:45.468790;9.292811
 LOCATION:Centro Universitario Sportivo Milano\, 11\, Via Arnoldo Mondadori\, Tregarezzo\, San Felice\, Segrate\, Milano\, Lombardia\, 20054\, Italia
 DTSTART:20261213T140000Z
 SUMMARY:Juniores Femminile  - Girone B / Giornata 2 - CUS BOLOGNA - ASD ADIGE UHC
-UID:551f2a0f-d0c8-4719-91b7-a30b22b9efd4@551f.org
+UID:13e72156-952b-4682-9ff2-5642eb18de89@13e7.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Juniores Femminile  - Girone B / Giornata 1\nGara 413\nComunale Mori - Via Lomba\, 23 Mori\nCUS BOLOGNA - HOCKEY CLUB RIVA\n\nRisultato: 4-1
+GEO:45.851210;10.986574
+LOCATION:Via Lomba\, Villanuova\, Mori\, Comunità della Vallagarina\, Provincia di Trento\, Trentino-Alto Adige/Südtirol\, 38065\, Italia
+DTSTART:20261206T140000Z
+SUMMARY:Juniores Femminile  - Girone B / Giornata 1 - CUS BOLOGNA - HOCKEY CLUB RIVA
+UID:425f7990-5ca1-4d9b-bf7f-d3c32bf59378@425f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Juniores Femminile  - Girone B / Giornata 3\nGara 421\nPALARECORD CUS - via pilastro 8 BOLOGNA\nASD ADIGE UHC - CUS BOLOGNA
+GEO:44.513155;11.397006
+LOCATION:8\, Via Ada Negri\, Pilastro\, San Donato-San Vitale\, San Sisto\, Bologna\, Emilia-Romagna\, 40127\, Italia
+DTSTART:20270106T140000Z
+SUMMARY:Juniores Femminile  - Girone B / Giornata 3 - ASD ADIGE UHC - CUS BOLOGNA
+UID:79d7d1ce-92d0-4f8c-a0cb-9922819db81e@79d7.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Juniores Femminile  - Girone B / Giornata 3\nGara 418\nPALARECORD CUS - via pilastro 8 BOLOGNA\nMILANO HP - CUS BOLOGNA
@@ -47,6 +47,6 @@ GEO:44.513155;11.397006
 LOCATION:8\, Via Ada Negri\, Pilastro\, San Donato-San Vitale\, San Sisto\, Bologna\, Emilia-Romagna\, 40127\, Italia
 DTSTART:20270106T100000Z
 SUMMARY:Juniores Femminile  - Girone B / Giornata 3 - MILANO HP - CUS BOLOGNA
-UID:8f798069-c30b-4b10-baf8-1aa8a8571f74@8f79.org
+UID:516663b2-2bde-4540-aabd-f851b22d42a6@5166.org
 END:VEVENT
 END:VCALENDAR

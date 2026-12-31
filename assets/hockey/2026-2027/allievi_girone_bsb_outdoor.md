@@ -76,6 +76,8 @@ Geo: Geo(latitude=43.9509826, longitude=10.8292878)
 
 <strong>HOCKEY CLUB BONDENO - CSP SAN GIORGIO</strong>
 
+**Risultato: 27-0**
+
 Gara: 416
 
 Campo: A. GIATTI 
