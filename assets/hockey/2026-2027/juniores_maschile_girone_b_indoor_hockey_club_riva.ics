@@ -2,28 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Juniores Maschile  - Girone B / Giornata 1\nGara 459\nPALESTRA CUS PADOVA - VIA GIORDANO BRUNO\, 27 Padova\nCSP SAN GIORGIO - HOCKEY CLUB RIVA\n\nRisultato: 3-4
-GEO:45.392067;11.876041
-LOCATION:Via Giordano Bruno\, Madonna Pellegrina\, Padova\, Veneto\, 35123\, Italia
-DTSTART:20261220T110000Z
-SUMMARY:Juniores Maschile  - Girone B / Giornata 1 - CSP SAN GIORGIO - HOCKEY CLUB RIVA
-UID:1ec6fd5b-0e46-4c8d-be48-4fc9961f3818@1ec6.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Juniores Maschile  - Girone B / Giornata 2\nGara 465\npalestra tresto di ospedaletto euganeo - via filippi nuova\, 1 Ospedaletto Euganeo\nCSP SAN GIORGIO - HOCKEY CLUB RIVA\n\nRisultato: 6-7
+DESCRIPTION:Juniores Maschile  - Girone B / Giornata 2\nGara 463\npalestra tresto di ospedaletto euganeo - via filippi nuova\, 1 Ospedaletto Euganeo\nHOCKEY TEAM BOLOGNA - HOCKEY CLUB RIVA\n\nRisultato: 4-8
 GEO:45.215044;11.606644
 LOCATION:Via Filippi Nuova\, Tresto\, Ospedaletto Euganeo\, Padova\, Veneto\, 35045\, Italia
-DTSTART:20261227T140000Z
-SUMMARY:Juniores Maschile  - Girone B / Giornata 2 - CSP SAN GIORGIO - HOCKEY CLUB RIVA
-UID:8abbefd2-89e8-4995-b8b5-1669a12b5914@8abb.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Juniores Maschile  - Girone B / Giornata 1\nGara 461\nPALESTRA CUS PADOVA - VIA GIORDANO BRUNO\, 27 Padova\nCUS PADOVA ASD - HOCKEY CLUB RIVA\n\nRisultato: 3-4
-GEO:45.392067;11.876041
-LOCATION:Via Giordano Bruno\, Madonna Pellegrina\, Padova\, Veneto\, 35123\, Italia
-DTSTART:20261220T140000Z
-SUMMARY:Juniores Maschile  - Girone B / Giornata 1 - CUS PADOVA ASD - HOCKEY CLUB RIVA
-UID:a8c21128-9513-4c57-9bf0-b24a49663512@a8c2.org
+DTSTART:20261227T110000Z
+SUMMARY:Juniores Maschile  - Girone B / Giornata 2 - HOCKEY TEAM BOLOGNA - HOCKEY CLUB RIVA
+UID:00358410-f6a2-40fb-a24f-89c4c7b04ec6@0035.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Juniores Maschile  - Girone B / Giornata 3\nGara 467\npalestra tresto di ospedaletto euganeo - via filippi nuova\, 1 Ospedaletto Euganeo\nHOCKEY CLUB RIVA - CUS PADOVA ASD
@@ -31,7 +15,23 @@ GEO:45.215044;11.606644
 LOCATION:Via Filippi Nuova\, Tresto\, Ospedaletto Euganeo\, Padova\, Veneto\, 35045\, Italia
 DTSTART:20270110T110000Z
 SUMMARY:Juniores Maschile  - Girone B / Giornata 3 - HOCKEY CLUB RIVA - CUS PADOVA ASD
-UID:6988a587-4f9a-43e0-9a09-aadbe3e07aca@6988.org
+UID:e5abb874-be16-464e-9ab4-1afdef08db82@e5ab.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Juniores Maschile  - Girone B / Giornata 2\nGara 465\npalestra tresto di ospedaletto euganeo - via filippi nuova\, 1 Ospedaletto Euganeo\nCSP SAN GIORGIO - HOCKEY CLUB RIVA\n\nRisultato: 6-7
+GEO:45.215044;11.606644
+LOCATION:Via Filippi Nuova\, Tresto\, Ospedaletto Euganeo\, Padova\, Veneto\, 35045\, Italia
+DTSTART:20261227T140000Z
+SUMMARY:Juniores Maschile  - Girone B / Giornata 2 - CSP SAN GIORGIO - HOCKEY CLUB RIVA
+UID:005a2af4-f29d-4e39-b683-d2330d84df2d@005a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Juniores Maschile  - Girone B / Giornata 1\nGara 459\nPALESTRA CUS PADOVA - VIA GIORDANO BRUNO\, 27 Padova\nCSP SAN GIORGIO - HOCKEY CLUB RIVA\n\nRisultato: 3-4
+GEO:45.392067;11.876041
+LOCATION:Via Giordano Bruno\, Madonna Pellegrina\, Padova\, Veneto\, 35123\, Italia
+DTSTART:20261220T110000Z
+SUMMARY:Juniores Maschile  - Girone B / Giornata 1 - CSP SAN GIORGIO - HOCKEY CLUB RIVA
+UID:eaab454e-d70c-435d-9bf7-6c9570ed5b0d@eaab.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Juniores Maschile  - Girone B / Giornata 3\nGara 469\npalestra tresto di ospedaletto euganeo - via filippi nuova\, 1 Ospedaletto Euganeo\nHOCKEY CLUB RIVA - HOCKEY TEAM BOLOGNA
@@ -39,14 +39,14 @@ GEO:45.215044;11.606644
 LOCATION:Via Filippi Nuova\, Tresto\, Ospedaletto Euganeo\, Padova\, Veneto\, 35045\, Italia
 DTSTART:20270110T140000Z
 SUMMARY:Juniores Maschile  - Girone B / Giornata 3 - HOCKEY CLUB RIVA - HOCKEY TEAM BOLOGNA
-UID:b118ee8f-0c3f-4576-ace6-5131862a0431@b118.org
+UID:2a82d174-a254-45ea-9ee2-2849adb6cd5f@2a82.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Juniores Maschile  - Girone B / Giornata 2\nGara 463\npalestra tresto di ospedaletto euganeo - via filippi nuova\, 1 Ospedaletto Euganeo\nHOCKEY TEAM BOLOGNA - HOCKEY CLUB RIVA\n\nRisultato: 4-8
-GEO:45.215044;11.606644
-LOCATION:Via Filippi Nuova\, Tresto\, Ospedaletto Euganeo\, Padova\, Veneto\, 35045\, Italia
-DTSTART:20261227T110000Z
-SUMMARY:Juniores Maschile  - Girone B / Giornata 2 - HOCKEY TEAM BOLOGNA - HOCKEY CLUB RIVA
-UID:85e9e09b-f560-49b1-8c9c-2a8c531fc273@85e9.org
+DESCRIPTION:Juniores Maschile  - Girone B / Giornata 1\nGara 461\nPALESTRA CUS PADOVA - VIA GIORDANO BRUNO\, 27 Padova\nCUS PADOVA ASD - HOCKEY CLUB RIVA\n\nRisultato: 3-4
+GEO:45.392067;11.876041
+LOCATION:Via Giordano Bruno\, Madonna Pellegrina\, Padova\, Veneto\, 35123\, Italia
+DTSTART:20261220T140000Z
+SUMMARY:Juniores Maschile  - Girone B / Giornata 1 - CUS PADOVA ASD - HOCKEY CLUB RIVA
+UID:9f57bc14-2f16-4aaa-8414-a04d3f939991@9f57.org
 END:VEVENT
 END:VCALENDAR

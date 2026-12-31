@@ -71,7 +71,7 @@ Geo: Geo(latitude=44.2827104, longitude=8.4454069)
 
 ## Sab 02/01/2027 11.00
 
-<strong>ASD GENOVA HOCKEY CLUB - HF GENOVA 1980</strong>
+<strong>HF GENOVA 1980 - ASD SUPERBA HC</strong>
 
 Gara: 105
 
@@ -85,7 +85,7 @@ Geo: Geo(latitude=44.3991712, longitude=8.9694944)
 
 ## Sab 02/01/2027 12.00
 
-<strong>CUS PISA ASD - ASD SUPERBA HC</strong>
+<strong>CUS PISA ASD - ASD GENOVA HOCKEY CLUB</strong>
 
 Gara: 106
 
@@ -99,7 +99,7 @@ Geo: Geo(latitude=44.3991712, longitude=8.9694944)
 
 ## Sab 02/01/2027 15.00
 
-<strong>HF GENOVA 1980 - CUS PISA ASD</strong>
+<strong>ASD GENOVA HOCKEY CLUB - HF GENOVA 1980</strong>
 
 Gara: 107
 
@@ -113,7 +113,7 @@ Geo: Geo(latitude=44.3991712, longitude=8.9694944)
 
 ## Sab 02/01/2027 16.00
 
-<strong>ASD GENOVA HOCKEY CLUB - ASD SUPERBA HC</strong>
+<strong>CUS PISA ASD - ASD SUPERBA HC</strong>
 
 Gara: 108
 
@@ -130,7 +130,7 @@ Geo: Geo(latitude=44.3991712, longitude=8.9694944)
 
 ## Dom 24/01/2027 10.00
 
-<strong>HF GENOVA 1980 - ASD GENOVA HOCKEY CLUB</strong>
+<strong>ASD GENOVA HOCKEY CLUB - ASD SUPERBA HC</strong>
 
 Gara: 109
 
@@ -144,7 +144,7 @@ Geo: Geo(latitude=44.2827104, longitude=8.4454069)
 
 ## Dom 24/01/2027 11.00
 
-<strong>ASD SUPERBA HC - CUS PISA ASD</strong>
+<strong>HF GENOVA 1980 - CUS PISA ASD</strong>
 
 Gara: 110
 
@@ -158,7 +158,7 @@ Geo: Geo(latitude=44.2827104, longitude=8.4454069)
 
 ## Dom 24/01/2027 14.00
 
-<strong>CUS PISA ASD - HF GENOVA 1980</strong>
+<strong>ASD SUPERBA HC - HF GENOVA 1980</strong>
 
 Gara: 111
 
@@ -172,7 +172,7 @@ Geo: Geo(latitude=44.2827104, longitude=8.4454069)
 
 ## Dom 24/01/2027 15.00
 
-<strong>ASD SUPERBA HC - ASD GENOVA HOCKEY CLUB</strong>
+<strong>ASD GENOVA HOCKEY CLUB - CUS PISA ASD</strong>
 
 Gara: 112
 
