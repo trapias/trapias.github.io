@@ -181,12 +181,11 @@ Location: Via Avvenire Paterlini, Tribunale, San Paolo Tribunale, Reggio Emilia,
 Geo: Geo(latitude=44.7082622, longitude=10.6354218)
 
 
-
-# Ragazzi  - Girone BB2 / Giornata 3
-
 ## Dom 13/12/2026 16.30
 
 <strong>ASD CITTA' DEL TRICOLORE - HOCKEY CLUB BONDENO 2.0</strong>
+
+**Risultato: 0-7**
 
 Gara: 445
 

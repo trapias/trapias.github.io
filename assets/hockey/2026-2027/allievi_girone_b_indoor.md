@@ -87,7 +87,7 @@ Geo: Geo(latitude=44.8802643, longitude=11.4256813)
 
 ## Dom 03/01/2027 11.00
 
-<strong>ASD CITTA' DEL TRICOLORE - POLISPORTIVA CAMELOT</strong>
+<strong>ASD CITTA' DEL TRICOLORE - CSP SAN GIORGIO</strong>
 
 Gara: 493
 
@@ -115,7 +115,7 @@ Geo: Geo(latitude=44.7082622, longitude=10.6354218)
 
 ## Dom 03/01/2027 13.00
 
-<strong>ASD CITTA' DEL TRICOLORE - CSP SAN GIORGIO</strong>
+<strong>ASD CITTA' DEL TRICOLORE - POLISPORTIVA CAMELOT</strong>
 
 Gara: 495
 
@@ -129,28 +129,28 @@ Geo: Geo(latitude=44.7082622, longitude=10.6354218)
 
 ## Dom 03/01/2027 14.00
 
-<strong>HOCKEY CLUB BONDENO - POLISPORTIVA CAMELOT</strong>
+<strong>CSP SAN GIORGIO - HOCKEY CLUB RIVA</strong>
 
 Gara: 496
 
-Campo: Sport Arena 
+Campo: COMPLESSO POLIVALENTE VIA CISALPINA 
 
-Indirizzo Campo:  Via Avvenire Paterlini, snc - Reggio nell'Emilia
+Indirizzo Campo:  VIA CISALPINA, snc - Reggio nell'Emilia
 
-Location: Via Avvenire Paterlini, Tribunale, San Paolo Tribunale, Reggio Emilia, Reggio nell'Emilia, Emilia-Romagna, 42121, Italia
-Geo: Geo(latitude=44.7082622, longitude=10.6354218)
+Location: Via Cisalpina, Tribunale, San Paolo Tribunale, Mancasale, Reggio Emilia, Reggio nell'Emilia, Emilia-Romagna, 42100, Italia
+Geo: Geo(latitude=44.7099019, longitude=10.6345091)
 
 
 ## Dom 03/01/2027 15.00
 
-<strong>CSP SAN GIORGIO - HOCKEY CLUB RIVA</strong>
+<strong>HOCKEY CLUB BONDENO - POLISPORTIVA CAMELOT</strong>
 
 Gara: 497
 
-Campo: Sport Arena 
+Campo: COMPLESSO POLIVALENTE VIA CISALPINA 
 
-Indirizzo Campo:  Via Avvenire Paterlini, snc - Reggio nell'Emilia
+Indirizzo Campo:  VIA CISALPINA, snc - Reggio nell'Emilia
 
-Location: Via Avvenire Paterlini, Tribunale, San Paolo Tribunale, Reggio Emilia, Reggio nell'Emilia, Emilia-Romagna, 42121, Italia
-Geo: Geo(latitude=44.7082622, longitude=10.6354218)
+Location: Via Cisalpina, Tribunale, San Paolo Tribunale, Mancasale, Reggio Emilia, Reggio nell'Emilia, Emilia-Romagna, 42100, Italia
+Geo: Geo(latitude=44.7099019, longitude=10.6345091)
 
