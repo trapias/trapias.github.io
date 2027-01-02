@@ -2,28 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Serie A1 Femminile - Indoor  - Girone C / Giornata 3\nGara 109\nPalazinola - Via Antonio Brilla\, snc Savona\nASD GENOVA HOCKEY CLUB - ASD SUPERBA HC
-GEO:44.282710;8.445407
-LOCATION:Via Antonio Brilla\, Zinola\, Savona\, Liguria\, 17047\, Italia
-DTSTART:20270124T090000Z
-SUMMARY:Serie A1 Femminile - Indoor  - Girone C / Giornata 3 - ASD GENOVA HOCKEY CLUB - ASD SUPERBA HC
-UID:0e361577-34ac-41e4-a7a6-fdbb4f87249b@0e36.org
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Serie A1 Femminile - Indoor  - Girone C / Giornata 3\nGara 111\nPalazinola - Via Antonio Brilla\, snc Savona\nASD SUPERBA HC - HF GENOVA 1980
 GEO:44.282710;8.445407
 LOCATION:Via Antonio Brilla\, Zinola\, Savona\, Liguria\, 17047\, Italia
 DTSTART:20270124T130000Z
 SUMMARY:Serie A1 Femminile - Indoor  - Girone C / Giornata 3 - ASD SUPERBA HC - HF GENOVA 1980
-UID:02e0bec2-a946-4350-be09-fe7e8c54292e@02e0.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Serie A1 Femminile - Indoor  - Girone C / Giornata 1\nGara 102\nPalazinola - Via Antonio Brilla\, snc Savona\nASD SUPERBA HC - CUS PISA ASD\n\nRisultato: 3-8
-GEO:44.282710;8.445407
-LOCATION:Via Antonio Brilla\, Zinola\, Savona\, Liguria\, 17047\, Italia
-DTSTART:20261220T100000Z
-SUMMARY:Serie A1 Femminile - Indoor  - Girone C / Giornata 1 - ASD SUPERBA HC - CUS PISA ASD
-UID:c11f9f32-054f-420b-bb96-c20f9af975b9@c11f.org
+UID:345abc03-9f30-4950-8827-98f649d28174@345a.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Serie A1 Femminile - Indoor  - Girone C / Giornata 1\nGara 104\nPalazinola - Via Antonio Brilla\, snc Savona\nASD SUPERBA HC - ASD GENOVA HOCKEY CLUB\n\nRisultato: 4-4
@@ -31,7 +15,15 @@ GEO:44.282710;8.445407
 LOCATION:Via Antonio Brilla\, Zinola\, Savona\, Liguria\, 17047\, Italia
 DTSTART:20261220T130000Z
 SUMMARY:Serie A1 Femminile - Indoor  - Girone C / Giornata 1 - ASD SUPERBA HC - ASD GENOVA HOCKEY CLUB
-UID:529d5f56-b4d6-418f-9e5b-5db5cbe13d7f@529d.org
+UID:01ff4475-aa86-4f4f-b415-d4ab63411314@01ff.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Serie A1 Femminile - Indoor  - Girone C / Giornata 1\nGara 102\nPalazinola - Via Antonio Brilla\, snc Savona\nASD SUPERBA HC - CUS PISA ASD\n\nRisultato: 3-8
+GEO:44.282710;8.445407
+LOCATION:Via Antonio Brilla\, Zinola\, Savona\, Liguria\, 17047\, Italia
+DTSTART:20261220T100000Z
+SUMMARY:Serie A1 Femminile - Indoor  - Girone C / Giornata 1 - ASD SUPERBA HC - CUS PISA ASD
+UID:a117b3a8-e293-4775-b9a7-78a18d8cd279@a117.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Serie A1 Femminile - Indoor  - Girone C / Giornata 2\nGara 108\nPalaRomanzi - viale Gambaro\, 66 Genova\nCUS PISA ASD - ASD SUPERBA HC
@@ -39,7 +31,15 @@ GEO:44.399171;8.969494
 LOCATION:Viale Francesco Gambaro\, Albaro\, Medio Levante\, Genova\, Liguria\, 16146\, Italia
 DTSTART:20270102T150000Z
 SUMMARY:Serie A1 Femminile - Indoor  - Girone C / Giornata 2 - CUS PISA ASD - ASD SUPERBA HC
-UID:8e887f49-d8e6-40ef-a792-7525f73f51db@8e88.org
+UID:68bcbe67-1e48-4da9-8832-5e826fda3ea4@68bc.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Serie A1 Femminile - Indoor  - Girone C / Giornata 3\nGara 109\nPalazinola - Via Antonio Brilla\, snc Savona\nASD GENOVA HOCKEY CLUB - ASD SUPERBA HC
+GEO:44.282710;8.445407
+LOCATION:Via Antonio Brilla\, Zinola\, Savona\, Liguria\, 17047\, Italia
+DTSTART:20270124T090000Z
+SUMMARY:Serie A1 Femminile - Indoor  - Girone C / Giornata 3 - ASD GENOVA HOCKEY CLUB - ASD SUPERBA HC
+UID:3e89d628-0c43-429a-9e30-30b25a36db3f@3e89.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Serie A1 Femminile - Indoor  - Girone C / Giornata 2\nGara 105\nPalaRomanzi - viale Gambaro\, 66 Genova\nHF GENOVA 1980 - ASD SUPERBA HC
@@ -47,6 +47,6 @@ GEO:44.399171;8.969494
 LOCATION:Viale Francesco Gambaro\, Albaro\, Medio Levante\, Genova\, Liguria\, 16146\, Italia
 DTSTART:20270102T100000Z
 SUMMARY:Serie A1 Femminile - Indoor  - Girone C / Giornata 2 - HF GENOVA 1980 - ASD SUPERBA HC
-UID:e4ce5635-262d-4317-b704-bacd91e28b70@e4ce.org
+UID:163be1a7-9a80-4bf0-b125-95284a159638@163b.org
 END:VEVENT
 END:VCALENDAR
